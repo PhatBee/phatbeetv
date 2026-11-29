@@ -17,22 +17,22 @@
 <channel id="vtv4hd">
     <display-name lang="vi">VTV4</display-name> 
     <display-number>4</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vtv4hd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vtv4hd.jpg" />
 </channel> 
 <channel id="vtv5hd">
     <display-name lang="vi">VTV5</display-name> 
     <display-number>5</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vtv5hd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vtv5hd.jpg" />
 </channel> 
 <channel id="vtv6hd">
     <display-name lang="vi">VTV6</display-name> 
     <display-number>6</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vtv6hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/vtv6hd.png" />
 </channel> 
 <channel id="vtv7hd">
     <display-name lang="vi">VTV7</display-name> 
     <display-number>7</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtv7hd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/vtv7hd.jpg" />
 </channel> 
 <channel id="vtv8hd">
     <display-name lang="vi">VTV8</display-name> 
@@ -52,22 +52,22 @@
 <channel id="vtv5hdtn">
     <display-name lang="vi">VTV5 - Tây Nguyên</display-name> 
     <display-number>11</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vtv5hdtn.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vtv5hdtn.jpg" />
 </channel> 
 <channel id="vtv5hdtnb">
     <display-name lang="vi">VTV5 - Tây Nam Bộ</display-name> 
     <display-number>12</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vtv5hdtnb.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vtv5hdtnb.jpg" />
 </channel> 
 <channel id="vietnamtoday">
     <display-name lang="vi">VIETNAM TODAY</display-name> 
     <display-number>13</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vietnamtoday.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vietnamtoday.jpg" />
 </channel> 
 <channel id="antvhd">
     <display-name lang="vi">ANTV HD</display-name> 
     <display-number>14</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/antv.png" />
+    <icon src="http://image2.blaosolar.vn/logo/antv.png" />
 </channel> 
 <channel id="qpvnhd">
     <display-name lang="vi">QPVN HD</display-name> 
@@ -77,7 +77,7 @@
 <channel id="onviegiaitri">
     <display-name lang="vi">ON Vie Giải Trí</display-name> 
     <display-number>16</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/on-viegiaitri.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-viegiaitri.jpg" />
 </channel> 
 <channel id="onphimviet">
     <display-name lang="vi">ON Phim Việt</display-name> 
@@ -87,12 +87,12 @@
 <channel id="onsports">
     <display-name lang="vi">ON Sports HD</display-name> 
     <display-number>18</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-sports.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-sports.jpg" />
 </channel> 
 <channel id="onmovies">
     <display-name lang="vi">ON Movies</display-name> 
     <display-number>19</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-movies.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-movies.jpg" />
 </channel> 
 <channel id="onechannel">
     <display-name lang="vi">ON Echannel</display-name> 
@@ -102,17 +102,17 @@
 <channel id="onsportsplus">
     <display-name lang="vi">ON Sports+</display-name> 
     <display-number>21</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/on-sportsplus.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/on-sportsplus.jpg" />
 </channel> 
 <channel id="ono2tv">
     <display-name lang="vi">ON O2TV</display-name> 
     <display-number>22</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/on-o2tv.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/on-o2tv.jpg" />
 </channel> 
 <channel id="onbibi">
     <display-name lang="vi">ON BiBi</display-name> 
     <display-number>23</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-bibi.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-bibi.jpg" />
 </channel> 
 <channel id="oninfotv">
     <display-name lang="vi">ON Info TV</display-name> 
@@ -127,7 +127,7 @@
 <channel id="onstyle">
     <display-name lang="vi">On Style</display-name> 
     <display-number>26</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-style.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-style.jpg" />
 </channel> 
 <channel id="onmusic">
     <display-name lang="vi">ON Music</display-name> 
@@ -137,32 +137,32 @@
 <channel id="onfootball">
     <display-name lang="vi">ON Football HD</display-name> 
     <display-number>28</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-football.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/on-football.jpg" />
 </channel> 
 <channel id="ontrending">
     <display-name lang="vi">ON Trending</display-name> 
     <display-number>29</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-trending.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-trending.jpg" />
 </channel> 
 <channel id="onsportsnews">
     <display-name lang="vi">ON Sports News</display-name> 
     <display-number>30</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-sportsnews.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-sportsnews.jpg" />
 </channel> 
 <channel id="onviedramas">
     <display-name lang="vi">ON Vie DRAMAS</display-name> 
     <display-number>31</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-viedramas.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-viedramas.jpg" />
 </channel> 
 <channel id="onvfamily">
     <display-name lang="vi">ON VFamily</display-name> 
     <display-number>32</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/on-vfamily.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-vfamily.jpg" />
 </channel> 
 <channel id="onkids">
     <display-name lang="vi">ON Kids</display-name> 
     <display-number>33</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-kids.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/on-kids.jpg" />
 </channel> 
 <channel id="onlife">
     <display-name lang="vi">ON Life</display-name> 
@@ -172,17 +172,17 @@
 <channel id="ongolf">
     <display-name lang="vi">ON Golf</display-name> 
     <display-number>35</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-golf.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-golf.jpg" />
 </channel> 
 <channel id="htv1">
     <display-name lang="vi">HTV1</display-name> 
     <display-number>36</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/htv1.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/htv1.jpg" />
 </channel> 
 <channel id="htv2hd">
     <display-name lang="vi">HTV2 HD</display-name> 
     <display-number>37</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/htv2hd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/htv2hd.jpg" />
 </channel> 
 <channel id="htv3">
     <display-name lang="vi">HTV3</display-name> 
@@ -192,47 +192,47 @@
 <channel id="htvkey">
     <display-name lang="vi">HTV Key</display-name> 
     <display-number>39</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/htvkey.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/htvkey.jpg" />
 </channel> 
 <channel id="htv5">
     <display-name lang="vi">HTV5 Bchannel</display-name> 
     <display-number>40</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/htv5.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/htv5.jpg" />
 </channel> 
 <channel id="htv7hd">
     <display-name lang="vi">HTV7 HD</display-name> 
     <display-number>41</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/htv7hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/htv7hd.jpg" />
 </channel> 
 <channel id="htv9hd">
     <display-name lang="vi">HTV9 HD</display-name> 
     <display-number>42</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/htv9hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/htv9hd.jpg" />
 </channel> 
 <channel id="htvthethaohd">
     <display-name lang="vi">HTV Thể Thao HD</display-name> 
     <display-number>43</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/htvthethaohd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/htvthethaohd.jpg" />
 </channel> 
 <channel id="htvcphimhd">
     <display-name lang="vi">HTVC Phim HD</display-name> 
     <display-number>44</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/htvcphimhd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/htvcphimhd.jpg" />
 </channel> 
 <channel id="htvcthuanviethd">
     <display-name lang="vi">HTVC Thuần Việt HD</display-name> 
     <display-number>45</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/htvcthuanviethd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/htvcthuanviethd.jpg" />
 </channel> 
 <channel id="htvcgiadinhhd">
     <display-name lang="vi">HTVC Gia Đình HD</display-name> 
     <display-number>46</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/htvcphunuhd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/htvcphunuhd.jpg" />
 </channel> 
 <channel id="htvcphunuhd">
     <display-name lang="vi">HTVC Phụ Nữ HD</display-name> 
     <display-number>47</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/htvcphunuhd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/htvcphunuhd.jpg" />
 </channel> 
 <channel id="htvcdulichhd">
     <display-name lang="vi">HTVC Du Lịch HD</display-name> 
@@ -242,12 +242,12 @@
 <channel id="htvcplushd">
     <display-name lang="vi">HTVC Plus HD</display-name> 
     <display-number>49</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/htvcplushd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/htvcplushd.jpg" />
 </channel> 
 <channel id="sctv1hd">
     <display-name lang="vi">SCTV1 HD</display-name> 
     <display-number>50</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv1hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv1hd.png" />
 </channel> 
 <channel id="sctv2hd">
     <display-name lang="vi">SCTV2 HD</display-name> 
@@ -257,7 +257,7 @@
 <channel id="sctv3hd">
     <display-name lang="vi">SCTV3 HD</display-name> 
     <display-number>52</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sctv3hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv3hd.png" />
 </channel> 
 <channel id="sctv4hd">
     <display-name lang="vi">SCTV4 HD</display-name> 
@@ -267,27 +267,27 @@
 <channel id="sctv6hd">
     <display-name lang="vi">SCTV6 HD</display-name> 
     <display-number>54</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv6hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv6hd.png" />
 </channel> 
 <channel id="sctv7hd">
     <display-name lang="vi">SCTV7 HD</display-name> 
     <display-number>55</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv7hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sctv7hd.png" />
 </channel> 
 <channel id="sctv8hd">
     <display-name lang="vi">SCTV8 HD</display-name> 
     <display-number>56</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv8hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv8hd.png" />
 </channel> 
 <channel id="sctv9hd">
     <display-name lang="vi">SCTV9 HD</display-name> 
     <display-number>57</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv9hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sctv9hd.png" />
 </channel> 
 <channel id="sctv11hd">
     <display-name lang="vi">SCTV11 HD</display-name> 
     <display-number>58</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sctv11hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv11hd.png" />
 </channel> 
 <channel id="sctv12hd">
     <display-name lang="vi">SCTV12 HD</display-name> 
@@ -297,87 +297,87 @@
 <channel id="sctv13hd">
     <display-name lang="vi">SCTV13 HD</display-name> 
     <display-number>60</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv13hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv13hd.png" />
 </channel> 
 <channel id="sctv14hd">
     <display-name lang="vi">SCTV14 HD</display-name> 
     <display-number>61</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv14hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv14hd.png" />
 </channel> 
 <channel id="sctv15hd">
     <display-name lang="vi">SCTV15 HD</display-name> 
     <display-number>62</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sctv15hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv15hd.png" />
 </channel> 
 <channel id="sctv16hd">
     <display-name lang="vi">SCTV16 HD</display-name> 
     <display-number>63</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv16hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv16hd.png" />
 </channel> 
 <channel id="sctv17hd">
     <display-name lang="vi">SCTV17 HD</display-name> 
     <display-number>64</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv17hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv17hd.png" />
 </channel> 
 <channel id="sctv18hd">
     <display-name lang="vi">SCTV18 HD</display-name> 
     <display-number>65</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv18hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv18hd.png" />
 </channel> 
 <channel id="sctv19hd">
     <display-name lang="vi">SCTV19 HD</display-name> 
     <display-number>66</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv19hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv19hd.png" />
 </channel> 
 <channel id="sctv20hd">
     <display-name lang="vi">SCTV20 HD</display-name> 
     <display-number>67</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sctv20hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv20hd.png" />
 </channel> 
 <channel id="sctv21hd">
     <display-name lang="vi">SCTV21 HD</display-name> 
     <display-number>68</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sctv21hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv21hd.jpg" />
 </channel> 
 <channel id="sctv22hd">
     <display-name lang="vi">SCTV22 HD</display-name> 
     <display-number>69</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv22hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv22hd.png" />
 </channel> 
 <channel id="sctvhdpth">
     <display-name lang="vi">SCTV HD Phim Tổng Hợp</display-name> 
     <display-number>70</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctvhdpth.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctvhdpth.png" />
 </channel> 
 <channel id="axnhd">
     <display-name lang="vi">AXN HD</display-name> 
     <display-number>71</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/axn.png" />
+    <icon src="http://image1.blaosolar.vn/logo/axn.png" />
 </channel> 
 <channel id="hbohd">
     <display-name lang="vi">HBO HD</display-name> 
     <display-number>72</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/hbohd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/hbohd.png" />
 </channel> 
 <channel id="cinemaxhd">
     <display-name lang="vi">Cinemax HD</display-name> 
     <display-number>73</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/cinemaxhd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/cinemaxhd.png" />
 </channel> 
 <channel id="warnertvhd">
     <display-name lang="vi">Warner TV HD</display-name> 
     <display-number>74</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/warnertvhd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/warnertvhd.jpg" />
 </channel> 
 <channel id="cinemaworldhd">
     <display-name lang="vi">Cinema World HD</display-name> 
     <display-number>75</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/cinemaworldhd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/cinemaworldhd.jpg" />
 </channel> 
 <channel id="animalhd">
     <display-name lang="vi">Animal Planet HD</display-name> 
     <display-number>76</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/animalhd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/animalhd.jpg" />
 </channel> 
 <channel id="bbcearth">
     <display-name lang="vi">BBC Earth</display-name> 
@@ -387,32 +387,32 @@
 <channel id="bbclifestyle">
     <display-name lang="vi">BBC Life Style</display-name> 
     <display-number>78</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/bbclifestyle.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/bbclifestyle.jpg" />
 </channel> 
 <channel id="bbcworldnews">
     <display-name lang="vi">BBC World News</display-name> 
     <display-number>79</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/bbcnews.png" />
+    <icon src="http://image1.blaosolar.vn/logo/bbcnews.png" />
 </channel> 
 <channel id="dmax">
     <display-name lang="vi">Dmax</display-name> 
     <display-number>80</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/dmax.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/dmax.jpg" />
 </channel> 
 <channel id="discoveryasiahd">
     <display-name lang="vi">Discovery Asia HD</display-name> 
     <display-number>81</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/discoveryasiahd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/discoveryasiahd.jpg" />
 </channel> 
 <channel id="discoveryhd">
     <display-name lang="vi">Discovery Channel HD</display-name> 
     <display-number>82</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/discoveryhd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/discoveryhd.jpg" />
 </channel> 
 <channel id="tlchd">
     <display-name lang="vi">Travel &amp; Living HD</display-name> 
     <display-number>83</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/tlc.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/tlc.jpg" />
 </channel> 
 <channel id="cbeebies">
     <display-name lang="vi">Cbeebies</display-name> 
@@ -422,7 +422,7 @@
 <channel id="davinci">
     <display-name lang="vi">DaVinci HD</display-name> 
     <display-number>85</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/davinci.png" />
+    <icon src="http://image4.blaosolar.vn/logo/davinci.png" />
 </channel> 
 <channel id="cartoonhd">
     <display-name lang="vi">Cartoon Network HD</display-name> 
@@ -432,22 +432,22 @@
 <channel id="cartoonito">
     <display-name lang="vi">Cartoonito</display-name> 
     <display-number>87</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/cartoonito.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/cartoonito.jpg" />
 </channel> 
 <channel id="fashionhd">
     <display-name lang="vi">Fashion TV HD</display-name> 
     <display-number>88</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/fashionhd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/fashionhd.png" />
 </channel> 
 <channel id="afnhd">
     <display-name lang="vi">AFN HD</display-name> 
     <display-number>89</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/afnhd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/afnhd.png" />
 </channel> 
 <channel id="kbsworld">
     <display-name lang="vi">KBS World</display-name> 
     <display-number>90</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/kbsworld.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/kbsworld.jpg" />
 </channel> 
 <channel id="outdoorhd">
     <display-name lang="vi">Outdoor Channel HD</display-name> 
@@ -457,22 +457,22 @@
 <channel id="boxmovie1">
     <display-name lang="vi">Box Movie 1</display-name> 
     <display-number>92</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/boxmovie1.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/boxmovie1.jpg" />
 </channel> 
 <channel id="hollywoodclassics">
     <display-name lang="vi">Hollywood Classics</display-name> 
     <display-number>93</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/hollywoodclassics.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/hollywoodclassics.jpg" />
 </channel> 
 <channel id="woman">
     <display-name lang="vi">Woman HD</display-name> 
     <display-number>94</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/woman.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/woman.jpg" />
 </channel> 
 <channel id="boxhits">
     <display-name lang="vi">Box Hits HD</display-name> 
     <display-number>95</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/boxhits.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/boxhits.jpg" />
 </channel> 
 <channel id="musicbox">
     <display-name lang="vi">Music Box HD</display-name> 
@@ -482,27 +482,27 @@
 <channel id="dreamworks">
     <display-name lang="vi">Dreamworks HD</display-name> 
     <display-number>97</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/dreamworks.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/dreamworks.jpg" />
 </channel> 
 <channel id="historyhd">
     <display-name lang="vi">History HD</display-name> 
     <display-number>98</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/historyhd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/historyhd.jpg" />
 </channel> 
 <channel id="kix">
     <display-name lang="vi">Kix HD</display-name> 
     <display-number>99</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/kix.png" />
+    <icon src="http://image1.blaosolar.vn/logo/kix.png" />
 </channel> 
 <channel id="hgtv">
     <display-name lang="vi">HGTV</display-name> 
     <display-number>100</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/hgtv.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/hgtv.jpg" />
 </channel> 
 <channel id="dw">
     <display-name lang="vi">DW HD</display-name> 
     <display-number>101</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/dw.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/dw.jpg" />
 </channel> 
 <channel id="abcaustralia">
     <display-name lang="vi">ABC Australia</display-name> 
@@ -512,7 +512,7 @@
 <channel id="arirang">
     <display-name lang="vi">Arirang</display-name> 
     <display-number>103</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/arirang.png" />
+    <icon src="http://image3.blaosolar.vn/logo/arirang.png" />
 </channel> 
 <channel id="bloomberg">
     <display-name lang="vi">Bloomberg</display-name> 
@@ -522,27 +522,27 @@
 <channel id="cnn">
     <display-name lang="vi">CNN</display-name> 
     <display-number>105</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/cnn.png" />
+    <icon src="http://image4.blaosolar.vn/logo/cnn.png" />
 </channel> 
 <channel id="cna">
     <display-name lang="vi">Channel News Asia</display-name> 
     <display-number>106</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/cna.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/cna.jpg" />
 </channel> 
 <channel id="cnbc">
     <display-name lang="vi">CNBC</display-name> 
     <display-number>107</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/cnbc.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/cnbc.jpg" />
 </channel> 
 <channel id="nhkworld">
     <display-name lang="vi">NHK World</display-name> 
     <display-number>108</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/nhkworld.png" />
+    <icon src="http://image3.blaosolar.vn/logo/nhkworld.png" />
 </channel> 
 <channel id="france24eng">
     <display-name lang="vi">France 24 English</display-name> 
     <display-number>109</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/france24eng.png" />
+    <icon src="http://image4.blaosolar.vn/logo/france24eng.png" />
 </channel> 
 <channel id="tv5monde">
     <display-name lang="vi">TV5 Monde</display-name> 
@@ -552,7 +552,7 @@
 <channel id="spotv1">
     <display-name lang="vi">SPOTV1 HD</display-name> 
     <display-number>111</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/spotv1.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/spotv1.jpg" />
 </channel> 
 <channel id="spotv2">
     <display-name lang="vi">SPOTV2 HD</display-name> 
@@ -562,37 +562,37 @@
 <channel id="anvienhd">
     <display-name lang="vi">An Viên HD</display-name> 
     <display-number>113</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/anvien.png" />
+    <icon src="http://image2.blaosolar.vn/logo/anvien.png" />
 </channel> 
 <channel id="angiang1">
     <display-name lang="vi">An Giang 1</display-name> 
     <display-number>114</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/angiang1.png" />
+    <icon src="http://image1.blaosolar.vn/logo/angiang1.png" />
 </channel> 
 <channel id="angiang2">
     <display-name lang="vi">An Giang 2</display-name> 
     <display-number>115</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/angiang2.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/angiang2.jpg" />
 </channel> 
 <channel id="angiang3">
     <display-name lang="vi">An Giang 3</display-name> 
     <display-number>116</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/angiang3.png" />
+    <icon src="http://image1.blaosolar.vn/logo/angiang3.png" />
 </channel> 
 <channel id="bacninh">
     <display-name lang="vi">Bắc Ninh</display-name> 
     <display-number>117</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/bacninh.png" />
+    <icon src="http://image3.blaosolar.vn/logo/bacninh.png" />
 </channel> 
 <channel id="camau">
     <display-name lang="vi">Cà Mau</display-name> 
     <display-number>118</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/camau.png" />
+    <icon src="http://image3.blaosolar.vn/logo/camau.png" />
 </channel> 
 <channel id="cantho1">
     <display-name lang="vi">Cần Thơ 1</display-name> 
     <display-number>119</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/cantho1.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/cantho1.jpg" />
 </channel> 
 <channel id="cantho2">
     <display-name lang="vi">Cần Thơ 2</display-name> 
@@ -602,7 +602,7 @@
 <channel id="cantho3">
     <display-name lang="vi">Cần Thơ 3</display-name> 
     <display-number>121</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/cantho3.png" />
+    <icon src="http://image3.blaosolar.vn/logo/cantho3.png" />
 </channel> 
 <channel id="caobang">
     <display-name lang="vi">Cao Bằng</display-name> 
@@ -617,17 +617,17 @@
 <channel id="danang2">
     <display-name lang="vi">Đà Nẵng 2</display-name> 
     <display-number>124</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/danang2.png" />
+    <icon src="http://image1.blaosolar.vn/logo/danang2.png" />
 </channel> 
 <channel id="daklak">
     <display-name lang="vi">Đắk Lắk</display-name> 
     <display-number>125</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/daklak.png" />
+    <icon src="http://image4.blaosolar.vn/logo/daklak.png" />
 </channel> 
 <channel id="dienbien">
     <display-name lang="vi">Điện Biên</display-name> 
     <display-number>126</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/dienbien.png" />
+    <icon src="http://image4.blaosolar.vn/logo/dienbien.png" />
 </channel> 
 <channel id="dongnai1">
     <display-name lang="vi">Đồng Nai 1</display-name> 
@@ -637,27 +637,27 @@
 <channel id="dongnai2">
     <display-name lang="vi">Đồng Nai 2</display-name> 
     <display-number>128</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/dongnai2.png" />
+    <icon src="http://image1.blaosolar.vn/logo/dongnai2.png" />
 </channel> 
 <channel id="dongthap1">
     <display-name lang="vi">Đồng Tháp 1</display-name> 
     <display-number>129</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/dongthap1.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/dongthap1.jpg" />
 </channel> 
 <channel id="dongthap2">
     <display-name lang="vi">Đồng Tháp 2</display-name> 
     <display-number>130</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/dongthap2.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/dongthap2.jpg" />
 </channel> 
 <channel id="gialai">
     <display-name lang="vi">Gia Lai</display-name> 
     <display-number>131</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/gialai.png" />
+    <icon src="http://image4.blaosolar.vn/logo/gialai.png" />
 </channel> 
 <channel id="hanoi1">
     <display-name lang="vi">Hà Nội 1</display-name> 
     <display-number>132</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/hanoi1.png" />
+    <icon src="http://image3.blaosolar.vn/logo/hanoi1.png" />
 </channel> 
 <channel id="hanoi2">
     <display-name lang="vi">Hà Nội 2</display-name> 
@@ -667,42 +667,42 @@
 <channel id="hatinh">
     <display-name lang="vi">Hà Tĩnh</display-name> 
     <display-number>134</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/hatinh.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/hatinh.jpg" />
 </channel> 
 <channel id="haiphong">
     <display-name lang="vi">Hải Phòng</display-name> 
     <display-number>135</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/haiphong.png" />
+    <icon src="http://image3.blaosolar.vn/logo/haiphong.png" />
 </channel> 
 <channel id="haiphong3">
     <display-name lang="vi">Hải Phòng 3</display-name> 
     <display-number>136</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/haiphong3.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/haiphong3.jpg" />
 </channel> 
 <channel id="hue">
     <display-name lang="vi">Huế</display-name> 
     <display-number>137</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/hue.png" />
+    <icon src="http://image1.blaosolar.vn/logo/hue.png" />
 </channel> 
 <channel id="hungyen">
     <display-name lang="vi">Hưng Yên</display-name> 
     <display-number>138</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/hungyen.png" />
+    <icon src="http://image2.blaosolar.vn/logo/hungyen.png" />
 </channel> 
 <channel id="tuyenquang">
     <display-name lang="vi">Tuyên Quang</display-name> 
     <display-number>139</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/tuyenquang.png" />
+    <icon src="http://image1.blaosolar.vn/logo/tuyenquang.png" />
 </channel> 
 <channel id="khanhhoa">
     <display-name lang="vi">Khánh Hòa</display-name> 
     <display-number>140</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/khanhhoa.png" />
+    <icon src="http://image1.blaosolar.vn/logo/khanhhoa.png" />
 </channel> 
 <channel id="khanhhoa1">
     <display-name lang="vi">Khánh Hòa 1</display-name> 
     <display-number>141</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/khanhhoa1.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/khanhhoa1.jpg" />
 </channel> 
 <channel id="laichau">
     <display-name lang="vi">Lai Châu</display-name> 
@@ -712,7 +712,7 @@
 <channel id="laocai">
     <display-name lang="vi">Lào Cai</display-name> 
     <display-number>143</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/laocai.png" />
+    <icon src="http://image4.blaosolar.vn/logo/laocai.png" />
 </channel> 
 <channel id="lamdong1">
     <display-name lang="vi">Lâm Đồng 1</display-name> 
@@ -732,77 +732,77 @@
 <channel id="nghean">
     <display-name lang="vi">Nghệ An</display-name> 
     <display-number>147</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/nghean.png" />
+    <icon src="http://image2.blaosolar.vn/logo/nghean.png" />
 </channel> 
 <channel id="ninhbinh">
     <display-name lang="vi">Ninh Bình</display-name> 
     <display-number>148</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/ninhbinh.png" />
+    <icon src="http://image2.blaosolar.vn/logo/ninhbinh.png" />
 </channel> 
 <channel id="phutho">
     <display-name lang="vi">Phú Thọ</display-name> 
     <display-number>149</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/phutho.png" />
+    <icon src="http://image2.blaosolar.vn/logo/phutho.png" />
 </channel> 
 <channel id="quangngai">
     <display-name lang="vi">Quảng Ngãi</display-name> 
     <display-number>150</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/quangngai.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/quangngai.jpg" />
 </channel> 
 <channel id="quangngai2">
     <display-name lang="vi">Quảng Ngãi 2</display-name> 
     <display-number>151</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/quangngai2.png" />
+    <icon src="http://image1.blaosolar.vn/logo/quangngai2.png" />
 </channel> 
 <channel id="quangninh1">
     <display-name lang="vi">Quảng Ninh 1</display-name> 
     <display-number>152</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/quangninh1.png" />
+    <icon src="http://image4.blaosolar.vn/logo/quangninh1.png" />
 </channel> 
 <channel id="quangninh3">
     <display-name lang="vi">Quảng Ninh 3</display-name> 
     <display-number>153</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/quangninh3.png" />
+    <icon src="http://image2.blaosolar.vn/logo/quangninh3.png" />
 </channel> 
 <channel id="quangtri">
     <display-name lang="vi">Quảng Trị</display-name> 
     <display-number>154</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/quangtri.webp" />
+    <icon src="http://image3.blaosolar.vn/logo/quangtri.webp" />
 </channel> 
 <channel id="sonla">
     <display-name lang="vi">Sơn La</display-name> 
     <display-number>155</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sonla.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sonla.png" />
 </channel> 
 <channel id="tayninh1">
     <display-name lang="vi">Tây Ninh 1</display-name> 
     <display-number>156</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/tayninh1.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/tayninh1.jpg" />
 </channel> 
 <channel id="thainguyen">
     <display-name lang="vi">Thái Nguyên</display-name> 
     <display-number>157</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/thainguyen.png" />
+    <icon src="http://image2.blaosolar.vn/logo/thainguyen.png" />
 </channel> 
 <channel id="thanhhoa">
     <display-name lang="vi">Thanh Hóa</display-name> 
     <display-number>158</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/thanhhoa.png" />
+    <icon src="http://image1.blaosolar.vn/logo/thanhhoa.png" />
 </channel> 
 <channel id="vinhlong1hd">
     <display-name lang="vi">Vĩnh Long 1 HD</display-name> 
     <display-number>159</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vinhlong1hd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/vinhlong1hd.jpg" />
 </channel> 
 <channel id="vinhlong2hd">
     <display-name lang="vi">Vĩnh Long 2 HD</display-name> 
     <display-number>160</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vinhlong2hd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vinhlong2hd.jpg" />
 </channel> 
 <channel id="vinhlong3hd">
     <display-name lang="vi">Vĩnh Long 3 HD</display-name> 
     <display-number>161</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vinhlong3hd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vinhlong3hd.jpg" />
 </channel> 
 <channel id="vinhlong4hd">
     <display-name lang="vi">Vĩnh Long 4 HD</display-name> 
@@ -812,7 +812,7 @@
 <channel id="vinhlong5hd">
     <display-name lang="vi">Vĩnh Long 5 HD</display-name> 
     <display-number>163</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vinhlong5hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/vinhlong5hd.jpg" />
 </channel> 
 <channel id="360c1">
     <display-name lang="vi">TV360 C1 Châu Âu</display-name> 
@@ -822,52 +822,52 @@
 <channel id="360c2">
     <display-name lang="vi">TV360 C2 Châu Âu</display-name> 
     <display-number>165</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360c2.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/360c2.jpg" />
 </channel> 
 <channel id="360c3">
     <display-name lang="vi">TV360 C3 Châu Âu</display-name> 
     <display-number>166</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360c3.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360c3.jpg" />
 </channel> 
 <channel id="360thethaochaua">
     <display-name lang="vi">TV360 Thể Thao Châu Á</display-name> 
     <display-number>167</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360thethaochaua.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360thethaochaua.jpg" />
 </channel> 
 <channel id="360congthuc1">
     <display-name lang="vi">TV360 Công Thức 1</display-name> 
     <display-number>168</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360congthuc1.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/360congthuc1.jpg" />
 </channel> 
 <channel id="360bundesliga">
     <display-name lang="vi">TV360 Bundesliga</display-name> 
     <display-number>169</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/360bundesliga.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/360bundesliga.jpg" />
 </channel> 
 <channel id="360golf">
     <display-name lang="vi">TV360 Golf</display-name> 
     <display-number>170</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/360golf.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360golf.jpg" />
 </channel> 
 <channel id="360tennis">
     <display-name lang="vi">TV360 Tennis</display-name> 
     <display-number>171</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360tennis.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/360tennis.jpg" />
 </channel> 
 <channel id="360phimviet">
     <display-name lang="vi">TV360 Phim Việt</display-name> 
     <display-number>172</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/360phimviet.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/360phimviet.jpg" />
 </channel> 
 <channel id="360phimaumy">
     <display-name lang="vi">TV360 Phim Âu Mỹ</display-name> 
     <display-number>173</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/360phimaumy.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360phimaumy.jpg" />
 </channel> 
 <channel id="360hoathinh">
     <display-name lang="vi">TV360 Hoạt Hình</display-name> 
     <display-number>174</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360hoathinh.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/360hoathinh.jpg" />
 </channel> 
 <channel id="360phimhoangu">
     <display-name lang="vi">TV360 Phim Hoa Ngữ</display-name> 
@@ -877,7 +877,7 @@
 <channel id="360hanhdongchaua">
     <display-name lang="vi">TV360 Hành Động Châu Á</display-name> 
     <display-number>176</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360hanhdongchaua.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360hanhdongchaua.jpg" />
 </channel> 
 <channel id="360kdrama">
     <display-name lang="vi">TV360 K-Drama</display-name> 
@@ -887,27 +887,27 @@
 <channel id="360haitinhcam">
     <display-name lang="vi">TV360 Hài - Tình Cảm</display-name> 
     <display-number>178</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360haitinhcam.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360haitinhcam.jpg" />
 </channel> 
 <channel id="360phimkinhdien">
     <display-name lang="vi">TV360 Phim Kinh Điển</display-name> 
     <display-number>179</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/360phimkinhdien.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360phimkinhdien.jpg" />
 </channel> 
 <channel id="360anime">
     <display-name lang="vi">TV360 Anime</display-name> 
     <display-number>180</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360anime.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360anime.jpg" />
 </channel> 
 <channel id="vtvgovuive">
     <display-name lang="vi">VTVgo Vui Vẻ</display-name> 
     <display-number>181</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtvgovuive.webp" />
+    <icon src="http://image3.blaosolar.vn/logo/vtvgovuive.webp" />
 </channel> 
 <channel id="vtvgophimvfc">
     <display-name lang="vi">VTVgo Phim VFC</display-name> 
     <display-number>182</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtvgophimvfc.webp" />
+    <icon src="http://image1.blaosolar.vn/logo/vtvgophimvfc.webp" />
 </channel> 
 <channel id="vtvgophimtailieu">
     <display-name lang="vi">VTVgo Phim Tài Liệu</display-name> 
@@ -917,27 +917,27 @@
 <channel id="vtvgocanhac">
     <display-name lang="vi">VTVgo Ca Nhạc</display-name> 
     <display-number>184</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtvgocanhac.webp" />
+    <icon src="http://image2.blaosolar.vn/logo/vtvgocanhac.webp" />
 </channel> 
 <channel id="vtvgogameshow">
     <display-name lang="vi">VTVgo GAMESHOW</display-name> 
     <display-number>185</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vtvgogameshow.webp" />
+    <icon src="http://image3.blaosolar.vn/logo/vtvgogameshow.webp" />
 </channel> 
 <channel id="vtvgodulich">
     <display-name lang="vi">VTVgo Du Lịch</display-name> 
     <display-number>186</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtvgodulich.webp" />
+    <icon src="http://image1.blaosolar.vn/logo/vtvgodulich.webp" />
 </channel> 
 <channel id="vtvgosuckhoe">
     <display-name lang="vi">VTVgo Sức Khoẻ</display-name> 
     <display-number>187</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtvgosuckhoe.webp" />
+    <icon src="http://image1.blaosolar.vn/logo/vtvgosuckhoe.webp" />
 </channel> 
 <channel id="vtvgothieunhi">
     <display-name lang="vi">VTVgo Thiếu Nhi</display-name> 
     <display-number>188</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vtvgothieunhi.webp" />
+    <icon src="http://image1.blaosolar.vn/logo/vtvgothieunhi.webp" />
 </channel> 
 <programme channel="vtv1hd" channel-number="1" start="20261128000033 +0700" stop="20261128002633 +0700">
     <title lang="vi">PHIM TRUYỆN: CÓ ANH, NƠI ẤY BÌNH YÊN - TẬP 14</title> 
@@ -10503,6 +10503,114 @@
 <programme channel="onviegiaitri" channel-number="16" start="20261129230000 +0700" stop="20261209000000 +0700">
     <title lang="vi">VITAMIN CƯỜI 2014 - TẬP 39</title> 
     <desc lang="vi">Chương trình này có thời lượng là 217 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130000000 +0700" stop="20261130010000 +0700">
+    <title lang="vi">VITAMIN CƯỜI 2014 - TẬP 37</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130010000 +0700" stop="20261130020000 +0700">
+    <title lang="vi">VITAMIN CƯỜI 2014 - TẬP 36</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130020000 +0700" stop="20261130023000 +0700">
+    <title lang="vi">KIẾN TẠO NHỊP CẦU - MÙA 11 - TẬP 4</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130023000 +0700" stop="20261130033000 +0700">
+    <title lang="vi">CHỈ CÓ THỂ LÀ TÌNH YÊU - TẬP 13</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130033000 +0700" stop="20261130041500 +0700">
+    <title lang="vi">THẦN ẨN - TẬP 26</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130041500 +0700" stop="20261130050000 +0700">
+    <title lang="vi">VITAMIN CƯỜI 2014 - TẬP 37</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130050000 +0700" stop="20261130053000 +0700">
+    <title lang="vi">SỢI MÌ VÀ NHỮNG HUYỀN THOẠI - TẬP 4</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130053000 +0700" stop="20261130060000 +0700">
+    <title lang="vi">KIẾN TẠO NHỊP CẦU - MÙA 11 - TẬP 4</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130060000 +0700" stop="20261130070000 +0700">
+    <title lang="vi">TÀI TIẾU TUYỆT - MÙA 6 - TẬP 18</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130070000 +0700" stop="20261130080000 +0700">
+    <title lang="vi">CÂY TÁO NỞ HOA - TẬP 40</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130080000 +0700" stop="20261130090000 +0700">
+    <title lang="vi">THẦN ẨN - TẬP 27</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130090000 +0700" stop="20261130100000 +0700">
+    <title lang="vi">VITAMIN CƯỜI 2014 - TẬP 36</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130100000 +0700" stop="20261130110000 +0700">
+    <title lang="vi">TRẦM VỤN HƯƠNG PHAI - TẬP 26</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130110000 +0700" stop="20261130120000 +0700">
+    <title lang="vi">CHỈ CÓ THỂ LÀ TÌNH YÊU - TẬP 14</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130120000 +0700" stop="20261130130000 +0700">
+    <title lang="vi">HẬU CUNG NHƯ Ý TRUYỆN - TẬP 84</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130130000 +0700" stop="20261130140000 +0700">
+    <title lang="vi">THẦN ẨN - TẬP 28</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130140000 +0700" stop="20261130150000 +0700">
+    <title lang="vi">CÂY TÁO NỞ HOA - TẬP 41</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130150000 +0700" stop="20261130160000 +0700">
+    <title lang="vi">TÀI TIẾU TUYỆT - MÙA 6 - TẬP 19</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130160000 +0700" stop="20261130170000 +0700">
+    <title lang="vi">CHỈ CÓ THỂ LÀ TÌNH YÊU - TẬP 14</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130170000 +0700" stop="20261130180000 +0700">
+    <title lang="vi">TRẦM VỤN HƯƠNG PHAI - TẬP 27</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130180000 +0700" stop="20261130190000 +0700">
+    <title lang="vi">THẦN ẨN - TẬP 29</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130190000 +0700" stop="20261130200000 +0700">
+    <title lang="vi">KHÁNH DƯ NIÊN - TẬP 18</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130200000 +0700" stop="20261130210000 +0700">
+    <title lang="vi">LIỄU CHU KÝ - TẬP 26</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130210000 +0700" stop="20261130220000 +0700">
+    <title lang="vi">CẨM TÚ AN NINH - TẬP 1</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130220000 +0700" stop="20261130230000 +0700">
+    <title lang="vi">CÂY TÁO NỞ HOA - TẬP 42</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130230000 +0700" stop="20261130233000 +0700">
+    <title lang="vi">CONGO - DI SẢN CUỐI CÙNG CỦA HÀNH TINH XANH - TẬP 8</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onviegiaitri" channel-number="16" start="20261130233000 +0700" stop="20261201000000 +0700">
+    <title lang="vi">SỢI MÌ VÀ NHỮNG HUYỀN THOẠI - TẬP 4</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
 </programme> 
 <programme channel="onphimviet" channel-number="17" start="20261129000000 +0700" stop="20261129003000 +0700">
     <title lang="vi">CHA ANH MẸ EM (VN_221T) - TẬP 217</title> 
@@ -21411,6 +21519,182 @@
 <programme channel="htv7hd" channel-number="41" start="20261129233000 +0700" stop="20261130000000 +0700">
     <title lang="vi">TÂM ĐẦU Ý HỢP</title> 
     <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130001500 +0700" stop="20261130013000 +0700">
+    <title lang="vi">SAO NHẬP NGŨ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ 15 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130013000 +0700" stop="20261130021500 +0700">
+    <title lang="vi">PHIM TRUYỆN VIỆT NAM: VỊ YÊU - TẬP 18</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130021500 +0700" stop="20261130023000 +0700">
+    <title lang="vi">NGHỆ THUẬT &amp; CUỘC SỐNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130023000 +0700" stop="20261130031500 +0700">
+    <title lang="vi">PHIM TRUYỆN VIỆT NAM: VÓ NGỰA TRỜI NAM - TẬP 16</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130031500 +0700" stop="20261130034000 +0700">
+    <title lang="vi">DÂY TƠ HỒNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130034000 +0700" stop="20261130050200 +0700">
+    <title lang="vi">BẢN LĨNH ĐỐI MẶT</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ 22 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130050200 +0700" stop="20261130052500 +0700">
+    <title lang="vi">THỂ DỤC AEROBIC</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 23 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130052500 +0700" stop="20261130055500 +0700">
+    <title lang="vi">ĐI ĐỂ KHỎE</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130055500 +0700" stop="20261130063000 +0700">
+    <title lang="vi">SITCOM: GIA ĐÌNH LÀ SỐ 1 - TẬP 186</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 35 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130063000 +0700" stop="20261130070000 +0700">
+    <title lang="vi">CHƯƠNG TRÌNH 60 GIÂY</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130070000 +0700" stop="20261130071500 +0700">
+    <title lang="vi">BÁC SĨ CỦA BẠN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130071500 +0700" stop="20261130072000 +0700">
+    <title lang="vi">ĐI KHẮP VIỆT NAM</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130072000 +0700" stop="20261130081500 +0700">
+    <title lang="vi">TRANH TÀI ĐỌ SỨC</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 55 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130081500 +0700" stop="20261130084500 +0700">
+    <title lang="vi">TẠP CHÍ THỂ THAO</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130084500 +0700" stop="20261130100000 +0700">
+    <title lang="vi">CHỮA BỆNH CÙNG CHUYÊN GIA</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ 15 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130100000 +0700" stop="20261130101500 +0700">
+    <title lang="vi">TẠP CHÍ SỨC KHỎE: Y HỌC CHÍNH XÁC - ĐIỀU TRỊ THEO TỪNG NGƯỜI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130101500 +0700" stop="20261130103000 +0700">
+    <title lang="vi">PHIM SITCOM: HỌC VIỆN LALA SCHOOL - PHẦN 1 - TẬP 7</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130103000 +0700" stop="20261130104500 +0700">
+    <title lang="vi">NGHỊ QUYẾT 260 - KHƠI THÔNG NGUỒN LỰC ĐỂ PHÁT TRIỂN BỨT PHÁ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130104500 +0700" stop="20261130110000 +0700">
+    <title lang="vi">DẤU ẤN THƯƠNG HIỆU VIỆT</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130110000 +0700" stop="20261130115000 +0700">
+    <title lang="vi">PHIM TRUYỆN HÀN QUỐC: LỜI HỨA CỦA TÌNH YÊU - TẬP 4</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 50 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130115000 +0700" stop="20261130120000 +0700">
+    <title lang="vi">MÓN NGON MỖI NGÀY</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130120000 +0700" stop="20261130123000 +0700">
+    <title lang="vi">CHƯƠNG TRÌNH 60 GIÂY</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130123000 +0700" stop="20261130130000 +0700">
+    <title lang="vi">PHIM TRUYỆN THÁI LAN: THẦN CHẾT BIẾT YÊU - TẬP 23</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130130000 +0700" stop="20261130134500 +0700">
+    <title lang="vi">PHIM TRUYỆN TRUNG QUỐC: MẬT MÃ NỤ CƯỜI - TẬP 17</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130134500 +0700" stop="20261130135000 +0700">
+    <title lang="vi">THỊ TRƯỜNG 365</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130135000 +0700" stop="20261130135500 +0700">
+    <title lang="vi">HÀNH TRÌNH XANH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130135500 +0700" stop="20261130150000 +0700">
+    <title lang="vi">CHUYỆN BỐN MÙA: ĐỤNG ĐỘ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ 5 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130150000 +0700" stop="20261130151500 +0700">
+    <title lang="vi">A BẠN ĐÂY RỒI: KẾT NỐI KHÔNG TỔN THƯƠNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130151500 +0700" stop="20261130163500 +0700">
+    <title lang="vi">ANH TRAI VÀ CÁI ĐUÔI NHỎ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ 20 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130163500 +0700" stop="20261130164000 +0700">
+    <title lang="vi">SẮC MÀU THÀNH PHỐ: NƠI GỖ CŨNG BIẾT YÊU THƯƠNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130164000 +0700" stop="20261130164500 +0700">
+    <title lang="vi">NHỊP SỐNG THỂ THAO THÀNH PHỐ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130164500 +0700" stop="20261130173000 +0700">
+    <title lang="vi">PHIM TRUYỆN SINGAPORE: SỨ MỆNH VẪY GỌI - TẬP 32</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130173000 +0700" stop="20261130174500 +0700">
+    <title lang="vi">SỨC KHỎE 24 GIỜ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130174500 +0700" stop="20261130183000 +0700">
+    <title lang="vi">PHIM TRUYỆN VIỆT NAM: TRINH THÁM NGHIỆP DƯ - TẬP 19</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130183000 +0700" stop="20261130190000 +0700">
+    <title lang="vi">CHƯƠNG TRÌNH 60 GIÂY</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130190000 +0700" stop="20261130193000 +0700">
+    <title lang="vi">VÉN MÀN BÍ ẨN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130193000 +0700" stop="20261130200000 +0700">
+    <title lang="vi">PHIM VIỆT ĐẶC SẮC 19G30: NHÀ BẠC TỶ - TẬP 13</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130200000 +0700" stop="20261130203000 +0700">
+    <title lang="vi">HẸN HÒ VỚI CHÍNH MÌNH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130203000 +0700" stop="20261130210000 +0700">
+    <title lang="vi">VỢ CHỒNG SON</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130210000 +0700" stop="20261130215000 +0700">
+    <title lang="vi">PHIM TRUYỆN HỒNG KÔNG: YẾN NGỘ VĨNH AN - TẬP 29</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 50 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130215000 +0700" stop="20261130222000 +0700">
+    <title lang="vi">PHIM TRUYỆN TRUNG QUỐC: HOA GIAN LỆNH - TẬP 45</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130222000 +0700" stop="20261130232000 +0700">
+    <title lang="vi">CHUYỆN BỐN MÙA: ĐỤNG ĐỘ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130232000 +0700" stop="20261130234500 +0700">
+    <title lang="vi">TẠP CHÍ THỂ THAO</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="htv7hd" channel-number="41" start="20261130234500 +0700" stop="20261201000500 +0700">
+    <title lang="vi">ĐI ĐỂ KHỎE</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
 </programme> 
 <programme channel="htv9hd" channel-number="42" start="20261128000000 +0700" stop="20261128013000 +0700">
     <title lang="vi">KỊCH: TÌM LẠI KÝ ỨC</title> 
@@ -32574,6 +32858,198 @@
 </programme> 
 <programme channel="sctv19hd" channel-number="66" start="20261129233000 +0700" stop="20261130000000 +0700">
     <title lang="vi">KHOA GIÁO: NHỮNG ĐIỀU TỬ TẾ - TẬP 25, 26, 27, 28</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130000000 +0700" stop="20261130003000 +0700">
+    <title lang="vi">KHOA GIÁO: XIN CHÀO JADOO P2 - TẬP 53, 54</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130003000 +0700" stop="20261130010000 +0700">
+    <title lang="vi">PHIM TRUYỆN: BIỆT ĐỘI 12A1 - TẬP 27</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130010000 +0700" stop="20261130013000 +0700">
+    <title lang="vi">GIẢI TRÍ: KHOA HỌC CÙNG BRAIN CAFÉ - TẬP 14</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130013000 +0700" stop="20261130020000 +0700">
+    <title lang="vi">KHOA GIÁO: NHỮNG ĐIỀU TỬ TẾ - TẬP 1, 2, 3, 4</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130020000 +0700" stop="20261130023000 +0700">
+    <title lang="vi">GIẢI TRÍ: KHOA HỌC CÙNG BRAIN CAFÉ - TẬP 15</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130023000 +0700" stop="20261130030000 +0700">
+    <title lang="vi">KHOA GIÁO: XIN CHÀO JADOO P2 - TẬP 55, 56</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130030000 +0700" stop="20261130033000 +0700">
+    <title lang="vi">KHOA GIÁO: NHỮNG ĐIỀU TỬ TẾ - TẬP 5, 6, 7, 8</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130033000 +0700" stop="20261130040000 +0700">
+    <title lang="vi">PHIM TRUYỆN: BIỆT ĐỘI 12A1 - TẬP 28</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130040000 +0700" stop="20261130043000 +0700">
+    <title lang="vi">GIẢI TRÍ: KHOA HỌC CÙNG BRAIN CAFÉ - TẬP 16</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130043000 +0700" stop="20261130050000 +0700">
+    <title lang="vi">PHIM TRUYỆN: BIỆT ĐỘI 12A1 - TẬP 29</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130050000 +0700" stop="20261130053000 +0700">
+    <title lang="vi">PHIM HOẠT HÌNH: GIA ĐÌNH NOVA THÁM HIỂM KHÔNG GIAN - TẬP 10</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130053000 +0700" stop="20261130060000 +0700">
+    <title lang="vi">KHOA GIÁO: XIN CHÀO JADOO P2 - TẬP 57, 58</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130060000 +0700" stop="20261130063000 +0700">
+    <title lang="vi">KHOA GIÁO: NHỮNG ĐIỀU TỬ TẾ - TẬP 9, 10, 11, 12</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130063000 +0700" stop="20261130070000 +0700">
+    <title lang="vi">PHIM HOẠT HÌNH: GIA ĐÌNH NOVA THÁM HIỂM KHÔNG GIAN - TẬP 11</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130070000 +0700" stop="20261130073000 +0700">
+    <title lang="vi">KHOA GIÁO: XIN CHÀO JADOO P2 - TẬP 59, 60</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130073000 +0700" stop="20261130080000 +0700">
+    <title lang="vi">PHIM TRUYỆN: BIỆT ĐỘI 12A1 - TẬP 30</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130080000 +0700" stop="20261130083000 +0700">
+    <title lang="vi">GIẢI TRÍ: KHOA HỌC CÙNG BRAIN CAFÉ - TẬP 17</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130083000 +0700" stop="20261130090000 +0700">
+    <title lang="vi">KHOA GIÁO: NHỮNG ĐIỀU TỬ TẾ - TẬP 13, 14, 15, 16</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130090000 +0700" stop="20261130093000 +0700">
+    <title lang="vi">GIẢI TRÍ: KHOA HỌC CÙNG BRAIN CAFÉ - TẬP 18</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130093000 +0700" stop="20261130100000 +0700">
+    <title lang="vi">KHOA GIÁO: XIN CHÀO JADOO P3 - TẬP 1, 2</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130100000 +0700" stop="20261130103000 +0700">
+    <title lang="vi">PHIM TRUYỆN: BIỆT ĐỘI 12A1 - TẬP 31</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130103000 +0700" stop="20261130110000 +0700">
+    <title lang="vi">KHOA GIÁO: NHÂN TÀI ĐẠI VIỆT P2 - TẬP 89, 90</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130110000 +0700" stop="20261130113000 +0700">
+    <title lang="vi">KHOA GIÁO: NHỮNG ĐIỀU TỬ TẾ - TẬP 17, 18, 19, 20</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130113000 +0700" stop="20261130120000 +0700">
+    <title lang="vi">PHIM HOẠT HÌNH: GIA ĐÌNH NOVA THÁM HIỂM KHÔNG GIAN - TẬP 12</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130120000 +0700" stop="20261130123000 +0700">
+    <title lang="vi">KHOA GIÁO: NHÂN TÀI ĐẠI VIỆT P2 - TẬP 91, 92</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130123000 +0700" stop="20261130130000 +0700">
+    <title lang="vi">PHIM TRUYỆN: BIỆT ĐỘI 12A1 - TẬP 32</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130130000 +0700" stop="20261130133000 +0700">
+    <title lang="vi">GIẢI TRÍ: KHOA HỌC CÙNG BRAIN CAFÉ - TẬP 19</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130133000 +0700" stop="20261130140000 +0700">
+    <title lang="vi">KHOA GIÁO: NHỮNG ĐIỀU TỬ TẾ - TẬP 21, 22, 23, 24</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130140000 +0700" stop="20261130143000 +0700">
+    <title lang="vi">PHIM HOẠT HÌNH: GIA ĐÌNH NOVA THÁM HIỂM KHÔNG GIAN - TẬP 13</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130143000 +0700" stop="20261130150000 +0700">
+    <title lang="vi">KHOA GIÁO: XIN CHÀO JADOO P3 - TẬP 3, 4</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130150000 +0700" stop="20261130153000 +0700">
+    <title lang="vi">KHOA GIÁO: NHỮNG ĐIỀU TỬ TẾ - TẬP 25, 26, 27, 28</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130153000 +0700" stop="20261130160000 +0700">
+    <title lang="vi">GIẢI TRÍ: KHOA HỌC CÙNG BRAIN CAFÉ - TẬP 20</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130160000 +0700" stop="20261130163000 +0700">
+    <title lang="vi">KHOA GIÁO: XIN CHÀO JADOO P3 - TẬP 5, 6</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130163000 +0700" stop="20261130170000 +0700">
+    <title lang="vi">PHIM HOẠT HÌNH: GIA ĐÌNH NOVA THÁM HIỂM KHÔNG GIAN - TẬP 14</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130170000 +0700" stop="20261130173000 +0700">
+    <title lang="vi">PHIM TRUYỆN: BIỆT ĐỘI 12A1 - TẬP 33</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130173000 +0700" stop="20261130180000 +0700">
+    <title lang="vi">KHOA GIÁO: NHÂN TÀI ĐẠI VIỆT P2 - TẬP 93, 94</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130180000 +0700" stop="20261130183000 +0700">
+    <title lang="vi">KHOA GIÁO: NHỮNG ĐIỀU TỬ TẾ - TẬP 29, 30, 31, 32</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130183000 +0700" stop="20261130190000 +0700">
+    <title lang="vi">PHIM HOẠT HÌNH: GIA ĐÌNH NOVA THÁM HIỂM KHÔNG GIAN - TẬP 15</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130190000 +0700" stop="20261130193000 +0700">
+    <title lang="vi">KHOA GIÁO: XIN CHÀO JADOO P3 - TẬP 7, 8</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130193000 +0700" stop="20261130200000 +0700">
+    <title lang="vi">PHIM TRUYỆN: BIỆT ĐỘI 12A1 - TẬP 34</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130200000 +0700" stop="20261130203000 +0700">
+    <title lang="vi">KHOA GIÁO: NHÂN TÀI ĐẠI VIỆT P2 - TẬP 95, 96</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130203000 +0700" stop="20261130210000 +0700">
+    <title lang="vi">GIẢI TRÍ: KHOA HỌC CÙNG BRAIN CAFÉ - TẬP 21</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130210000 +0700" stop="20261130213000 +0700">
+    <title lang="vi">PHIM HOẠT HÌNH: GIA ĐÌNH NOVA THÁM HIỂM KHÔNG GIAN - TẬP 15</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130213000 +0700" stop="20261130220000 +0700">
+    <title lang="vi">KHOA GIÁO: XIN CHÀO JADOO P3 - TẬP 7, 8</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130220000 +0700" stop="20261130223000 +0700">
+    <title lang="vi">PHIM TRUYỆN: BIỆT ĐỘI 12A1 - TẬP 34</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130223000 +0700" stop="20261130230000 +0700">
+    <title lang="vi">KHOA GIÁO: NHÂN TÀI ĐẠI VIỆT P2 - TẬP 95, 96</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130230000 +0700" stop="20261130233000 +0700">
+    <title lang="vi">GIẢI TRÍ: KHOA HỌC CÙNG BRAIN CAFÉ - TẬP 21</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="sctv19hd" channel-number="66" start="20261130233000 +0700" stop="20261201000000 +0700">
+    <title lang="vi">KHOA GIÁO: NHỮNG ĐIỀU TỬ TẾ - TẬP 29, 30, 31, 32</title> 
     <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
 </programme> 
 <programme channel="sctv20hd" channel-number="67" start="20261128000000 +0700" stop="20261128010000 +0700">
@@ -66016,6 +66492,258 @@
 <programme channel="dongnai1" channel-number="127" start="20261129233000 +0700" stop="20261130000000 +0700">
     <title lang="vi">PHIM TÀI LIỆU</title> 
     <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130000000 +0700" stop="20261130003000 +0700">
+    <title lang="vi">TOẠ ĐÀM: BÍ MẬT HẠNH PHÚC</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130003000 +0700" stop="20261130005000 +0700">
+    <title lang="vi">THẾ GIỚI ĐỘNG VẬT</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130005000 +0700" stop="20261130011000 +0700">
+    <title lang="vi">HÀNH TRÌNH NĂM CHÂU</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130011000 +0700" stop="20261130014000 +0700">
+    <title lang="vi">TỌA ĐÀM: ĐƯA PHÁP LUẬT VÀO CUỘC SỐNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130014000 +0700" stop="20261130020000 +0700">
+    <title lang="vi">BÀI HÁT TÔI YÊU</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130020000 +0700" stop="20261130022000 +0700">
+    <title lang="vi">VĂN HÓA MỘT GÓC NHÌN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130022000 +0700" stop="20261130025000 +0700">
+    <title lang="vi">TOẠ ĐÀM: PHỤ NỮ ĐẸP</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130025000 +0700" stop="20261130031000 +0700">
+    <title lang="vi">KHÁT VỌNG SỐNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130031000 +0700" stop="20261130033000 +0700">
+    <title lang="vi">PHIM TÀI LIỆU: TIỂU ĐOÀN PHÚ LỢI - NHỮNG CHIẾN CÔNG HIỂN HÁCH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130033000 +0700" stop="20261130034000 +0700">
+    <title lang="vi">CÂU CHUYỆN VĂN HÓA</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130034000 +0700" stop="20261130051500 +0700">
+    <title lang="vi">SÂN KHẤU SỐ 27 - HOA PHONG BA</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ 35 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130051500 +0700" stop="20261130053500 +0700">
+    <title lang="vi">ĐỒNG NAI SỐ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130053500 +0700" stop="20261130060500 +0700">
+    <title lang="vi">CHÀO THÀNH PHỐ ĐỒNG NAI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130060500 +0700" stop="20261130061500 +0700">
+    <title lang="vi">THẾ GIỚI ĐA CHIỀU</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130061500 +0700" stop="20261130062000 +0700">
+    <title lang="vi">BẢN TIN THỂ THAO SÁNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130062000 +0700" stop="20261130064500 +0700">
+    <title lang="vi">PHIM THIẾU NHI: THẾ GIỚI THÚ CƯNG VUI NHỘN - TẬP 1</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130064500 +0700" stop="20261130071500 +0700">
+    <title lang="vi">ĐỒNG NAI SỐ 07G00 BẢN TIN KINH TẾ NÔNG NGHIỆP</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130071500 +0700" stop="20261130074000 +0700">
+    <title lang="vi">PHIM TÀI LIỆU: TAM GIÁC SẮT - VÙNG ĐẤT HUYỀN THOẠI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130074000 +0700" stop="20261130080500 +0700">
+    <title lang="vi">VƯỜN HOA ÂM NHẠC TUỔI THƠ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130080500 +0700" stop="20261130082500 +0700">
+    <title lang="vi">KHÁT VỌNG SỐNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130082500 +0700" stop="20261130084000 +0700">
+    <title lang="vi">KHỞI NGHIỆP</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130084000 +0700" stop="20261130085000 +0700">
+    <title lang="vi">BẢN TIN THỂ THAO CẬP NHẬT</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130085000 +0700" stop="20261130091500 +0700">
+    <title lang="vi">TẠP CHÍ THIẾU NHI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130091500 +0700" stop="20261130095000 +0700">
+    <title lang="vi">TỌA ĐÀM: TRÁI TIM NGƯỜI LÍNH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 35 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130095000 +0700" stop="20261130100000 +0700">
+    <title lang="vi">CÂU CHUYỆN VĂN HOÁ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130100000 +0700" stop="20261130101000 +0700">
+    <title lang="vi">KHÁM PHÁ ĐỒNG NAI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130101000 +0700" stop="20261130103000 +0700">
+    <title lang="vi">VĂN HÓA MỘT GÓC NHÌN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130103000 +0700" stop="20261130105000 +0700">
+    <title lang="vi">BẢN TIN CHÍNH PHỦ TUẦN QUA</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130105000 +0700" stop="20261130111500 +0700">
+    <title lang="vi">KHÚC HÁT TUỔI THƠ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130111500 +0700" stop="20261130112500 +0700">
+    <title lang="vi">BẢN TIN TIÊU ĐIỂM KINH TẾ THẾ GIỚI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130112500 +0700" stop="20261130113000 +0700">
+    <title lang="vi">ĐIỂM SÁNG Y TẾ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130113000 +0700" stop="20261130114500 +0700">
+    <title lang="vi">PHÓNG SỰ: PHÒNG NGỪA, GIẢM THIỂU TRẺ EM LAO ĐỘNG SỚM TRÁI QUY ĐỊNH CỦA PHÁP LUẬT TRÊN ĐỊA BÀN THÀNH PHỐ ĐỒNG NAI NĂM 2026</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130114500 +0700" stop="20261130120500 +0700">
+    <title lang="vi">CHUYỂN ĐỘNG THÀNH PHỐ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130120500 +0700" stop="20261130121500 +0700">
+    <title lang="vi">THẾ GIỚI CẬP NHẬT TRƯA</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130121500 +0700" stop="20261130122000 +0700">
+    <title lang="vi">BẢN TIN THỂ THAO TRƯA</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130122000 +0700" stop="20261130130500 +0700">
+    <title lang="vi">PHIM TRUYỆN: PHÍA SAU BÓNG TỐI - TẬP 17</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130130500 +0700" stop="20261130135000 +0700">
+    <title lang="vi">PHIM VIỆT NAM: NỖI ĐAU CỦA HẠNH PHÚC - TẬP 16</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130135000 +0700" stop="20261130141000 +0700">
+    <title lang="vi">TIẾNG XTIÊNG - TÌM HIỂU VĂN HÓA CÁC DÂN TỘC VIỆT NAM</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130141000 +0700" stop="20261130144000 +0700">
+    <title lang="vi">SẮC MÀU PHƯƠNG TÂY</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130144000 +0700" stop="20261130150000 +0700">
+    <title lang="vi">KHÁT VỌNG SỐNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130150000 +0700" stop="20261130153000 +0700">
+    <title lang="vi">TOẠ ĐÀM: RẠNG DANH ĐỒNG NAI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130153000 +0700" stop="20261130155000 +0700">
+    <title lang="vi">KHÚC HÁT TUỔI THƠ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130155000 +0700" stop="20261130161500 +0700">
+    <title lang="vi">PHIM THIẾU NHI : THẾ GIỚI THÚ CƯNG VUI NHỘN - TẬP 1</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130161500 +0700" stop="20261130163000 +0700">
+    <title lang="vi">CHƯƠNG TRÌNH TIẾNG HOA</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130163000 +0700" stop="20261130164500 +0700">
+    <title lang="vi">KHỞI NGHIỆP</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130164500 +0700" stop="20261130171000 +0700">
+    <title lang="vi">VƯỜN HOA ÂM NHẠC TUỔI THƠ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130171000 +0700" stop="20261130173000 +0700">
+    <title lang="vi">VĂN HÓA MỘT GÓC NHÌN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130173000 +0700" stop="20261130174500 +0700">
+    <title lang="vi">KHÁM PHÁ ĐỒNG NAI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130174500 +0700" stop="20261130180000 +0700">
+    <title lang="vi">GÓC NHÌN THẲNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130180000 +0700" stop="20261130183000 +0700">
+    <title lang="vi">THỜI SỰ TỐI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130183000 +0700" stop="20261130184000 +0700">
+    <title lang="vi">THẾ GIỚI CHUYỂN ĐỘNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130184000 +0700" stop="20261130185000 +0700">
+    <title lang="vi">BẢN TIN THỂ THAO TỐI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130185000 +0700" stop="20261130190500 +0700">
+    <title lang="vi">PHÓNG SỰ: THĂNG LONG TRONG NỖI NHỚ NGƯỜI PHƯƠNG NAM</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130190500 +0700" stop="20261130195000 +0700">
+    <title lang="vi">PHIM VIỆT CỦA MỌI NHÀ: BÁC BA PHI PHIÊU LƯU KÝ - TẬP 18</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130195000 +0700" stop="20261130200500 +0700">
+    <title lang="vi">BẢN TIN KINH TẾ NÔNG NGHIỆP</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130200500 +0700" stop="20261130201000 +0700">
+    <title lang="vi">BẢN TIN THỜI TIẾT</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130201000 +0700" stop="20261130210000 +0700">
+    <title lang="vi">PHIM TRUYỆN: PHI HỒ NGOẠI TRUYỆN - TẬP 18</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 50 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130210000 +0700" stop="20261130212500 +0700">
+    <title lang="vi">CÂU CHUYỆN BỐN PHƯƠNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130212500 +0700" stop="20261130214000 +0700">
+    <title lang="vi">GÓC NHÌN THẲNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130214000 +0700" stop="20261130220000 +0700">
+    <title lang="vi">VĂN HOÁ MỘT GÓC NHÌN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130220000 +0700" stop="20261130224000 +0700">
+    <title lang="vi">TIN TỨC TRONG NGÀY</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 40 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130224000 +0700" stop="20261130233000 +0700">
+    <title lang="vi">PHIM TRUYỆN: ĐUA NHAU LÀM GIÀU - TẬP 37</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 50 phút.</desc> 
+</programme> 
+<programme channel="dongnai1" channel-number="127" start="20261130233000 +0700" stop="20261130235900 +0700">
+    <title lang="vi">PHIM TÀI LIỆU: TAM GIÁC SẮT - VÙNG ĐẤT HUYỀN THOẠI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 29 phút.</desc> 
 </programme> 
 <programme channel="dongnai2" channel-number="128" start="20261128000000 +0700" stop="20261128003000 +0700">
     <title lang="vi">TỌA ĐÀM</title> 
