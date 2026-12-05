@@ -2,22 +2,22 @@
 <tv><channel id="vtv1hd">
     <display-name lang="vi">VTV1</display-name> 
     <display-number>1</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtv1hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/vtv1hd.jpg" />
 </channel> 
 <channel id="vtv2hd">
     <display-name lang="vi">VTV2</display-name> 
     <display-number>2</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vtv2hd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/vtv2hd.jpg" />
 </channel> 
 <channel id="vtv3hd">
     <display-name lang="vi">VTV3</display-name> 
     <display-number>3</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vtv3hd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/vtv3hd.jpg" />
 </channel> 
 <channel id="vtv4hd">
     <display-name lang="vi">VTV4</display-name> 
     <display-number>4</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtv4hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/vtv4hd.jpg" />
 </channel> 
 <channel id="vtv5hd">
     <display-name lang="vi">VTV5</display-name> 
@@ -27,7 +27,7 @@
 <channel id="vtv6hd">
     <display-name lang="vi">VTV6</display-name> 
     <display-number>6</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vtv6hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/vtv6hd.png" />
 </channel> 
 <channel id="vtv7hd">
     <display-name lang="vi">VTV7</display-name> 
@@ -37,12 +37,12 @@
 <channel id="vtv8hd">
     <display-name lang="vi">VTV8</display-name> 
     <display-number>8</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vtv8hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/vtv8hd.jpg" />
 </channel> 
 <channel id="vtv9hd">
     <display-name lang="vi">VTV9</display-name> 
     <display-number>9</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vtv9hd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/vtv9hd.jpg" />
 </channel> 
 <channel id="vtv10hd">
     <display-name lang="vi">VTV10</display-name> 
@@ -52,7 +52,7 @@
 <channel id="vtv5hdtn">
     <display-name lang="vi">VTV5 - Tây Nguyên</display-name> 
     <display-number>11</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vtv5hdtn.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/vtv5hdtn.jpg" />
 </channel> 
 <channel id="vtv5hdtnb">
     <display-name lang="vi">VTV5 - Tây Nam Bộ</display-name> 
@@ -62,62 +62,62 @@
 <channel id="vietnamtoday">
     <display-name lang="vi">VIETNAM TODAY</display-name> 
     <display-number>13</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vietnamtoday.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/vietnamtoday.jpg" />
 </channel> 
 <channel id="antvhd">
     <display-name lang="vi">ANTV HD</display-name> 
     <display-number>14</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/antv.png" />
+    <icon src="http://image2.blaosolar.vn/logo/antv.png" />
 </channel> 
 <channel id="qpvnhd">
     <display-name lang="vi">QPVN HD</display-name> 
     <display-number>15</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/qpvnhd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/qpvnhd.jpg" />
 </channel> 
 <channel id="onviegiaitri">
     <display-name lang="vi">ON Vie Giải Trí</display-name> 
     <display-number>16</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/on-viegiaitri.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-viegiaitri.jpg" />
 </channel> 
 <channel id="onphimviet">
     <display-name lang="vi">ON Phim Việt</display-name> 
     <display-number>17</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/on-phimviet.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-phimviet.jpg" />
 </channel> 
 <channel id="onsports">
     <display-name lang="vi">ON Sports HD</display-name> 
     <display-number>18</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-sports.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/on-sports.jpg" />
 </channel> 
 <channel id="onmovies">
     <display-name lang="vi">ON Movies</display-name> 
     <display-number>19</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/on-movies.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-movies.jpg" />
 </channel> 
 <channel id="onechannel">
     <display-name lang="vi">ON Echannel</display-name> 
     <display-number>20</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-echannel.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/on-echannel.jpg" />
 </channel> 
 <channel id="onsportsplus">
     <display-name lang="vi">ON Sports+</display-name> 
     <display-number>21</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/on-sportsplus.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/on-sportsplus.jpg" />
 </channel> 
 <channel id="ono2tv">
     <display-name lang="vi">ON O2TV</display-name> 
     <display-number>22</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-o2tv.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-o2tv.jpg" />
 </channel> 
 <channel id="onbibi">
     <display-name lang="vi">ON BiBi</display-name> 
     <display-number>23</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-bibi.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-bibi.jpg" />
 </channel> 
 <channel id="oninfotv">
     <display-name lang="vi">ON Info TV</display-name> 
     <display-number>24</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-infotv.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-infotv.jpg" />
 </channel> 
 <channel id="oncine">
     <display-name lang="vi">ON Cine</display-name> 
@@ -127,7 +127,7 @@
 <channel id="onstyle">
     <display-name lang="vi">On Style</display-name> 
     <display-number>26</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-style.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-style.jpg" />
 </channel> 
 <channel id="onmusic">
     <display-name lang="vi">ON Music</display-name> 
@@ -137,7 +137,7 @@
 <channel id="onfootball">
     <display-name lang="vi">ON Football HD</display-name> 
     <display-number>28</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/on-football.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-football.jpg" />
 </channel> 
 <channel id="ontrending">
     <display-name lang="vi">ON Trending</display-name> 
@@ -147,32 +147,32 @@
 <channel id="onsportsnews">
     <display-name lang="vi">ON Sports News</display-name> 
     <display-number>30</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-sportsnews.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-sportsnews.jpg" />
 </channel> 
 <channel id="onviedramas">
     <display-name lang="vi">ON Vie DRAMAS</display-name> 
     <display-number>31</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/on-viedramas.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/on-viedramas.jpg" />
 </channel> 
 <channel id="onvfamily">
     <display-name lang="vi">ON VFamily</display-name> 
     <display-number>32</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/on-vfamily.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/on-vfamily.jpg" />
 </channel> 
 <channel id="onkids">
     <display-name lang="vi">ON Kids</display-name> 
     <display-number>33</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-kids.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-kids.jpg" />
 </channel> 
 <channel id="onlife">
     <display-name lang="vi">ON Life</display-name> 
     <display-number>34</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-life.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-life.jpg" />
 </channel> 
 <channel id="ongolf">
     <display-name lang="vi">ON Golf</display-name> 
     <display-number>35</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/on-golf.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/on-golf.jpg" />
 </channel> 
 <channel id="htv1">
     <display-name lang="vi">HTV1</display-name> 
@@ -182,7 +182,7 @@
 <channel id="htv2hd">
     <display-name lang="vi">HTV2 HD</display-name> 
     <display-number>37</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/htv2hd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/htv2hd.jpg" />
 </channel> 
 <channel id="htv3">
     <display-name lang="vi">HTV3</display-name> 
@@ -197,17 +197,17 @@
 <channel id="htv5">
     <display-name lang="vi">HTV5 Bchannel</display-name> 
     <display-number>40</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/htv5.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/htv5.jpg" />
 </channel> 
 <channel id="htv7hd">
     <display-name lang="vi">HTV7 HD</display-name> 
     <display-number>41</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/htv7hd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/htv7hd.jpg" />
 </channel> 
 <channel id="htv9hd">
     <display-name lang="vi">HTV9 HD</display-name> 
     <display-number>42</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/htv9hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/htv9hd.jpg" />
 </channel> 
 <channel id="htvthethaohd">
     <display-name lang="vi">HTV Thể Thao HD</display-name> 
@@ -222,17 +222,17 @@
 <channel id="htvcthuanviethd">
     <display-name lang="vi">HTVC Thuần Việt HD</display-name> 
     <display-number>45</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/htvcthuanviethd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/htvcthuanviethd.jpg" />
 </channel> 
 <channel id="htvcgiadinhhd">
     <display-name lang="vi">HTVC Gia Đình HD</display-name> 
     <display-number>46</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/htvcphunuhd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/htvcphunuhd.jpg" />
 </channel> 
 <channel id="htvcphunuhd">
     <display-name lang="vi">HTVC Phụ Nữ HD</display-name> 
     <display-number>47</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/htvcphunuhd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/htvcphunuhd.jpg" />
 </channel> 
 <channel id="htvcdulichhd">
     <display-name lang="vi">HTVC Du Lịch HD</display-name> 
@@ -242,7 +242,7 @@
 <channel id="htvcplushd">
     <display-name lang="vi">HTVC Plus HD</display-name> 
     <display-number>49</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/htvcplushd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/htvcplushd.jpg" />
 </channel> 
 <channel id="sctv1hd">
     <display-name lang="vi">SCTV1 HD</display-name> 
@@ -252,22 +252,22 @@
 <channel id="sctv2hd">
     <display-name lang="vi">SCTV2 HD</display-name> 
     <display-number>51</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv2hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv2hd.png" />
 </channel> 
 <channel id="sctv3hd">
     <display-name lang="vi">SCTV3 HD</display-name> 
     <display-number>52</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv3hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv3hd.png" />
 </channel> 
 <channel id="sctv4hd">
     <display-name lang="vi">SCTV4 HD</display-name> 
     <display-number>53</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv4hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv4hd.png" />
 </channel> 
 <channel id="sctv6hd">
     <display-name lang="vi">SCTV6 HD</display-name> 
     <display-number>54</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv6hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv6hd.png" />
 </channel> 
 <channel id="sctv7hd">
     <display-name lang="vi">SCTV7 HD</display-name> 
@@ -277,77 +277,77 @@
 <channel id="sctv8hd">
     <display-name lang="vi">SCTV8 HD</display-name> 
     <display-number>56</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sctv8hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sctv8hd.png" />
 </channel> 
 <channel id="sctv9hd">
     <display-name lang="vi">SCTV9 HD</display-name> 
     <display-number>57</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv9hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv9hd.png" />
 </channel> 
 <channel id="sctv11hd">
     <display-name lang="vi">SCTV11 HD</display-name> 
     <display-number>58</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv11hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv11hd.png" />
 </channel> 
 <channel id="sctv12hd">
     <display-name lang="vi">SCTV12 HD</display-name> 
     <display-number>59</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv12hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv12hd.png" />
 </channel> 
 <channel id="sctv13hd">
     <display-name lang="vi">SCTV13 HD</display-name> 
     <display-number>60</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sctv13hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv13hd.png" />
 </channel> 
 <channel id="sctv14hd">
     <display-name lang="vi">SCTV14 HD</display-name> 
     <display-number>61</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv14hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv14hd.png" />
 </channel> 
 <channel id="sctv15hd">
     <display-name lang="vi">SCTV15 HD</display-name> 
     <display-number>62</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sctv15hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv15hd.png" />
 </channel> 
 <channel id="sctv16hd">
     <display-name lang="vi">SCTV16 HD</display-name> 
     <display-number>63</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sctv16hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv16hd.png" />
 </channel> 
 <channel id="sctv17hd">
     <display-name lang="vi">SCTV17 HD</display-name> 
     <display-number>64</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv17hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sctv17hd.png" />
 </channel> 
 <channel id="sctv18hd">
     <display-name lang="vi">SCTV18 HD</display-name> 
     <display-number>65</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv18hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv18hd.png" />
 </channel> 
 <channel id="sctv19hd">
     <display-name lang="vi">SCTV19 HD</display-name> 
     <display-number>66</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv19hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv19hd.png" />
 </channel> 
 <channel id="sctv20hd">
     <display-name lang="vi">SCTV20 HD</display-name> 
     <display-number>67</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv20hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sctv20hd.png" />
 </channel> 
 <channel id="sctv21hd">
     <display-name lang="vi">SCTV21 HD</display-name> 
     <display-number>68</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sctv21hd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv21hd.jpg" />
 </channel> 
 <channel id="sctv22hd">
     <display-name lang="vi">SCTV22 HD</display-name> 
     <display-number>69</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv22hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv22hd.png" />
 </channel> 
 <channel id="sctvhdpth">
     <display-name lang="vi">SCTV HD Phim Tổng Hợp</display-name> 
     <display-number>70</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctvhdpth.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctvhdpth.png" />
 </channel> 
 <channel id="axnhd">
     <display-name lang="vi">AXN HD</display-name> 
@@ -357,22 +357,22 @@
 <channel id="hbohd">
     <display-name lang="vi">HBO HD</display-name> 
     <display-number>72</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/hbohd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/hbohd.png" />
 </channel> 
 <channel id="cinemaxhd">
     <display-name lang="vi">Cinemax HD</display-name> 
     <display-number>73</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/cinemaxhd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/cinemaxhd.png" />
 </channel> 
 <channel id="warnertvhd">
     <display-name lang="vi">Warner TV HD</display-name> 
     <display-number>74</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/warnertvhd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/warnertvhd.jpg" />
 </channel> 
 <channel id="cinemaworldhd">
     <display-name lang="vi">Cinema World HD</display-name> 
     <display-number>75</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/cinemaworldhd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/cinemaworldhd.jpg" />
 </channel> 
 <channel id="animalhd">
     <display-name lang="vi">Animal Planet HD</display-name> 
@@ -392,37 +392,37 @@
 <channel id="bbcworldnews">
     <display-name lang="vi">BBC World News</display-name> 
     <display-number>79</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/bbcnews.png" />
+    <icon src="http://image3.blaosolar.vn/logo/bbcnews.png" />
 </channel> 
 <channel id="dmax">
     <display-name lang="vi">Dmax</display-name> 
     <display-number>80</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/dmax.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/dmax.jpg" />
 </channel> 
 <channel id="discoveryasiahd">
     <display-name lang="vi">Discovery Asia HD</display-name> 
     <display-number>81</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/discoveryasiahd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/discoveryasiahd.jpg" />
 </channel> 
 <channel id="discoveryhd">
     <display-name lang="vi">Discovery Channel HD</display-name> 
     <display-number>82</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/discoveryhd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/discoveryhd.jpg" />
 </channel> 
 <channel id="tlchd">
     <display-name lang="vi">Travel &amp; Living HD</display-name> 
     <display-number>83</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/tlc.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/tlc.jpg" />
 </channel> 
 <channel id="cbeebies">
     <display-name lang="vi">Cbeebies</display-name> 
     <display-number>84</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/cbeebies.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/cbeebies.jpg" />
 </channel> 
 <channel id="davinci">
     <display-name lang="vi">DaVinci HD</display-name> 
     <display-number>85</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/davinci.png" />
+    <icon src="http://image3.blaosolar.vn/logo/davinci.png" />
 </channel> 
 <channel id="cartoonhd">
     <display-name lang="vi">Cartoon Network HD</display-name> 
@@ -442,7 +442,7 @@
 <channel id="afnhd">
     <display-name lang="vi">AFN HD</display-name> 
     <display-number>89</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/afnhd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/afnhd.png" />
 </channel> 
 <channel id="kbsworld">
     <display-name lang="vi">KBS World</display-name> 
@@ -452,17 +452,17 @@
 <channel id="outdoorhd">
     <display-name lang="vi">Outdoor Channel HD</display-name> 
     <display-number>91</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/outdoorhd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/outdoorhd.jpg" />
 </channel> 
 <channel id="boxmovie1">
     <display-name lang="vi">Box Movie 1</display-name> 
     <display-number>92</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/boxmovie1.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/boxmovie1.jpg" />
 </channel> 
 <channel id="hollywoodclassics">
     <display-name lang="vi">Hollywood Classics</display-name> 
     <display-number>93</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/hollywoodclassics.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/hollywoodclassics.jpg" />
 </channel> 
 <channel id="woman">
     <display-name lang="vi">Woman HD</display-name> 
@@ -472,27 +472,27 @@
 <channel id="boxhits">
     <display-name lang="vi">Box Hits HD</display-name> 
     <display-number>95</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/boxhits.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/boxhits.jpg" />
 </channel> 
 <channel id="musicbox">
     <display-name lang="vi">Music Box HD</display-name> 
     <display-number>96</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/musicbox.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/musicbox.jpg" />
 </channel> 
 <channel id="dreamworks">
     <display-name lang="vi">Dreamworks HD</display-name> 
     <display-number>97</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/dreamworks.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/dreamworks.jpg" />
 </channel> 
 <channel id="historyhd">
     <display-name lang="vi">History HD</display-name> 
     <display-number>98</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/historyhd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/historyhd.jpg" />
 </channel> 
 <channel id="kix">
     <display-name lang="vi">Kix HD</display-name> 
     <display-number>99</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/kix.png" />
+    <icon src="http://image4.blaosolar.vn/logo/kix.png" />
 </channel> 
 <channel id="hgtv">
     <display-name lang="vi">HGTV</display-name> 
@@ -507,42 +507,42 @@
 <channel id="abcaustralia">
     <display-name lang="vi">ABC Australia</display-name> 
     <display-number>102</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/abcaustralia.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/abcaustralia.jpg" />
 </channel> 
 <channel id="arirang">
     <display-name lang="vi">Arirang</display-name> 
     <display-number>103</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/arirang.png" />
+    <icon src="http://image1.blaosolar.vn/logo/arirang.png" />
 </channel> 
 <channel id="bloomberg">
     <display-name lang="vi">Bloomberg</display-name> 
     <display-number>104</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/bloomberg.png" />
+    <icon src="http://image1.blaosolar.vn/logo/bloomberg.png" />
 </channel> 
 <channel id="cnn">
     <display-name lang="vi">CNN</display-name> 
     <display-number>105</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/cnn.png" />
+    <icon src="http://image1.blaosolar.vn/logo/cnn.png" />
 </channel> 
 <channel id="cna">
     <display-name lang="vi">Channel News Asia</display-name> 
     <display-number>106</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/cna.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/cna.jpg" />
 </channel> 
 <channel id="cnbc">
     <display-name lang="vi">CNBC</display-name> 
     <display-number>107</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/cnbc.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/cnbc.jpg" />
 </channel> 
 <channel id="nhkworld">
     <display-name lang="vi">NHK World</display-name> 
     <display-number>108</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/nhkworld.png" />
+    <icon src="http://image3.blaosolar.vn/logo/nhkworld.png" />
 </channel> 
 <channel id="france24eng">
     <display-name lang="vi">France 24 English</display-name> 
     <display-number>109</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/france24eng.png" />
+    <icon src="http://image1.blaosolar.vn/logo/france24eng.png" />
 </channel> 
 <channel id="tv5monde">
     <display-name lang="vi">TV5 Monde</display-name> 
@@ -552,7 +552,7 @@
 <channel id="spotv1">
     <display-name lang="vi">SPOTV1 HD</display-name> 
     <display-number>111</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/spotv1.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/spotv1.jpg" />
 </channel> 
 <channel id="spotv2">
     <display-name lang="vi">SPOTV2 HD</display-name> 
@@ -562,7 +562,7 @@
 <channel id="anvienhd">
     <display-name lang="vi">An Viên HD</display-name> 
     <display-number>113</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/anvien.png" />
+    <icon src="http://image3.blaosolar.vn/logo/anvien.png" />
 </channel> 
 <channel id="angiang1">
     <display-name lang="vi">An Giang 1</display-name> 
@@ -572,52 +572,52 @@
 <channel id="angiang2">
     <display-name lang="vi">An Giang 2</display-name> 
     <display-number>115</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/angiang2.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/angiang2.jpg" />
 </channel> 
 <channel id="angiang3">
     <display-name lang="vi">An Giang 3</display-name> 
     <display-number>116</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/angiang3.png" />
+    <icon src="http://image4.blaosolar.vn/logo/angiang3.png" />
 </channel> 
 <channel id="bacninh">
     <display-name lang="vi">Bắc Ninh</display-name> 
     <display-number>117</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/bacninh.png" />
+    <icon src="http://image3.blaosolar.vn/logo/bacninh.png" />
 </channel> 
 <channel id="camau">
     <display-name lang="vi">Cà Mau</display-name> 
     <display-number>118</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/camau.png" />
+    <icon src="http://image2.blaosolar.vn/logo/camau.png" />
 </channel> 
 <channel id="cantho1">
     <display-name lang="vi">Cần Thơ 1</display-name> 
     <display-number>119</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/cantho1.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/cantho1.jpg" />
 </channel> 
 <channel id="cantho2">
     <display-name lang="vi">Cần Thơ 2</display-name> 
     <display-number>120</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/cantho2.png" />
+    <icon src="http://image4.blaosolar.vn/logo/cantho2.png" />
 </channel> 
 <channel id="cantho3">
     <display-name lang="vi">Cần Thơ 3</display-name> 
     <display-number>121</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/cantho3.png" />
+    <icon src="http://image2.blaosolar.vn/logo/cantho3.png" />
 </channel> 
 <channel id="caobang">
     <display-name lang="vi">Cao Bằng</display-name> 
     <display-number>122</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/caobang.png" />
+    <icon src="http://image4.blaosolar.vn/logo/caobang.png" />
 </channel> 
 <channel id="danang1">
     <display-name lang="vi">Đà Nẵng 1</display-name> 
     <display-number>123</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/danang1.png" />
+    <icon src="http://image2.blaosolar.vn/logo/danang1.png" />
 </channel> 
 <channel id="danang2">
     <display-name lang="vi">Đà Nẵng 2</display-name> 
     <display-number>124</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/danang2.png" />
+    <icon src="http://image1.blaosolar.vn/logo/danang2.png" />
 </channel> 
 <channel id="daklak">
     <display-name lang="vi">Đắk Lắk</display-name> 
@@ -627,7 +627,7 @@
 <channel id="dienbien">
     <display-name lang="vi">Điện Biên</display-name> 
     <display-number>126</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/dienbien.png" />
+    <icon src="http://image3.blaosolar.vn/logo/dienbien.png" />
 </channel> 
 <channel id="dongnai1">
     <display-name lang="vi">Đồng Nai 1</display-name> 
@@ -637,17 +637,17 @@
 <channel id="dongnai2">
     <display-name lang="vi">Đồng Nai 2</display-name> 
     <display-number>128</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/dongnai2.png" />
+    <icon src="http://image1.blaosolar.vn/logo/dongnai2.png" />
 </channel> 
 <channel id="dongthap1">
     <display-name lang="vi">Đồng Tháp 1</display-name> 
     <display-number>129</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/dongthap1.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/dongthap1.jpg" />
 </channel> 
 <channel id="dongthap2">
     <display-name lang="vi">Đồng Tháp 2</display-name> 
     <display-number>130</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/dongthap2.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/dongthap2.jpg" />
 </channel> 
 <channel id="gialai">
     <display-name lang="vi">Gia Lai</display-name> 
@@ -657,52 +657,52 @@
 <channel id="hanoi1">
     <display-name lang="vi">Hà Nội 1</display-name> 
     <display-number>132</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/hanoi1.png" />
+    <icon src="http://image1.blaosolar.vn/logo/hanoi1.png" />
 </channel> 
 <channel id="hanoi2">
     <display-name lang="vi">Hà Nội 2</display-name> 
     <display-number>133</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/hanoi2.png" />
+    <icon src="http://image2.blaosolar.vn/logo/hanoi2.png" />
 </channel> 
 <channel id="hatinh">
     <display-name lang="vi">Hà Tĩnh</display-name> 
     <display-number>134</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/hatinh.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/hatinh.jpg" />
 </channel> 
 <channel id="haiphong">
     <display-name lang="vi">Hải Phòng</display-name> 
     <display-number>135</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/haiphong.png" />
+    <icon src="http://image4.blaosolar.vn/logo/haiphong.png" />
 </channel> 
 <channel id="haiphong3">
     <display-name lang="vi">Hải Phòng 3</display-name> 
     <display-number>136</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/haiphong3.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/haiphong3.jpg" />
 </channel> 
 <channel id="hue">
     <display-name lang="vi">Huế</display-name> 
     <display-number>137</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/hue.png" />
+    <icon src="http://image1.blaosolar.vn/logo/hue.png" />
 </channel> 
 <channel id="hungyen">
     <display-name lang="vi">Hưng Yên</display-name> 
     <display-number>138</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/hungyen.png" />
+    <icon src="http://image4.blaosolar.vn/logo/hungyen.png" />
 </channel> 
 <channel id="tuyenquang">
     <display-name lang="vi">Tuyên Quang</display-name> 
     <display-number>139</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/tuyenquang.png" />
+    <icon src="http://image3.blaosolar.vn/logo/tuyenquang.png" />
 </channel> 
 <channel id="khanhhoa">
     <display-name lang="vi">Khánh Hòa</display-name> 
     <display-number>140</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/khanhhoa.png" />
+    <icon src="http://image1.blaosolar.vn/logo/khanhhoa.png" />
 </channel> 
 <channel id="khanhhoa1">
     <display-name lang="vi">Khánh Hòa 1</display-name> 
     <display-number>141</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/khanhhoa1.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/khanhhoa1.jpg" />
 </channel> 
 <channel id="laichau">
     <display-name lang="vi">Lai Châu</display-name> 
@@ -712,12 +712,12 @@
 <channel id="laocai">
     <display-name lang="vi">Lào Cai</display-name> 
     <display-number>143</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/laocai.png" />
+    <icon src="http://image1.blaosolar.vn/logo/laocai.png" />
 </channel> 
 <channel id="lamdong1">
     <display-name lang="vi">Lâm Đồng 1</display-name> 
     <display-number>144</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/lamdong1.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/lamdong1.jpg" />
 </channel> 
 <channel id="lamdong2">
     <display-name lang="vi">Lâm Đồng 2</display-name> 
@@ -727,7 +727,7 @@
 <channel id="langson">
     <display-name lang="vi">Lạng Sơn</display-name> 
     <display-number>146</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/langson.png" />
+    <icon src="http://image3.blaosolar.vn/logo/langson.png" />
 </channel> 
 <channel id="nghean">
     <display-name lang="vi">Nghệ An</display-name> 
@@ -737,67 +737,67 @@
 <channel id="ninhbinh">
     <display-name lang="vi">Ninh Bình</display-name> 
     <display-number>148</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/ninhbinh.png" />
+    <icon src="http://image4.blaosolar.vn/logo/ninhbinh.png" />
 </channel> 
 <channel id="phutho">
     <display-name lang="vi">Phú Thọ</display-name> 
     <display-number>149</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/phutho.png" />
+    <icon src="http://image3.blaosolar.vn/logo/phutho.png" />
 </channel> 
 <channel id="quangngai">
     <display-name lang="vi">Quảng Ngãi</display-name> 
     <display-number>150</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/quangngai.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/quangngai.jpg" />
 </channel> 
 <channel id="quangngai2">
     <display-name lang="vi">Quảng Ngãi 2</display-name> 
     <display-number>151</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/quangngai2.png" />
+    <icon src="http://image3.blaosolar.vn/logo/quangngai2.png" />
 </channel> 
 <channel id="quangninh1">
     <display-name lang="vi">Quảng Ninh 1</display-name> 
     <display-number>152</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/quangninh1.png" />
+    <icon src="http://image3.blaosolar.vn/logo/quangninh1.png" />
 </channel> 
 <channel id="quangninh3">
     <display-name lang="vi">Quảng Ninh 3</display-name> 
     <display-number>153</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/quangninh3.png" />
+    <icon src="http://image4.blaosolar.vn/logo/quangninh3.png" />
 </channel> 
 <channel id="quangtri">
     <display-name lang="vi">Quảng Trị</display-name> 
     <display-number>154</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/quangtri.webp" />
+    <icon src="http://image3.blaosolar.vn/logo/quangtri.webp" />
 </channel> 
 <channel id="sonla">
     <display-name lang="vi">Sơn La</display-name> 
     <display-number>155</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/sonla.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sonla.png" />
 </channel> 
 <channel id="tayninh1">
     <display-name lang="vi">Tây Ninh 1</display-name> 
     <display-number>156</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/tayninh1.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/tayninh1.jpg" />
 </channel> 
 <channel id="thainguyen">
     <display-name lang="vi">Thái Nguyên</display-name> 
     <display-number>157</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/thainguyen.png" />
+    <icon src="http://image1.blaosolar.vn/logo/thainguyen.png" />
 </channel> 
 <channel id="thanhhoa">
     <display-name lang="vi">Thanh Hóa</display-name> 
     <display-number>158</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/thanhhoa.png" />
+    <icon src="http://image4.blaosolar.vn/logo/thanhhoa.png" />
 </channel> 
 <channel id="vinhlong1hd">
     <display-name lang="vi">Vĩnh Long 1 HD</display-name> 
     <display-number>159</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vinhlong1hd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vinhlong1hd.jpg" />
 </channel> 
 <channel id="vinhlong2hd">
     <display-name lang="vi">Vĩnh Long 2 HD</display-name> 
     <display-number>160</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vinhlong2hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/vinhlong2hd.jpg" />
 </channel> 
 <channel id="vinhlong3hd">
     <display-name lang="vi">Vĩnh Long 3 HD</display-name> 
@@ -807,12 +807,12 @@
 <channel id="vinhlong4hd">
     <display-name lang="vi">Vĩnh Long 4 HD</display-name> 
     <display-number>162</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vinhlong4hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/vinhlong4hd.png" />
 </channel> 
 <channel id="vinhlong5hd">
     <display-name lang="vi">Vĩnh Long 5 HD</display-name> 
     <display-number>163</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vinhlong5hd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/vinhlong5hd.jpg" />
 </channel> 
 <channel id="360c1">
     <display-name lang="vi">TV360 C1 Châu Âu</display-name> 
@@ -832,17 +832,17 @@
 <channel id="360thethaochaua">
     <display-name lang="vi">TV360 Thể Thao Châu Á</display-name> 
     <display-number>167</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/360thethaochaua.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/360thethaochaua.jpg" />
 </channel> 
 <channel id="360congthuc1">
     <display-name lang="vi">TV360 Công Thức 1</display-name> 
     <display-number>168</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360congthuc1.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360congthuc1.jpg" />
 </channel> 
 <channel id="360bundesliga">
     <display-name lang="vi">TV360 Bundesliga</display-name> 
     <display-number>169</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360bundesliga.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360bundesliga.jpg" />
 </channel> 
 <channel id="360golf">
     <display-name lang="vi">TV360 Golf</display-name> 
@@ -852,17 +852,17 @@
 <channel id="360tennis">
     <display-name lang="vi">TV360 Tennis</display-name> 
     <display-number>171</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/360tennis.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360tennis.jpg" />
 </channel> 
 <channel id="360phimviet">
     <display-name lang="vi">TV360 Phim Việt</display-name> 
     <display-number>172</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/360phimviet.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360phimviet.jpg" />
 </channel> 
 <channel id="360phimaumy">
     <display-name lang="vi">TV360 Phim Âu Mỹ</display-name> 
     <display-number>173</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360phimaumy.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360phimaumy.jpg" />
 </channel> 
 <channel id="360hoathinh">
     <display-name lang="vi">TV360 Hoạt Hình</display-name> 
@@ -872,72 +872,72 @@
 <channel id="360phimhoangu">
     <display-name lang="vi">TV360 Phim Hoa Ngữ</display-name> 
     <display-number>175</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360phimhoangu.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/360phimhoangu.jpg" />
 </channel> 
 <channel id="360hanhdongchaua">
     <display-name lang="vi">TV360 Hành Động Châu Á</display-name> 
     <display-number>176</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360hanhdongchaua.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/360hanhdongchaua.jpg" />
 </channel> 
 <channel id="360kdrama">
     <display-name lang="vi">TV360 K-Drama</display-name> 
     <display-number>177</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360kdrama.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360kdrama.jpg" />
 </channel> 
 <channel id="360haitinhcam">
     <display-name lang="vi">TV360 Hài - Tình Cảm</display-name> 
     <display-number>178</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360haitinhcam.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360haitinhcam.jpg" />
 </channel> 
 <channel id="360phimkinhdien">
     <display-name lang="vi">TV360 Phim Kinh Điển</display-name> 
     <display-number>179</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360phimkinhdien.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360phimkinhdien.jpg" />
 </channel> 
 <channel id="360anime">
     <display-name lang="vi">TV360 Anime</display-name> 
     <display-number>180</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/360anime.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/360anime.jpg" />
 </channel> 
 <channel id="vtvgovuive">
     <display-name lang="vi">VTVgo Vui Vẻ</display-name> 
     <display-number>181</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vtvgovuive.webp" />
+    <icon src="http://image3.blaosolar.vn/logo/vtvgovuive.webp" />
 </channel> 
 <channel id="vtvgophimvfc">
     <display-name lang="vi">VTVgo Phim VFC</display-name> 
     <display-number>182</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vtvgophimvfc.webp" />
+    <icon src="http://image4.blaosolar.vn/logo/vtvgophimvfc.webp" />
 </channel> 
 <channel id="vtvgophimtailieu">
     <display-name lang="vi">VTVgo Phim Tài Liệu</display-name> 
     <display-number>183</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vtvgophimtailieu.webp" />
+    <icon src="http://image3.blaosolar.vn/logo/vtvgophimtailieu.webp" />
 </channel> 
 <channel id="vtvgocanhac">
     <display-name lang="vi">VTVgo Ca Nhạc</display-name> 
     <display-number>184</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vtvgocanhac.webp" />
+    <icon src="http://image4.blaosolar.vn/logo/vtvgocanhac.webp" />
 </channel> 
 <channel id="vtvgogameshow">
     <display-name lang="vi">VTVgo GAMESHOW</display-name> 
     <display-number>185</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vtvgogameshow.webp" />
+    <icon src="http://image2.blaosolar.vn/logo/vtvgogameshow.webp" />
 </channel> 
 <channel id="vtvgodulich">
     <display-name lang="vi">VTVgo Du Lịch</display-name> 
     <display-number>186</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtvgodulich.webp" />
+    <icon src="http://image1.blaosolar.vn/logo/vtvgodulich.webp" />
 </channel> 
 <channel id="vtvgosuckhoe">
     <display-name lang="vi">VTVgo Sức Khoẻ</display-name> 
     <display-number>187</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vtvgosuckhoe.webp" />
+    <icon src="http://image1.blaosolar.vn/logo/vtvgosuckhoe.webp" />
 </channel> 
 <channel id="vtvgothieunhi">
     <display-name lang="vi">VTVgo Thiếu Nhi</display-name> 
     <display-number>188</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vtvgothieunhi.webp" />
+    <icon src="http://image1.blaosolar.vn/logo/vtvgothieunhi.webp" />
 </channel> 
 <programme channel="vtv1hd" channel-number="1" start="20261204000028 +0700" stop="20261204002728 +0700">
     <title lang="vi">PHIM TRUYỆN: CÓ ANH, NƠI ẤY BÌNH YÊN - TẬP 20</title> 
@@ -1378,6 +1378,301 @@
 <programme channel="vtv1hd" channel-number="1" start="20261205234500 +0700" stop="20261206000000 +0700">
     <title lang="vi">KHÁM PHÁ VIỆT NAM: MẠCH NGUỒN VĂN HÓA PHỐ HIẾN</title> 
     <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206000000 +0700" stop="20261206003000 +0700">
+    <title lang="vi">CÓ ANH, NƠI ẤY BÌNH YÊN - TẬP 22</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/1d69a786b2a755bda3ab58bfcf2b97f9/1796424615/schedule/vtv1hd/coanhnoiaybinhyentap.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206003000 +0700" stop="20261206004500 +0700">
+    <title lang="vi">HỌC TẬP VÀ THỰC HÀNH THEO BÁC</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/286bfa403c25fb4fdab473b34b392e55/1796424615/schedule/vtv1hd/hoctapvathuchanhtheobac.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206004500 +0700" stop="20261206011000 +0700">
+    <title lang="vi">SỰ LỰA CHỌN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/bdc09ffb166b56eb177527e614769734/1796424615/schedule/vtv1hd/suluachon.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206011000 +0700" stop="20261206014000 +0700">
+    <title lang="vi">TƯƠNG LAI XANH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/d9215625ad6211a33247572065a7a1aa/1796424615/schedule/vtv1hd/tuonglaixanh.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206014000 +0700" stop="20261206020000 +0700">
+    <title lang="vi">KHÁM PHÁ VIỆT NAM - MẠCH NGUỒN VĂN HÓA PHỐ HIẾN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/41a4220511bdb074661276a937ebd738/1796424615/schedule/vtv1hd/khamphavietnam.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206020000 +0700" stop="20261206023000 +0700">
+    <title lang="vi">HIỂU SÂU - SỐNG CHẤT - PHÍA SAU CHỮ "GHÉT" CỦA CON</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/4a0e28ce385bf8a22537e32160658d30/1796424615/schedule/vtv1hd/hieusau.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206023000 +0700" stop="20261206024500 +0700">
+    <title lang="vi">KHÁM PHÁ VIỆT NAM - VĂN HÓA ĐÔNG SƠN TRÊN BẢO VẬT XỨ THANH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/41a4220511bdb074661276a937ebd738/1796424615/schedule/vtv1hd/khamphavietnam.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206024500 +0700" stop="20261206033000 +0700">
+    <title lang="vi">VTV SỐNG KHỎE - GIÀNH GIẬT SỰ SỐNG TỪ TAY TỬ THẦN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/7d27e840a3330f3a9e7c610940b36a0d/1796424615/schedule/vtv1hd/vtvsongkhoe.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206033000 +0700" stop="20261206041500 +0700">
+    <title lang="vi">CUỘC ĐỜI VẪN ĐẸP SAO - TẬP 16</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/174d541582f599c2bac1cae42ec57a40/1796424615/schedule/vtv1hd/cuocdoivandepsaotap.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206041500 +0700" stop="20261206050500 +0700">
+    <title lang="vi">CUỘC ĐỜI VẪN ĐẸP SAO - TẬP 17</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 50 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/174d541582f599c2bac1cae42ec57a40/1796424615/schedule/vtv1hd/cuocdoivandepsaotap.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206050500 +0700" stop="20261206051000 +0700">
+    <title lang="vi">S - VIỆT NAM</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/57a7646afcb3ab0ea81d7664cf87859e/1796424615/schedule/vtv1hd/svvietnamietnam.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206051000 +0700" stop="20261206052500 +0700">
+    <title lang="vi">VÌ CỘNG ĐỒNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/566378b8b15a1d249dd9e0af8dff29a4/1796424615/schedule/vtv1hd/vicongdong.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206052500 +0700" stop="20261206053000 +0700">
+    <title lang="vi">HẢI QUAN VIỆT NAM</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/9cf6a4ac9de77c9838a50fdf3b1ad6d0/1796424615/schedule/vtv1hd/haiquanvietnam.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206053000 +0700" stop="20261206070000 +0700">
+    <title lang="vi">CHÀO BUỔI SÁNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ 30 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/fb3f58aac7d3da7ffe4e1841a4bc3c66/1796424615/schedule/vtv1hd/chaobuoisang.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206070000 +0700" stop="20261206073000 +0700">
+    <title lang="vi">BÁO CHÍ TOÀN CẢNH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/ef260a68e4629fe23c745e08ead59bf9/1796424615/schedule/vtv1hd/baochitoancanh.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206073000 +0700" stop="20261206074500 +0700">
+    <title lang="vi">TIÊU ĐIỂM CHÍNH SÁCH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/453908acd9e45643aebb1655245281b8/1796424615/schedule/vtv1hd/tieudiemchinhsach.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206074500 +0700" stop="20261206080000 +0700">
+    <title lang="vi">TỔ QUỐC NHÌN TỪ BIỂN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/cb503fda4a73e2c3f2898b41934066f1/1796424615/schedule/vtv1hd/toquocnhintubien.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206080000 +0700" stop="20261206084000 +0700">
+    <title lang="vi">SỐNG MỚI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 40 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/40ef538b60726dde291298d4aa381f76/1796424615/schedule/vtv1hd/songmoi.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206084000 +0700" stop="20261206090000 +0700">
+    <title lang="vi">ĐI CÙNG CHÚNG TÔI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 20 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/0ea8db3db1dfa9d23051c33964fe73e5/1796424615/schedule/vtv1hd/dicungchungtoi.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206090000 +0700" stop="20261206090500 +0700">
+    <title lang="vi">THỜI SỰ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/5f973832b2483fe6f369f0ea7629e3f3/1796424615/schedule/vtv1hd/thoisu.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206090500 +0700" stop="20261206091500 +0700">
+    <title lang="vi">DU LỊCH VIỆT NAM</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/d84806ecefe7e907c883053008c93f2c/1796424615/schedule/vtv1hd/dulichvietnam.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206091500 +0700" stop="20261206094500 +0700">
+    <title lang="vi">TOÀN CẢNH THẾ GIỚI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/978e10a35581808d1de4b453847c906f/1796424615/schedule/vtv1hd/toancanhthegioi.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206094500 +0700" stop="20261206101500 +0700">
+    <title lang="vi">VIETNAM 360</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/8ad2704c2269892a8d59b92d34cfd76c/1796424615/schedule/vtv1hd/vietnam.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206101500 +0700" stop="20261206103000 +0700">
+    <title lang="vi">VTV KẾT NỐI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/286556642ace7d9e3e7ce3cc6101cb27/1796424615/schedule/vtv1hd/vtvketnoi.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206103000 +0700" stop="20261206110000 +0700">
+    <title lang="vi">CẶP LÁ YÊU THƯƠNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/b871b69713efc6cc7ac6c66595e22037/1796424615/schedule/vtv1hd/caplayeuthuong.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206110000 +0700" stop="20261206113000 +0700">
+    <title lang="vi">SỐNG XANH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/eec6fa3fed0109f8ed6764cee20beecb/1796424615/schedule/vtv1hd/songxanh.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206113000 +0700" stop="20261206114500 +0700">
+    <title lang="vi">CUỘC SỐNG SỐ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/24a9278becac0be704676d9b076b03aa/1796424615/schedule/vtv1hd/cuocsongso.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206114500 +0700" stop="20261206120000 +0700">
+    <title lang="vi">GÓC NHÌN VĂN HÓA</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/bdab287276f0603d5122bf69ce0802d7/1796424615/schedule/vtv1hd/gocnhinvanhoa.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206120000 +0700" stop="20261206124000 +0700">
+    <title lang="vi">THỜI SỰ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 40 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/5f973832b2483fe6f369f0ea7629e3f3/1796424615/schedule/vtv1hd/thoisu.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206124000 +0700" stop="20261206125500 +0700">
+    <title lang="vi">NÔNG NGHIỆP XANH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/be25323580dbf53f6a15b6c855f3e611/1796424615/schedule/vtv1hd/nongnghiepxanh.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206125500 +0700" stop="20261206130000 +0700">
+    <title lang="vi">CẶP LÁ YÊU THƯƠNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/b871b69713efc6cc7ac6c66595e22037/1796424615/schedule/vtv1hd/caplayeuthuong.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206130000 +0700" stop="20261206134500 +0700">
+    <title lang="vi">VTV SỐNG KHỎE</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/7d27e840a3330f3a9e7c610940b36a0d/1796424615/schedule/vtv1hd/vtvsongkhoe.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206134500 +0700" stop="20261206140000 +0700">
+    <title lang="vi">SỐNG AN TOÀN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/0636fa194f9cbc08aaa14509c51376ac/1796424615/schedule/vtv1hd/songantoan.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206140000 +0700" stop="20261206141500 +0700">
+    <title lang="vi">KẾT NỐI GIAO THÔNG - KHÔNG BIẾN VA CHẠM THÀNH XUNG ĐỘT</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/34918b6c8d5bead7809dfc7f839151ac/1796424615/schedule/vtv1hd/ketnoigiaothong.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206141500 +0700" stop="20261206150000 +0700">
+    <title lang="vi">VĂN HỌC NGHỆ THUẬT</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/114048c70a15419aa987d0db43c169f9/1796424615/schedule/vtv1hd/vanhocnghethuat.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206150000 +0700" stop="20261206153500 +0700">
+    <title lang="vi">HÒA NHẠC THÍNH PHÒNG - HÒA NHẠC KỶ NIỆM KHOA ACCORDION - ORGAN</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 35 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/2bc4c609235b7b9d4ba6909abbe14dee/1796424615/schedule/vtv1hd/hoanhacthinhphong.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206153500 +0700" stop="20261206154500 +0700">
+    <title lang="vi">THƯƠNG HIỆU QUỐC GIA VIỆT NAM</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/47502a6530a7b32211adaa2066967607/1796424615/schedule/vtv1hd/thuonghieuquocgiavietnam.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206154500 +0700" stop="20261206155500 +0700">
+    <title lang="vi">KHUYẾN HỌC - HÀNH TRÌNH TRI THỨC</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/51ac33df36741a6a631501aab66943c6/1796424615/schedule/vtv1hd/khuyenhoc.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206155500 +0700" stop="20261206160000 +0700">
+    <title lang="vi">CÙNG EM ĐẾN TRƯỜNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/e7d3e12359d3a63152d74646b9e8b824/1796424615/schedule/vtv1hd/cungemdentruong.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206160000 +0700" stop="20261206161500 +0700">
+    <title lang="vi">THỜI SỰ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/5f973832b2483fe6f369f0ea7629e3f3/1796424615/schedule/vtv1hd/thoisu.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206161500 +0700" stop="20261206164500 +0700">
+    <title lang="vi">VĂN HOÁ QĐND - NGỌN LỬA MIỀN ĐÔNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/7ed24d36bb720f15ce498b8c881560c1/1796424615/schedule/vtv1hd/vanhoaqdnd.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206164500 +0700" stop="20261206170000 +0700">
+    <title lang="vi">KINH TẾ BẠC</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/94bdb0315684f58681aca42b3df263f0/1796424615/schedule/vtv1hd/kinhtebac.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206170000 +0700" stop="20261206170500 +0700">
+    <title lang="vi">NHẬT KÝ NGƯỜI VIỆT</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/e27b044139265673a270872e0ea03a71/1796424615/schedule/vtv1hd/nhatkynguoiviet.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206170500 +0700" stop="20261206172000 +0700">
+    <title lang="vi">KHÁM PHÁ VIỆT NAM - DẤU ẤN CƯ DÂN CỔ XỨ THANH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/41a4220511bdb074661276a937ebd738/1796424615/schedule/vtv1hd/khamphavietnam.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206172000 +0700" stop="20261206173000 +0700">
+    <title lang="vi">HÀNH TRÌNH VẺ ĐẸP</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 10 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/3089a21cf56f06243488b8c6096c483b/1796424615/schedule/vtv1hd/hanhtrinhvedep.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206173000 +0700" stop="20261206180000 +0700">
+    <title lang="vi">CHUYỂN ĐỘNG 24H</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/69843f8094fb91dcbce85b3a5a76dd37/1796424615/schedule/vtv1hd/chuyendongh.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206180000 +0700" stop="20261206190000 +0700">
+    <title lang="vi">VIỆT NAM HÔM NAY</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ.</desc> 
+    <icon src="https://image2.blaosolar.vn/755592d7d6513da3111f0af6d3c2847b/1796424615/schedule/vtv1hd/vietnamhomnay.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206190000 +0700" stop="20261206194000 +0700">
+    <title lang="vi">THỜI SỰ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 40 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/5f973832b2483fe6f369f0ea7629e3f3/1796424615/schedule/vtv1hd/thoisu.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206194000 +0700" stop="20261206195500 +0700">
+    <title lang="vi">THỜI TIẾT + THỂ THAO 24/7</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/cfd101fd05e9437be760b91cf774f63d/1796424615/schedule/vtv1hd/thoitietthethao.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206195500 +0700" stop="20261206200000 +0700">
+    <title lang="vi">THẬT - GIẢ KIỂM CHỨNG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/a7625d3d62ef39ae9b8a01a8e3c5ed86/1796424615/schedule/vtv1hd/that.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206200000 +0700" stop="20261206200500 +0700">
+    <title lang="vi">S - VIỆT NAM - NHỮNG MÓN ĂN DÂN DÃ VĨNH LONG</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+    <icon src="https://image2.blaosolar.vn/fcf06b72e0983c784e945cf8890b5637/1796424615/schedule/vtv1hd/svietnam.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206200500 +0700" stop="20261206201000 +0700">
+    <title lang="vi">VIỆT NAM VUI KHỎE</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/4c84c8017ed320527a543ddb363946fc/1796424615/schedule/vtv1hd/vietnamvuikhoe.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206201000 +0700" stop="20261206213000 +0700">
+    <title lang="vi">TRUYỀN HÌNH TRỰC TIẾP</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 1 giờ 20 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/2f35d09279c5ba396c5455d034c8b16e/1796424615/schedule/vtv1hd/truyenhinhtructiep.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206213000 +0700" stop="20261206214500 +0700">
+    <title lang="vi">QUỐC DÂN HIỂU THUẾ</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/5894d40cb71c447999b3ed4b86e536e0/1796424615/schedule/vtv1hd/quocdanhieuthue.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206214500 +0700" stop="20261206220000 +0700">
+    <title lang="vi">TIÊU ĐIỂM</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+    <icon src="https://image4.blaosolar.vn/98ac53aead1cca741c4a8c3eb4a426b1/1796424615/schedule/vtv1hd/tieudiem.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206220000 +0700" stop="20261206223000 +0700">
+    <title lang="vi">CHUYỂN ĐỘNG CUỐI NGÀY</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/d509cf8e7037cc6ab138008147aab804/1796424615/schedule/vtv1hd/chuyendongcuoingay.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206223000 +0700" stop="20261206231500 +0700">
+    <title lang="vi">GIAI ĐIỆU KẾT NỐI</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 45 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/76df4fe9014b1b9b26aa8a0825f1502c/1796424615/schedule/vtv1hd/giaidieuketnoi.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206231500 +0700" stop="20261206234500 +0700">
+    <title lang="vi">TỔ QUỐC TRONG TIM</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+    <icon src="https://image1.blaosolar.vn/8c0db4f8f532591378f0378be47b5f04/1796424615/schedule/vtv1hd/toquoctrongtim.webp" />
+</programme> 
+<programme channel="vtv1hd" channel-number="1" start="20261206234500 +0700" stop="20261207235000 +0700">
+    <title lang="vi">KHÁM PHÁ VIỆT NAM - DẤU ẤN CƯ DÂN CỔ XỨ THANH</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 24 giờ 5 phút.</desc> 
+    <icon src="https://image3.blaosolar.vn/41a4220511bdb074661276a937ebd738/1796424615/schedule/vtv1hd/khamphavietnam.webp" />
 </programme> 
 <programme channel="vtv2hd" channel-number="2" start="20261204000000 +0700" stop="20261204004500 +0700">
     <title lang="vi">PHIM TRUYỆN: BÍ THƯ TỈNH ỦY - TẬP 38</title> 
@@ -18691,6 +18986,330 @@
 </programme> 
 <programme channel="onlife" channel-number="34" start="20261204234500 +0700" stop="20261204235000 +0700">
     <title lang="vi">LÀM NÔNG TRONG PHỐ - SỐ 34</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205000000 +0700" stop="20261205001500 +0700">
+    <title lang="vi">VIỆT NAM ƠI - MÌNH CÙNG ĐI - SỐ 24</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205001500 +0700" stop="20261205003000 +0700">
+    <title lang="vi">SỰ KẾT TINH TỪ NẮNG GIÓ - SỐ 9</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205003000 +0700" stop="20261205004500 +0700">
+    <title lang="vi">KỲ NHÂN TRÊN ĐẤT SƯƠNG MÙ - SỐ 9</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205004500 +0700" stop="20261205010000 +0700">
+    <title lang="vi">VIỆT NAM 365 NGÀY THÚ VỊ - SỐ 62</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205010000 +0700" stop="20261205013000 +0700">
+    <title lang="vi">NÉT VIỆT XƯA - SỐ 5</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205013000 +0700" stop="20261205014500 +0700">
+    <title lang="vi">HẸN HÒ GÓC BẾP (5 PHÚT/SỐ) - SỐ 173</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205014500 +0700" stop="20261205020000 +0700">
+    <title lang="vi">VI VU VIỆT NAM (20 PHÚT/SỐ) - SỐ 22</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205020000 +0700" stop="20261205021500 +0700">
+    <title lang="vi">RONG RUỔI PHƯƠNG NAM - SỐ 30</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205021500 +0700" stop="20261205023000 +0700">
+    <title lang="vi">LÀM NÔNG TRONG PHỐ - SỐ 34</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205023000 +0700" stop="20261205024500 +0700">
+    <title lang="vi">VIỆT NAM 365 NGÀY THÚ VỊ - SỐ 62</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205024500 +0700" stop="20261205030000 +0700">
+    <title lang="vi">KÝ ỨC MIỀN TÂY - SỐ 54</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205030000 +0700" stop="20261205031500 +0700">
+    <title lang="vi">KỲ NHÂN TRÊN ĐẤT SƯƠNG MÙ - SỐ 9</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205031500 +0700" stop="20261205033000 +0700">
+    <title lang="vi">VIỆT NAM ƠI - MÌNH CÙNG ĐI - SỐ 24</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205033000 +0700" stop="20261205034500 +0700">
+    <title lang="vi">SỰ KẾT TINH TỪ NẮNG GIÓ - SỐ 9</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205034500 +0700" stop="20261205041500 +0700">
+    <title lang="vi">NÉT VIỆT XƯA - SỐ 5</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205041500 +0700" stop="20261205043000 +0700">
+    <title lang="vi">VIỆT NAM 365 NGÀY THÚ VỊ - SỐ 62</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205043000 +0700" stop="20261205044500 +0700">
+    <title lang="vi">RONG RUỔI PHƯƠNG NAM - SỐ 30</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205044500 +0700" stop="20261205050000 +0700">
+    <title lang="vi">LÀM NÔNG TRONG PHỐ - SỐ 34</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205050000 +0700" stop="20261205051500 +0700">
+    <title lang="vi">HẸN HÒ GÓC BẾP (5 PHÚT/SỐ) - SỐ 173</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205051500 +0700" stop="20261205053000 +0700">
+    <title lang="vi">VI VU VIỆT NAM (20 PHÚT/SỐ) - SỐ 22</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205053000 +0700" stop="20261205054500 +0700">
+    <title lang="vi">KÝ ỨC MIỀN TÂY - SỐ 54</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205054500 +0700" stop="20261205060000 +0700">
+    <title lang="vi">KỲ NHÂN TRÊN ĐẤT SƯƠNG MÙ - SỐ 9</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205060000 +0700" stop="20261205063000 +0700">
+    <title lang="vi">THIÊN NHIÊN VIỆT NAM - SỐ 17</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205063000 +0700" stop="20261205064500 +0700">
+    <title lang="vi">VIỆT NAM 365 NGÀY THÚ VỊ - SỐ 62</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205064500 +0700" stop="20261205071500 +0700">
+    <title lang="vi">NÉT VIỆT XƯA - SỐ 5</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205071500 +0700" stop="20261205073000 +0700">
+    <title lang="vi">KÝ ỨC MIỀN TÂY - SỐ 54</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205073000 +0700" stop="20261205074500 +0700">
+    <title lang="vi">RONG RUỔI PHƯƠNG NAM - SỐ 30</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205074500 +0700" stop="20261205080000 +0700">
+    <title lang="vi">LÀM NÔNG TRONG PHỐ - SỐ 34</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205080000 +0700" stop="20261205081500 +0700">
+    <title lang="vi">HẸN HÒ GÓC BẾP (5 PHÚT/SỐ) - SỐ 173</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205081500 +0700" stop="20261205083000 +0700">
+    <title lang="vi">VI VU VIỆT NAM (20 PHÚT/SỐ) - SỐ 22</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205083000 +0700" stop="20261205084500 +0700">
+    <title lang="vi">KỲ NHÂN TRÊN ĐẤT SƯƠNG MÙ - SỐ 9</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205084500 +0700" stop="20261205091500 +0700">
+    <title lang="vi">THIÊN NHIÊN VIỆT NAM - SỐ 17</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205091500 +0700" stop="20261205093000 +0700">
+    <title lang="vi">KÝ ỨC MIỀN TÂY - SỐ 54</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205093000 +0700" stop="20261205094500 +0700">
+    <title lang="vi">VIỆT NAM 365 NGÀY THÚ VỊ - SỐ 62</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205094500 +0700" stop="20261205101500 +0700">
+    <title lang="vi">NÉT VIỆT XƯA - SỐ 5</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205101500 +0700" stop="20261205103000 +0700">
+    <title lang="vi">KỲ NHÂN TRÊN ĐẤT SƯƠNG MÙ - SỐ 9</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205103000 +0700" stop="20261205104500 +0700">
+    <title lang="vi">KÝ ỨC MIỀN TÂY - SỐ 54</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205104500 +0700" stop="20261205110000 +0700">
+    <title lang="vi">RONG RUỔI PHƯƠNG NAM - SỐ 30</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205110000 +0700" stop="20261205111500 +0700">
+    <title lang="vi">LÀM NÔNG TRONG PHỐ - SỐ 34</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205111500 +0700" stop="20261205114500 +0700">
+    <title lang="vi">THIÊN NHIÊN VIỆT NAM - SỐ 17</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205114500 +0700" stop="20261205120000 +0700">
+    <title lang="vi">VIỆT NAM 365 NGÀY THÚ VỊ - SỐ 62</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205120000 +0700" stop="20261205123000 +0700">
+    <title lang="vi">NÉT VIỆT XƯA - SỐ 5</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205123000 +0700" stop="20261205124500 +0700">
+    <title lang="vi">KỲ NHÂN TRÊN ĐẤT SƯƠNG MÙ - SỐ 9</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205124500 +0700" stop="20261205130000 +0700">
+    <title lang="vi">KÝ ỨC MIỀN TÂY - SỐ 54</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205130000 +0700" stop="20261205131500 +0700">
+    <title lang="vi">RONG RUỔI PHƯƠNG NAM - SỐ 30</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205131500 +0700" stop="20261205133000 +0700">
+    <title lang="vi">LÀM NÔNG TRONG PHỐ - SỐ 34</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205133000 +0700" stop="20261205134500 +0700">
+    <title lang="vi">VIỆT NAM 365 NGÀY THÚ VỊ - SỐ 62</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205134500 +0700" stop="20261205141500 +0700">
+    <title lang="vi">THIÊN NHIÊN VIỆT NAM - SỐ 17</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205141500 +0700" stop="20261205144500 +0700">
+    <title lang="vi">NÉT VIỆT XƯA - SỐ 5</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205144500 +0700" stop="20261205150000 +0700">
+    <title lang="vi">HẸN HÒ GÓC BẾP (5 PHÚT/SỐ) - SỐ 173</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205150000 +0700" stop="20261205151500 +0700">
+    <title lang="vi">VI VU VIỆT NAM (20 PHÚT/SỐ) - SỐ 22</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205151500 +0700" stop="20261205153000 +0700">
+    <title lang="vi">RONG RUỔI PHƯƠNG NAM - SỐ 30</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205153000 +0700" stop="20261205154500 +0700">
+    <title lang="vi">LÀM NÔNG TRONG PHỐ - SỐ 34</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205154500 +0700" stop="20261205160000 +0700">
+    <title lang="vi">VIỆT NAM 365 NGÀY THÚ VỊ - SỐ 62</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205160000 +0700" stop="20261205161500 +0700">
+    <title lang="vi">KỲ NHÂN TRÊN ĐẤT SƯƠNG MÙ - SỐ 9</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205161500 +0700" stop="20261205163000 +0700">
+    <title lang="vi">KÝ ỨC MIỀN TÂY - SỐ 54</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205163000 +0700" stop="20261205170000 +0700">
+    <title lang="vi">THIÊN NHIÊN VIỆT NAM - SỐ 17</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205170000 +0700" stop="20261205171500 +0700">
+    <title lang="vi">VIỆT NAM ƠI - MÌNH CÙNG ĐI - SỐ 25</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205171500 +0700" stop="20261205173000 +0700">
+    <title lang="vi">SỰ KẾT TINH TỪ NẮNG GIÓ - SỐ 10</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205173000 +0700" stop="20261205180000 +0700">
+    <title lang="vi">NÉT VIỆT XƯA - SỐ 6</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205180000 +0700" stop="20261205181500 +0700">
+    <title lang="vi">RONG RUỔI PHƯƠNG NAM - SỐ 31</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205181500 +0700" stop="20261205183000 +0700">
+    <title lang="vi">LÀM NÔNG TRONG PHỐ - SỐ 35</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205183000 +0700" stop="20261205184500 +0700">
+    <title lang="vi">THEO DẤU TÂY SƠN - SỐ 1</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205184500 +0700" stop="20261205190000 +0700">
+    <title lang="vi">HẸN HÒ GÓC BẾP (5 PHÚT/SỐ) - SỐ 174</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205190000 +0700" stop="20261205191500 +0700">
+    <title lang="vi">VI VU VIỆT NAM (20 PHÚT/SỐ) - SỐ 23</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205191500 +0700" stop="20261205193000 +0700">
+    <title lang="vi">VIỆT NAM 365 NGÀY THÚ VỊ - SỐ 63</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205193000 +0700" stop="20261205194500 +0700">
+    <title lang="vi">KÝ ỨC MIỀN TÂY - SỐ 55</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205194500 +0700" stop="20261205201500 +0700">
+    <title lang="vi">THIÊN NHIÊN VIỆT NAM - SỐ 18</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205201500 +0700" stop="20261205203000 +0700">
+    <title lang="vi">THEO DẤU TÂY SƠN - SỐ 1</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205203000 +0700" stop="20261205204500 +0700">
+    <title lang="vi">VIỆT NAM ƠI - MÌNH CÙNG ĐI - SỐ 25</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205204500 +0700" stop="20261205210000 +0700">
+    <title lang="vi">SỰ KẾT TINH TỪ NẮNG GIÓ - SỐ 10</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205210000 +0700" stop="20261205211500 +0700">
+    <title lang="vi">RONG RUỔI PHƯƠNG NAM - SỐ 31</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205211500 +0700" stop="20261205213000 +0700">
+    <title lang="vi">LÀM NÔNG TRONG PHỐ - SỐ 35</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205213000 +0700" stop="20261205214500 +0700">
+    <title lang="vi">VIỆT NAM 365 NGÀY THÚ VỊ - SỐ 63</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205214500 +0700" stop="20261205221500 +0700">
+    <title lang="vi">NÉT VIỆT XƯA - SỐ 6</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205221500 +0700" stop="20261205223000 +0700">
+    <title lang="vi">HẸN HÒ GÓC BẾP (5 PHÚT/SỐ) - SỐ 174</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205223000 +0700" stop="20261205224500 +0700">
+    <title lang="vi">VI VU VIỆT NAM (20 PHÚT/SỐ) - SỐ 23</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205224500 +0700" stop="20261205230000 +0700">
+    <title lang="vi">KÝ ỨC MIỀN TÂY - SỐ 55</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205230000 +0700" stop="20261205233000 +0700">
+    <title lang="vi">THIÊN NHIÊN VIỆT NAM - SỐ 18</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205233000 +0700" stop="20261205234500 +0700">
+    <title lang="vi">RONG RUỔI PHƯƠNG NAM - SỐ 31</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 15 phút.</desc> 
+</programme> 
+<programme channel="onlife" channel-number="34" start="20261205234500 +0700" stop="20261205235000 +0700">
+    <title lang="vi">LÀM NÔNG TRONG PHỐ - SỐ 35</title> 
     <desc lang="vi">Chương trình này có thời lượng là 5 phút.</desc> 
 </programme> 
 <programme channel="onlife" channel-number="34" start="20261206000000 +0700" stop="20261206001500 +0700">
@@ -45790,6 +46409,296 @@
     <desc lang="vi">Jeremy lên đường và thực hiện một chuyến đi đến Whitstable, nơi anh tìm hiểu cách nuôi hàu.</desc> 
     <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
     <icon src="https://image1.blaosolar.vn/f11b8743aab17277002ba7c5c8ba186f/1796404544/schedule/afnhd/jeremypangsasiankitchens1hanhtrinhamthuccuajeremypangmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206002000 +0700" stop="20261206005000 +0700">
+    <title lang="vi">JEREMY PANG'S ASIAN KITCHEN - S1 - HÀNH TRÌNH ẨM THỰC CỦA JEREMY PANG (MÙA 1)</title> 
+    <desc lang="vi">Jeremy lên đường và thực hiện một chuyến đi đến Whitstable, nơi anh tìm hiểu cách nuôi hàu.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/f26179d3e54065e9278cb77fde666fe7/1796436679/schedule/afnhd/jeremypangsasiankitchens1hanhtrinhamthuccuajeremypangmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206005000 +0700" stop="20261206011500 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206011500 +0700" stop="20261206014500 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206014500 +0700" stop="20261206021000 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/9d8f03d2d9ff0e0984766df78c09f938/1796436679/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206021000 +0700" stop="20261206024000 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/9d8f03d2d9ff0e0984766df78c09f938/1796436679/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206024000 +0700" stop="20261206030500 +0700">
+    <title lang="vi">THE FRUIT NERD FIELD TO FEAST - S1 - BẬC THẦY VỀ HOA QUẢ: TỪ CÁNH ĐỒNG ĐẾN BÀN ĂN (MÙA 1)</title> 
+    <desc lang="vi">Món ăn nhẹ có múi được yêu thích của Úc này được The Fruit Nerd điều trị khi khám phá cam Navel ở Mildura.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/8ac74172eafd06342f8c62a34b1fbefc/1796436679/schedule/afnhd/thefruitnerdfieldtofeasts1bacthayvehoaquatucanhdongdenbananmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206030500 +0700" stop="20261206033500 +0700">
+    <title lang="vi">THE FRUIT NERD FIELD TO FEAST - S1 - BẬC THẦY VỀ HOA QUẢ: TỪ CÁNH ĐỒNG ĐẾN BÀN ĂN (MÙA 1)</title> 
+    <desc lang="vi">Món ăn nhẹ có múi được yêu thích của Úc này được The Fruit Nerd điều trị khi khám phá cam Navel ở Mildura.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/8ac74172eafd06342f8c62a34b1fbefc/1796436679/schedule/afnhd/thefruitnerdfieldtofeasts1bacthayvehoaquatucanhdongdenbananmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206033500 +0700" stop="20261206040000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206040000 +0700" stop="20261206043000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206043000 +0700" stop="20261206050000 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/9d8f03d2d9ff0e0984766df78c09f938/1796436679/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206050000 +0700" stop="20261206052500 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/9d8f03d2d9ff0e0984766df78c09f938/1796436679/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206052500 +0700" stop="20261206055000 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/9d8f03d2d9ff0e0984766df78c09f938/1796436679/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206055000 +0700" stop="20261206061500 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206061500 +0700" stop="20261206064500 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206064500 +0700" stop="20261206074000 +0700">
+    <title lang="vi">LOVE IN A POT - S1 - QUÂY QUẦN BÊN NỒI LẨU (MÙA 1)</title> 
+    <desc lang="vi">Lyu Linxuan mời các diễn viên Jeremy Chan và Zong Zijie tham gia thử thách ăn lẩu Trùng Khánh ở Singapore.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/2dd5411ac64238daed5819aa3db6c64e/1796436679/schedule/afnhd/loveinapots1quayquanbennoilaumua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206074000 +0700" stop="20261206080500 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/14778fb5c850d506d95234f16b6b7dcb/1796436679/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206080500 +0700" stop="20261206083500 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/14778fb5c850d506d95234f16b6b7dcb/1796436679/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206083500 +0700" stop="20261206090000 +0700">
+    <title lang="vi">EVERYDAY GOURMET - S12 - ĂN NGON MỖI NGÀY (MÙA 12)</title> 
+    <desc lang="vi">Justine Schofield truyền cảm hứng cho những người nấu ăn tại nhà để tận dụng tối đa công việc bếp núc của mình bằng cách đơn giản hóa những món ăn ngon.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/6d9dffe1e64f835b886bbb0bf156d4a5/1796436679/schedule/afnhd/everydaygourmets12anngonmoingaymua12.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206090000 +0700" stop="20261206093000 +0700">
+    <title lang="vi">EVERYDAY GOURMET - S12 - ĂN NGON MỖI NGÀY (MÙA 12)</title> 
+    <desc lang="vi">Justine Schofield truyền cảm hứng cho những người nấu ăn tại nhà để tận dụng tối đa công việc bếp núc của mình bằng cách đơn giản hóa những món ăn ngon.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/6d9dffe1e64f835b886bbb0bf156d4a5/1796436679/schedule/afnhd/everydaygourmets12anngonmoingaymua12.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206093000 +0700" stop="20261206095500 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206095500 +0700" stop="20261206102500 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206102500 +0700" stop="20261206105000 +0700">
+    <title lang="vi">READY JET COOK - S3 - SẴN SÀNG VÀO BẾP CÙNG JET (MÙA 3)</title> 
+    <desc lang="vi">Đầu bếp Jet Tila tái hiện hai món ăn mang đi được yêu thích của Trung Quốc cho các món ăn chủ yếu trong tuần tại nhà: cơm chiên yang chow và gà kung pao.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/ccabb432ef1c200ecb7b119ff318b8d0/1796436679/schedule/afnhd/readyjetcooks3sansangvaobepcungjetmua3.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206105000 +0700" stop="20261206112000 +0700">
+    <title lang="vi">READY JET COOK - S3 - SẴN SÀNG VÀO BẾP CÙNG JET (MÙA 3)</title> 
+    <desc lang="vi">Đầu bếp Jet Tila tái hiện hai món ăn mang đi được yêu thích của Trung Quốc cho các món ăn chủ yếu trong tuần tại nhà: cơm chiên yang chow và gà kung pao.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/ccabb432ef1c200ecb7b119ff318b8d0/1796436679/schedule/afnhd/readyjetcooks3sansangvaobepcungjetmua3.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206112000 +0700" stop="20261206114500 +0700">
+    <title lang="vi">DELICIOUS JAPAN - S1 - KHÁM PHÁ MÓN NGON NHẬT BẢN (MÙA 1)</title> 
+    <desc lang="vi">Li Xinying ghé thăm Ameyoko của Ueno, nếm thử món ăn đường phố và ẩm thực kiểu phương Tây hàng trăm năm tuổi cũng như lòng hiếu khách nồng hậu trên phố mua sắm nhộn nhịp.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/bbbeb87cec5581562650b61baca14968/1796436679/schedule/afnhd/deliciousjapans1khamphamonngonnhatbanmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206114500 +0700" stop="20261206121500 +0700">
+    <title lang="vi">DELICIOUS JAPAN - S1 - KHÁM PHÁ MÓN NGON NHẬT BẢN (MÙA 1)</title> 
+    <desc lang="vi">Li Xinying ghé thăm Ameyoko của Ueno, nếm thử món ăn đường phố và ẩm thực kiểu phương Tây hàng trăm năm tuổi cũng như lòng hiếu khách nồng hậu trên phố mua sắm nhộn nhịp.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/bbbeb87cec5581562650b61baca14968/1796436679/schedule/afnhd/deliciousjapans1khamphamonngonnhatbanmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206121500 +0700" stop="20261206124000 +0700">
+    <title lang="vi">FOOD ENTREPRENEURS - S1 - NHÀ KHỞI NGHIỆP THỰC PHẨM TẠI SINGAPORE (MÙA 1)</title> 
+    <desc lang="vi">Bối cảnh ẩm thực của Singapore không ngừng phát triển, được thúc đẩy bởi thế hệ doanh nhân mới biến những ý tưởng táo bạo và niềm đam mê cá nhân thành những doanh nghiệp phát đạt.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/94ef4aa1da625f8b51e70c1e74e65b19/1796436679/schedule/afnhd/foodentrepreneurss1nhakhoinghiepthucphamtaisingaporemua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206124000 +0700" stop="20261206131000 +0700">
+    <title lang="vi">FOOD ENTREPRENEURS - S1 - NHÀ KHỞI NGHIỆP THỰC PHẨM TẠI SINGAPORE (MÙA 1)</title> 
+    <desc lang="vi">Bối cảnh ẩm thực của Singapore không ngừng phát triển, được thúc đẩy bởi thế hệ doanh nhân mới biến những ý tưởng táo bạo và niềm đam mê cá nhân thành những doanh nghiệp phát đạt.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/94ef4aa1da625f8b51e70c1e74e65b19/1796436679/schedule/afnhd/foodentrepreneurss1nhakhoinghiepthucphamtaisingaporemua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206131000 +0700" stop="20261206133500 +0700">
+    <title lang="vi">THE COOK UP WITH ADAM LIAW - S4 - NẤU ĂN ĐÀM ĐẠO CÙNG ADAM LIAW (MÙA 4)</title> 
+    <desc lang="vi">Đầu bếp Adam Liaw mời những vị khách đặc biệt, bao gồm những người nổi tiếng và các đầu bếp đồng nghiệp, vào bếp để giúp anh nấu một số bữa ăn ngon.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/29a85e224730ccf026d0b30330f7f115/1796436679/schedule/afnhd/thecookupwithadamliaws4nauandamdaocungadamliawmua4.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206133500 +0700" stop="20261206140500 +0700">
+    <title lang="vi">THE COOK UP WITH ADAM LIAW - S4 - NẤU ĂN ĐÀM ĐẠO CÙNG ADAM LIAW (MÙA 4)</title> 
+    <desc lang="vi">Đầu bếp Adam Liaw mời những vị khách đặc biệt, bao gồm những người nổi tiếng và các đầu bếp đồng nghiệp, vào bếp để giúp anh nấu một số bữa ăn ngon.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/29a85e224730ccf026d0b30330f7f115/1796436679/schedule/afnhd/thecookupwithadamliaws4nauandamdaocungadamliawmua4.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206140500 +0700" stop="20261206143000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206143000 +0700" stop="20261206150000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206150000 +0700" stop="20261206153000 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/14778fb5c850d506d95234f16b6b7dcb/1796436679/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206153000 +0700" stop="20261206160000 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/14778fb5c850d506d95234f16b6b7dcb/1796436679/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206160000 +0700" stop="20261206163000 +0700">
+    <title lang="vi">THE FRUIT NERD FIELD TO FEAST - S1 - BẬC THẦY VỀ HOA QUẢ: TỪ CÁNH ĐỒNG ĐẾN BÀN ĂN (MÙA 1)</title> 
+    <desc lang="vi">Món ăn nhẹ có múi được yêu thích của Úc này được The Fruit Nerd điều trị khi khám phá cam Navel ở Mildura.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/8ac74172eafd06342f8c62a34b1fbefc/1796436679/schedule/afnhd/thefruitnerdfieldtofeasts1bacthayvehoaquatucanhdongdenbananmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206163000 +0700" stop="20261206170000 +0700">
+    <title lang="vi">THE FRUIT NERD FIELD TO FEAST - S1 - BẬC THẦY VỀ HOA QUẢ: TỪ CÁNH ĐỒNG ĐẾN BÀN ĂN (MÙA 1)</title> 
+    <desc lang="vi">Món ăn nhẹ có múi được yêu thích của Úc này được The Fruit Nerd điều trị khi khám phá cam Navel ở Mildura.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/8ac74172eafd06342f8c62a34b1fbefc/1796436679/schedule/afnhd/thefruitnerdfieldtofeasts1bacthayvehoaquatucanhdongdenbananmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206170000 +0700" stop="20261206180000 +0700">
+    <title lang="vi">LOVE IN A POT - S1 - QUÂY QUẦN BÊN NỒI LẨU (MÙA 1)</title> 
+    <desc lang="vi">Lyu Linxuan mời các diễn viên Jeremy Chan và Zong Zijie tham gia thử thách ăn lẩu Trùng Khánh ở Singapore.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/2dd5411ac64238daed5819aa3db6c64e/1796436679/schedule/afnhd/loveinapots1quayquanbennoilaumua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206180000 +0700" stop="20261206183000 +0700">
+    <title lang="vi">AXIAN'S STREET JOURNEY - S1 - HÀNH TRÌNH KHÁM PHÁ PHỐ CỔ (MÙA 1)</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206183000 +0700" stop="20261206190000 +0700">
+    <title lang="vi">AXIAN'S STREET JOURNEY - S1 - HÀNH TRÌNH KHÁM PHÁ PHỐ CỔ (MÙA 1)</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206190000 +0700" stop="20261206193000 +0700">
+    <title lang="vi">JEREMY PANG'S ASIAN KITCHEN - S1 - HÀNH TRÌNH ẨM THỰC CỦA JEREMY PANG (MÙA 1)</title> 
+    <desc lang="vi">Jeremy lên đường và thực hiện một chuyến đi đến Whitstable, nơi anh tìm hiểu cách nuôi hàu.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/f26179d3e54065e9278cb77fde666fe7/1796436679/schedule/afnhd/jeremypangsasiankitchens1hanhtrinhamthuccuajeremypangmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206193000 +0700" stop="20261206200000 +0700">
+    <title lang="vi">JEREMY PANG'S ASIAN KITCHEN - S1 - HÀNH TRÌNH ẨM THỰC CỦA JEREMY PANG (MÙA 1)</title> 
+    <desc lang="vi">Jeremy lên đường và thực hiện một chuyến đi đến Whitstable, nơi anh tìm hiểu cách nuôi hàu.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/f26179d3e54065e9278cb77fde666fe7/1796436679/schedule/afnhd/jeremypangsasiankitchens1hanhtrinhamthuccuajeremypangmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206200000 +0700" stop="20261206203000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206203000 +0700" stop="20261206210000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/b9f24d444ea8c20b5f144fc27821e679/1796436679/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206210000 +0700" stop="20261206213000 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/9d8f03d2d9ff0e0984766df78c09f938/1796436679/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206213000 +0700" stop="20261206220000 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/9d8f03d2d9ff0e0984766df78c09f938/1796436679/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206220000 +0700" stop="20261206223000 +0700">
+    <title lang="vi">READY JET COOK - S3 - SẴN SÀNG VÀO BẾP CÙNG JET (MÙA 3)</title> 
+    <desc lang="vi">Đầu bếp Jet Tila tái hiện hai món ăn mang đi được yêu thích của Trung Quốc cho các món ăn chủ yếu trong tuần tại nhà: cơm chiên yang chow và gà kung pao.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/ccabb432ef1c200ecb7b119ff318b8d0/1796436679/schedule/afnhd/readyjetcooks3sansangvaobepcungjetmua3.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206223000 +0700" stop="20261206230000 +0700">
+    <title lang="vi">READY JET COOK - S3 - SẴN SÀNG VÀO BẾP CÙNG JET (MÙA 3)</title> 
+    <desc lang="vi">Đầu bếp Jet Tila tái hiện hai món ăn mang đi được yêu thích của Trung Quốc cho các món ăn chủ yếu trong tuần tại nhà: cơm chiên yang chow và gà kung pao.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/ccabb432ef1c200ecb7b119ff318b8d0/1796436679/schedule/afnhd/readyjetcooks3sansangvaobepcungjetmua3.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206230000 +0700" stop="20261206232500 +0700">
+    <title lang="vi">THE FRUIT NERD FIELD TO FEAST - S1 - BẬC THẦY VỀ HOA QUẢ: TỪ CÁNH ĐỒNG ĐẾN BÀN ĂN (MÙA 1)</title> 
+    <desc lang="vi">Món ăn nhẹ có múi được yêu thích của Úc này được The Fruit Nerd điều trị khi khám phá cam Navel ở Mildura.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/8ac74172eafd06342f8c62a34b1fbefc/1796436679/schedule/afnhd/thefruitnerdfieldtofeasts1bacthayvehoaquatucanhdongdenbananmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206232500 +0700" stop="20261206235500 +0700">
+    <title lang="vi">THE FRUIT NERD FIELD TO FEAST - S1 - BẬC THẦY VỀ HOA QUẢ: TỪ CÁNH ĐỒNG ĐẾN BÀN ĂN (MÙA 1)</title> 
+    <desc lang="vi">Món ăn nhẹ có múi được yêu thích của Úc này được The Fruit Nerd điều trị khi khám phá cam Navel ở Mildura.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/8ac74172eafd06342f8c62a34b1fbefc/1796436679/schedule/afnhd/thefruitnerdfieldtofeasts1bacthayvehoaquatucanhdongdenbananmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261206235500 +0700" stop="20261207000000 +0700">
+    <title lang="vi">THE COOK UP WITH ADAM LIAW - S4 - NẤU ĂN ĐÀM ĐẠO CÙNG ADAM LIAW (MÙA 4)</title> 
+    <desc lang="vi">Đầu bếp Adam Liaw mời những vị khách đặc biệt, bao gồm những người nổi tiếng và các đầu bếp đồng nghiệp, vào bếp để giúp anh nấu một số bữa ăn ngon.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/29a85e224730ccf026d0b30330f7f115/1796436679/schedule/afnhd/thecookupwithadamliaws4nauandamdaocungadamliawmua4.webp" />
 </programme> 
 <programme channel="kbsworld" channel-number="90" start="20261204000000 +0700" stop="20261204011000 +0700">
     <title lang="vi">LOVE IN THE MOONLIGHT</title> 
@@ -104304,10 +105213,55 @@
     <desc>Napoli v Lecce.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="400477" start="20261206113000 +0700" stop="20261207000000 +0700">
+  <programme channel="400477" start="20261206113000 +0700" stop="20261206120000 +0700">
     <title lang="zh">UEFA Champions League Magazine</title>
     <desc>The latest news and updates from Europe's premier club football competition.</desc>
     <date>2026-12-06</date>
+  </programme>
+  <programme channel="400477" start="20261206120000 +0700" stop="20261206130000 +0700">
+    <title lang="zh">Rolex SailGP Championship</title>
+    <desc>Action from the 13th round of the season in Abu Dhabi.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400477" start="20261206130000 +0700" stop="20261206150000 +0700">
+    <title lang="zh">Live A-League</title>
+    <desc>Sydney FC v Melbourne Victory (Kick-off 6.00am). Coverage of the Australian top-flight match from Allianz Stadium in Sydney.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400477" start="20261206150000 +0700" stop="20261206153000 +0700">
+    <title lang="zh">The Emirates FA Cup Highlights</title>
+    <desc>Action from the second round of the world's oldest domestic cup competition.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400477" start="20261206153000 +0700" stop="20261206160000 +0700">
+    <title lang="zh">Training Day</title>
+    <desc>A look back at the best of Training Day as sporting stars train with modern day pros.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400477" start="20261206160000 +0700" stop="20261206163000 +0700">
+    <title lang="zh">ILT20 Highlights</title>
+    <desc>Abu Dhabi Knight Riders v Gulf Giants.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400477" start="20261206163000 +0700" stop="20261206204500 +0700">
+    <title lang="zh">Live: ILT20</title>
+    <desc>MI Emirates v Sharjah Warriorz. Coverage of the T20 match from Zayed Cricket Stadium, Abu Dhabi.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400477" start="20261206204500 +0700" stop="20261206210000 +0700">
+    <title lang="zh">TNT Sports Reload</title>
+    <desc>The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400477" start="20261206210000 +0700" stop="20261207000000 +0700">
+    <title lang="zh">Live Emirates FA Cup</title>
+    <desc>AFC Fylde v Luton Town (Kick-off 2.30pm). Coverage of the second-round match from Mill Farm Sports Village.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400477" start="20261207000000 +0700" stop="20261208000000 +0700">
+    <title lang="zh">Live Emirates FA Cup</title>
+    <desc>Plymouth Parkway v Barnet (Kick-off 5.30pm). Coverage of the second-round match from Bolitho Park.</desc>
+    <date>2026-12-07</date>
   </programme>
 <channel id="400480">
     <display-name lang="United Kingdom of Great Britain and Northern Ireland">TNT Sports 2 HD</display-name>
@@ -104518,9 +105472,59 @@
     <desc>Action from the women's pursuit race in Hochfilzen, Austria.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="400480" start="20261206113000 +0700" stop="20261207000000 +0700">
+  <programme channel="400480" start="20261206113000 +0700" stop="20261206120000 +0700">
     <title lang="zh">Biathlon World Cup</title>
     <desc>Action from the men's pursuit race in Hochfilzen, Austria.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400480" start="20261206120000 +0700" stop="20261206130000 +0700">
+    <title lang="zh">MLB Plays of the Week</title>
+    <desc>A showcase of the best plays of the 2026 MLB season.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400480" start="20261206130000 +0700" stop="20261206133000 +0700">
+    <title lang="zh">The Emirates FA Cup Highlights</title>
+    <desc>Action from the second round of the world's oldest domestic cup competition.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400480" start="20261206133000 +0700" stop="20261206140000 +0700">
+    <title lang="zh">ILT20 Highlights</title>
+    <desc>Abu Dhabi Knight Riders v Gulf Giants.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400480" start="20261206140000 +0700" stop="20261206164500 +0700">
+    <title lang="zh">Live: Marathon</title>
+    <desc>Coverage of the Valencia Marathon.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400480" start="20261206164500 +0700" stop="20261206170000 +0700">
+    <title lang="zh">TNT Sports Reload</title>
+    <desc>The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400480" start="20261206170000 +0700" stop="20261206173000 +0700">
+    <title lang="zh">T100 Triathlon World Tour Highlights</title>
+    <desc>Highlights from the women's race at the 2026 Dubai T100.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400480" start="20261206173000 +0700" stop="20261206183000 +0700">
+    <title lang="zh">Live: IBSF World Cup</title>
+    <desc>Coverage of the second run of the two-woman bobsleigh in Innsbruck, Austria.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400480" start="20261206183000 +0700" stop="20261206190000 +0700">
+    <title lang="zh">The Emirates FA Cup Highlights</title>
+    <desc>Action from the second round of the world's oldest domestic cup competition.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400480" start="20261206190000 +0700" stop="20261206213000 +0700">
+    <title lang="zh">Live Emirates FA Cup</title>
+    <desc>Salisbury v Blackpool (Kick-off 12.15pm). Coverage of the second-round match from Raymond McEnhill Stadium.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400480" start="20261206213000 +0700" stop="20261207000000 +0700">
+    <title lang="zh">Live Emirates FA Cup</title>
+    <desc>Crewe Alexandra v Plymouth Argyle (Kick-off 3.15pm). Coverage of the second-round match from Mornflake Stadium.</desc>
     <date>2026-12-06</date>
   </programme>
 <channel id="400479">
@@ -104692,9 +105696,69 @@
     <desc>A review of the 2006/07 season. Ashley Cole began life at Chelsea, Arsene Wenger celebrated his 10th year in charge and West Ham snapped up Carlos Tevez and Javier Mascherano.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="400479" start="20261206110000 +0700" stop="20261207000000 +0700">
+  <programme channel="400479" start="20261206110000 +0700" stop="20261206120000 +0700">
     <title lang="zh">Classic Premier League</title>
     <desc>A review of the 2007/08 season. Jose Mourinho's first tenure as Chelsea manager ended, Cristiano Ronaldo topped the scoring charts and Fulham dramatically escaped relegation.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206120000 +0700" stop="20261206130000 +0700">
+    <title lang="zh">Classic Premier League</title>
+    <desc>A review of the 2008/09 season. Manchester City began a new era under new ownership, Manchester United secured a third successive title and Newcastle were dramatically relegated.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206130000 +0700" stop="20261206131500 +0700">
+    <title lang="zh">TNT Sports Cricket Reload</title>
+    <desc>A look back at the best bowling action from the Second Test between New Zealand and India.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206131500 +0700" stop="20261206134500 +0700">
+    <title lang="zh">Ski Jumping World Cup</title>
+    <desc>Action from day one of the men's HS134 event in Wisla, Poland.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206134500 +0700" stop="20261206141500 +0700">
+    <title lang="zh">Biathlon World Cup</title>
+    <desc>Action from the women's pursuit race in Hochfilzen, Austria.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206141500 +0700" stop="20261206144500 +0700">
+    <title lang="zh">Biathlon World Cup</title>
+    <desc>Action from the men's pursuit race in Hochfilzen, Austria.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206144500 +0700" stop="20261206151500 +0700">
+    <title lang="zh">Men's Alpine Skiing World Cup</title>
+    <desc>Action from the Super G event in Beaver Creek in Colorado, USA.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206151500 +0700" stop="20261206161500 +0700">
+    <title lang="zh">Live: Men's Nordic Combined Skiing World Cup</title>
+    <desc>Coverage from the HS102 event, which takes place in Trondheim, Norway.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206161500 +0700" stop="20261206171500 +0700">
+    <title lang="zh">The Gallagher PREM</title>
+    <desc>Saracens v Northampton Saints.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206171500 +0700" stop="20261206184500 +0700">
+    <title lang="zh">Live: Biathlon World Cup</title>
+    <desc>Coverage from the women's relay race, which takes place in Hochfilzen, Austria.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206184500 +0700" stop="20261206190000 +0700">
+    <title lang="zh">MotoGP Rewind</title>
+    <desc>A look back at the 2026 MotoGP Grand Prix of Valencia.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206190000 +0700" stop="20261206213000 +0700">
+    <title lang="zh">Live: Jaecoo PWR</title>
+    <desc>Loughborough Lightning Women v Exeter Chiefs Women (Kick-off 12.15pm). Coverage of the match from DPD Stadium at Franklin's Gardens.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400479" start="20261206213000 +0700" stop="20261207000000 +0700">
+    <title lang="zh">Live: The Gallagher PREM</title>
+    <desc>Sale Sharks v Exeter Chiefs (Kick-off 3.00pm). Coverage of the match from CorpAcq Stadium.</desc>
     <date>2026-12-06</date>
   </programme>
 <channel id="400478">
@@ -104866,9 +105930,74 @@
     <desc>Action from the eighth round of the season in Macau Circuito da Guia, Mexico.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="400478" start="20261206110000 +0700" stop="20261207000000 +0700">
+  <programme channel="400478" start="20261206110000 +0700" stop="20261206120000 +0700">
     <title lang="zh">Supercars Championship Highlights</title>
     <desc>Action from day one of the 2026 bp Adelaide Grand Final.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206120000 +0700" stop="20261206130000 +0700">
+    <title lang="zh">Supercars Championship Highlights</title>
+    <desc>Action from day two of the 2026 bp Adelaide Grand Final.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206130000 +0700" stop="20261206131500 +0700">
+    <title lang="zh">TNT Sports Reload</title>
+    <desc>The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206131500 +0700" stop="20261206141500 +0700">
+    <title lang="zh">Fishing: On the Bank</title>
+    <desc>Andy Ford is joined by Ben Hughes as they attempt to break the 20lb carp curse.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206141500 +0700" stop="20261206151500 +0700">
+    <title lang="zh">The Gallagher PREM</title>
+    <desc>Gloucester Rugby v Newcastle Red Bulls.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206151500 +0700" stop="20261206161500 +0700">
+    <title lang="zh">The Gallagher PREM</title>
+    <desc>Harlequins v Leicester Tigers.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206161500 +0700" stop="20261206173000 +0700">
+    <title lang="zh">Live: Cross Country Skiing World Cup</title>
+    <desc>Coverage from the men's 10km + 10km skiathlon, which takes place in Trondheim, Norway.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206173000 +0700" stop="20261206180000 +0700">
+    <title lang="zh">The Emirates FA Cup Highlights</title>
+    <desc>Action from the second round of the world's oldest domestic cup competition.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206180000 +0700" stop="20261206181500 +0700">
+    <title lang="zh">TNT Sports Reload</title>
+    <desc>The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206181500 +0700" stop="20261206194500 +0700">
+    <title lang="zh">Live: Cross Country Skiing World Cup</title>
+    <desc>Coverage from the women's 10km + 10km skiathlon, which takes place in Trondheim, Norway.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206194500 +0700" stop="20261206200000 +0700">
+    <title lang="zh">TNT Sports Cricket Reload</title>
+    <desc>A look back at the best bowling action from the Second Test between New Zealand and India.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206200000 +0700" stop="20261206233000 +0700">
+    <title lang="zh">Live: Snooker UK Championship</title>
+    <desc>Coverage from the final on the ninth day of the tournament, which takes place at York Barbican.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206233000 +0700" stop="20261206234500 +0700">
+    <title lang="zh">TNT Sports Reload</title>
+    <desc>The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="400478" start="20261206234500 +0700" stop="20261207000000 +0700">
+    <title lang="zh">Live: Men's Alpine Skiing World Cup</title>
+    <desc>Coverage from run one of the giant slalom, which takes place in Beaver Creek, Colorado.</desc>
     <date>2026-12-06</date>
   </programme>
 <channel id="219100">
@@ -104995,9 +106124,64 @@
     <desc>Iconic sporting venues from around the globe.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="219100" start="20261206063000 +0700" stop="20261207000000 +0700">
+  <programme channel="219100" start="20261206063000 +0700" stop="20261206083000 +0700">
     <title lang="zh">LaLiga</title>
     <desc>Villarreal v Real Sociedad.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206083000 +0700" stop="20261206090000 +0700">
+    <title lang="zh">Football's Greatest</title>
+    <desc>The finest players in history discuss their careers.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206090000 +0700" stop="20261206100000 +0700">
+    <title lang="zh">NHL Specials</title>
+    <desc>A look at the top 20 centers in the NHL.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206100000 +0700" stop="20261206130000 +0700">
+    <title lang="zh">Live NHL Ice Hockey</title>
+    <desc>Vancouver Canucks v Dallas Stars (Face-off 3.00am). Coverage of the Western Conference match from Rogers Arena.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206130000 +0700" stop="20261206133000 +0700">
+    <title lang="zh">NHL: This is Hockey</title>
+    <desc>A look at the growth of ice hockey in Brazil.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206133000 +0700" stop="20261206140000 +0700">
+    <title lang="zh">NHL: This is Hockey</title>
+    <desc>A look at the growth of ice hockey in Mexico.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206140000 +0700" stop="20261206160000 +0700">
+    <title lang="zh">Top 14 Rugby Union</title>
+    <desc>Pau v Stade Francais.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206160000 +0700" stop="20261206180000 +0700">
+    <title lang="zh">LaLiga</title>
+    <desc>Racing Santander v Deportivo La Coruna.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206180000 +0700" stop="20261206195500 +0700">
+    <title lang="zh">LaLiga</title>
+    <desc>Rayo Vallecano v Levante.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206195500 +0700" stop="20261206220000 +0700">
+    <title lang="zh">Live LaLiga</title>
+    <desc>Osasuna v Elche (Kick-off 1.00pm). Coverage of the Spanish top-flight match from Estadio El Sadar.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206220000 +0700" stop="20261206221000 +0700">
+    <title lang="zh">LaLiga Match Highlights</title>
+    <desc>Real Sociedad v Real Madrid.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219100" start="20261206221000 +0700" stop="20261207000000 +0700">
+    <title lang="zh">Live LaLiga</title>
+    <desc>Athletic Bilbao v Real Madrid (Kick-off 3.15pm). Coverage of the Spanish top-flight match from San Mamés.</desc>
     <date>2026-12-06</date>
   </programme>
 <channel id="219104">
@@ -105099,9 +106283,79 @@
     <desc>A look at the top players in the NHL from 10-1.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="219104" start="20261206063000 +0700" stop="20261207000000 +0700">
+  <programme channel="219104" start="20261206063000 +0700" stop="20261206070000 +0700">
     <title lang="zh">NHL on the Fly</title>
     <desc>Catch up on all the latest NHL news.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206070000 +0700" stop="20261206100000 +0700">
+    <title lang="zh">Live NHL Ice Hockey</title>
+    <desc>New York Rangers v Colorado Avalanche (Face-off 12.00am). Coverage of the inter-conference match from Madison Square Garden.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206100000 +0700" stop="20261206103000 +0700">
+    <title lang="zh">Temples of Sport</title>
+    <desc>Iconic sporting venues from around the globe.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206103000 +0700" stop="20261206110000 +0700">
+    <title lang="zh">Temples of Sport</title>
+    <desc>Iconic sporting venues from around the globe.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206110000 +0700" stop="20261206130000 +0700">
+    <title lang="zh">United Rugby Championship</title>
+    <desc>Scarlets v Connacht.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206130000 +0700" stop="20261206133000 +0700">
+    <title lang="zh">Football's Greatest</title>
+    <desc>The finest players in history discuss their careers.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206133000 +0700" stop="20261206140000 +0700">
+    <title lang="zh">Temples of Sport</title>
+    <desc>Iconic sporting venues from around the globe.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206140000 +0700" stop="20261206160000 +0700">
+    <title lang="zh">Top 14 Rugby Union</title>
+    <desc>Action from the French top flight.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206160000 +0700" stop="20261206180000 +0700">
+    <title lang="zh">Top 14 Rugby Union</title>
+    <desc>Toulouse v Racing 92.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206180000 +0700" stop="20261206200000 +0700">
+    <title lang="zh">United Rugby Championship</title>
+    <desc>Glasgow Warriors v Benetton.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206200000 +0700" stop="20261206220000 +0700">
+    <title lang="zh">Elite Ice Hockey League</title>
+    <desc>Glasgow Clan v Belfast Giants.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206220000 +0700" stop="20261206223000 +0700">
+    <title lang="zh">Temples of Sport</title>
+    <desc>Iconic sporting venues from around the globe.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206223000 +0700" stop="20261206224500 +0700">
+    <title lang="zh">LaLiga Match Highlights</title>
+    <desc />
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206224500 +0700" stop="20261206225500 +0700">
+    <title lang="zh">LaLiga Match Highlights</title>
+    <desc />
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="219104" start="20261206225500 +0700" stop="20261207000000 +0700">
+    <title lang="zh">Live Teqball World Championships</title>
+    <desc>Coverage from the gold medal matches.</desc>
     <date>2026-12-06</date>
   </programme>
 <channel id="399506">
@@ -105900,9 +107154,14 @@
     <desc>The Librarians discover that the charming young scientist Lysa is dating is actually the Red Rock—a superhero battling a crime wave across Belgrade. Are his superpowers, and perhaps the crime wave itself, the result of a magical artifact being abused?</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="369719" start="20261206184500 +0700" stop="20261207000000 +0700">
+  <programme channel="369719" start="20261206184500 +0700" stop="20261206193000 +0700">
     <title lang="zh">The Librarians: The Next Chapter S2</title>
     <desc>While recovering Castor and Pollux's bracelets, the Librarians swap bodies with each other. As they search for the second bracelet, they discover Merlin swapped with one of them and is hiding in plain sight.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="369719" start="20261206193000 +0700" stop="20261207000000 +0700">
+    <title lang="zh">Asian Academy Creative Awards 2026</title>
+    <desc>The Asian Academy Creative Awards 2026, Asia-Pacific's most prestigious celebration of creative excellence.</desc>
     <date>2026-12-06</date>
   </programme>
 <channel id="517640">
@@ -107239,9 +108498,19 @@
     <desc>When a pampered terrier and his owner's newly adopted pet get lost in New York City, they must put aside their differences to survive the journey back home.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="369840" start="20261206194000 +0700" stop="20261207000000 +0700">
+  <programme channel="369840" start="20261206194000 +0700" stop="20261206220000 +0700">
     <title lang="zh">13 HOURS: THE SECRET SOLDIERS OF BENGHAZI</title>
     <desc>A true story of six elite ex-military operators who face overwhelming odds when terrorists attack a U.S. diplomatic compound in Benghazi, Libya.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="369840" start="20261206220000 +0700" stop="20261206235000 +0700">
+    <title lang="zh">SCREAM 7</title>
+    <desc>Sidney Prescott has built a new life in a quiet town with her family, but her worst fears become reality when her daughter becomes his next target.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="369840" start="20261206235000 +0700" stop="20261207000000 +0700">
+    <title lang="zh">THE BLACK PHONE</title>
+    <desc>Finney, a shy but clever 13-year-old boy, is abducted by a sadistic killer and trapped in a soundproof basement where screaming is of little use. When a disconnected phone on the wall begins to ring, Finney discovers that he can hear the voices of the killer's previous victims.</desc>
     <date>2026-12-06</date>
   </programme>
 <channel id="369786">
@@ -107738,9 +109007,39 @@
     <desc>Hedgehog finds a city underneath her bed as she looks for her missing diary.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="369786" start="20261206224700 +0700" stop="20261207000000 +0700">
+  <programme channel="369786" start="20261206224700 +0700" stop="20261206225800 +0700">
     <title lang="zh">SUMMER CAMP ISLAND S1</title>
     <desc>Oscar pretends to be a talking pair of pajamas named 'Jimjams' to make his friend Pajamas happy.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="369786" start="20261206225800 +0700" stop="20261206230900 +0700">
+    <title lang="zh">SUMMER CAMP ISLAND S1</title>
+    <desc>Best friends Oscar and Hedgehog get dropped off at their first day at summer camp.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="369786" start="20261206230900 +0700" stop="20261206231900 +0700">
+    <title lang="zh">SUMMER CAMP ISLAND S1</title>
+    <desc>The campers get magical powers from the witches supply of magic ice cream.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="369786" start="20261206231900 +0700" stop="20261206232900 +0700">
+    <title lang="zh">SUMMER CAMP ISLAND S1</title>
+    <desc>Oscar and Hedgehog befriend a ghost who can't remember who he is.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="369786" start="20261206232900 +0700" stop="20261206234000 +0700">
+    <title lang="zh">SUMMER CAMP ISLAND S1</title>
+    <desc>Hedgehog and Max discover a tiny high school when they are accidentally shrunk by a science experiment.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="369786" start="20261206234000 +0700" stop="20261206235100 +0700">
+    <title lang="zh">SUMMER CAMP ISLAND S1</title>
+    <desc>Susie holds the annual talent show that has the rest of the campers competing to win.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="369786" start="20261206235100 +0700" stop="20261207000000 +0700">
+    <title lang="zh">SUMMER CAMP ISLAND S1</title>
+    <desc>Oscar and Hedgehog arrive on a planet that has no emotions.</desc>
     <date>2026-12-06</date>
   </programme>
 <channel id="369758">
@@ -107897,9 +109196,14 @@
     <desc>Ava feels isolated. She's struggling with breastfeeding and can't connect with the Wine &amp; Crime gals after going off true crime cold turkey.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="369758" start="20261206213500 +0700" stop="20261207000000 +0700">
+  <programme channel="369758" start="20261206213500 +0700" stop="20261206221000 +0700">
     <title lang="zh">BASED ON A TRUE STORY S2</title>
     <desc>Ava and Tory fight about Tory's relationship with Matt, then strike a deal. Tory will go to law school if Ava makes new friends, something that doesn't come easily for her.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="369758" start="20261206221000 +0700" stop="20261207000000 +0700">
+    <title lang="zh">SALEM'S LOT</title>
+    <desc>A vampire terrifies the inhabitants of the small New England town of Jerusalem's Lot.</desc>
     <date>2026-12-06</date>
   </programme>
 <channel id="486870">
@@ -108196,9 +109500,119 @@
     <desc>Highlights of the UEFA Champions League game against Roma.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="486870" start="20261206060000 +0700" stop="20261207000000 +0700">
+  <programme channel="486870" start="20261206060000 +0700" stop="20261206070000 +0700">
     <title lang="zh">All The Goals: Martial</title>
     <desc>Watch every goal by French maestro Anthony Martial since his arrival from Monaco in September 2015.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206070000 +0700" stop="20261206073000 +0700">
+    <title lang="zh">Matchday Review</title>
+    <desc>Ronny Johnsen and Wes Brown join us to discuss our Premier League match against Coventry City, plus exclusive post-match interviews.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206073000 +0700" stop="20261206080000 +0700">
+    <title lang="zh">PL Highlights: Aston Villa (H) 26/27</title>
+    <desc>Highlights of our Premier League match against Aston Villa.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206080000 +0700" stop="20261206083000 +0700">
+    <title lang="zh">UEFA Champions League Highlights 26/27</title>
+    <desc>Highlights of the UEFA Champions League game against Sporting CP.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206083000 +0700" stop="20261206090000 +0700">
+    <title lang="zh">U18s Highlights 26/27</title>
+    <desc>Highlights of our FA Youth Cup third-round tie against Burnley.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206090000 +0700" stop="20261206093000 +0700">
+    <title lang="zh">U21s Highlights 26/27</title>
+    <desc>Highlights of the U21s match against Crystal Palace.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206093000 +0700" stop="20261206103000 +0700">
+    <title lang="zh">All The Goals: Martial</title>
+    <desc>Watch every goal by French maestro Anthony Martial since his arrival from Monaco in September 2015.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206103000 +0700" stop="20261206110000 +0700">
+    <title lang="zh">Matchday Review</title>
+    <desc>Ronny Johnsen and Wes Brown join us to discuss our Premier League match against Coventry City, plus exclusive post-match interviews.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206110000 +0700" stop="20261206113000 +0700">
+    <title lang="zh">All The Goals: Cantona</title>
+    <desc>One of the most flamboyant players ever to play the game, King Eric cemented his name in United's history between 1992-97. The Frenchman helped the Reds to four league titles and two FA Cup wins.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206113000 +0700" stop="20261206123000 +0700">
+    <title lang="zh">Cantona: Reflections Of An Artist</title>
+    <desc>20 years since King Eric left Old Trafford, this special documentary looks back at Cantona's impact at the club. Featuring exclusive interviews with the man himself.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206123000 +0700" stop="20261206133000 +0700">
+    <title lang="zh">La Philosophie de Cantona: The Rebel Speaks</title>
+    <desc>An exclusive, extended interview from 2013 with United legend Eric Cantona, presented by French film director and broadcaster Antoine de Caunes.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206133000 +0700" stop="20261206144500 +0700">
+    <title lang="zh">La Philosophie de Cantona: The Art of Rebellion</title>
+    <desc>Over 20 years since signing for United, this documentary examines Cantona's personal philosophies. With exclusive contributions from Eric's family.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206144500 +0700" stop="20261206150000 +0700">
+    <title lang="zh">Player Spotlight</title>
+    <desc>We catch up with Finley McAllister, the United youngster currently enjoying a successful loan spell at Radcliffe FC.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206150000 +0700" stop="20261206153000 +0700">
+    <title lang="zh">UEFA Champions League Highlights 26/27</title>
+    <desc>Highlights of the UEFA Champions League game against Sporting CP.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206153000 +0700" stop="20261206160000 +0700">
+    <title lang="zh">All The Goals: Cantona</title>
+    <desc>One of the most flamboyant players ever to play the game, King Eric cemented his name in United's history between 1992-97. The Frenchman helped the Reds to four league titles and two FA Cup wins.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206160000 +0700" stop="20261206180000 +0700">
+    <title lang="zh">UEFA Champions League 26/27</title>
+    <desc>Full coverage of our UEFA Champions League game against Sporting CP.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206180000 +0700" stop="20261206183000 +0700">
+    <title lang="zh">Matchday Review</title>
+    <desc>Ronny Johnsen and Wes Brown join us to discuss our Premier League match against Coventry City, plus exclusive post-match interviews.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206183000 +0700" stop="20261206190000 +0700">
+    <title lang="zh">All The Goals: Cantona</title>
+    <desc>One of the most flamboyant players ever to play the game, King Eric cemented his name in United's history between 1992-97. The Frenchman helped the Reds to four league titles and two FA Cup wins.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206190000 +0700" stop="20261206200000 +0700">
+    <title lang="zh">Cantona: Reflections Of An Artist</title>
+    <desc>20 years since King Eric left Old Trafford, this special documentary looks back at Cantona's impact at the club. Featuring exclusive interviews with the man himself.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206200000 +0700" stop="20261206210000 +0700">
+    <title lang="zh">La Philosophie de Cantona: The Rebel Speaks</title>
+    <desc>An exclusive, extended interview from 2013 with United legend Eric Cantona, presented by French film director and broadcaster Antoine de Caunes.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206210000 +0700" stop="20261206230000 +0700">
+    <title lang="zh">UEFA Champions League 26/27</title>
+    <desc>Full coverage of our UEFA Champions League game against Sporting CP.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206230000 +0700" stop="20261206233000 +0700">
+    <title lang="zh">Matchday Review</title>
+    <desc>Ronny Johnsen and Wes Brown join us to discuss our Premier League match against Coventry City, plus exclusive post-match interviews.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="486870" start="20261206233000 +0700" stop="20261207000000 +0700">
+    <title lang="zh">La Philosophie de Cantona: The Art of Rebellion</title>
+    <desc>Over 20 years since signing for United, this documentary examines Cantona's personal philosophies. With exclusive contributions from Eric's family.</desc>
     <date>2026-12-06</date>
   </programme>
 <channel id="470446">
