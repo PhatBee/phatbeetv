@@ -7,12 +7,12 @@
 <channel id="vtv2hd">
     <display-name lang="vi">VTV2</display-name> 
     <display-number>2</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtv2hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/vtv2hd.jpg" />
 </channel> 
 <channel id="vtv3hd">
     <display-name lang="vi">VTV3</display-name> 
     <display-number>3</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtv3hd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vtv3hd.jpg" />
 </channel> 
 <channel id="vtv4hd">
     <display-name lang="vi">VTV4</display-name> 
@@ -22,22 +22,22 @@
 <channel id="vtv5hd">
     <display-name lang="vi">VTV5</display-name> 
     <display-number>5</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vtv5hd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vtv5hd.jpg" />
 </channel> 
 <channel id="vtv6hd">
     <display-name lang="vi">VTV6</display-name> 
     <display-number>6</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vtv6hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/vtv6hd.png" />
 </channel> 
 <channel id="vtv7hd">
     <display-name lang="vi">VTV7</display-name> 
     <display-number>7</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vtv7hd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/vtv7hd.jpg" />
 </channel> 
 <channel id="vtv8hd">
     <display-name lang="vi">VTV8</display-name> 
     <display-number>8</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtv8hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/vtv8hd.jpg" />
 </channel> 
 <channel id="vtv9hd">
     <display-name lang="vi">VTV9</display-name> 
@@ -47,7 +47,7 @@
 <channel id="vtv10hd">
     <display-name lang="vi">VTV10</display-name> 
     <display-number>10</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vtv10hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/vtv10hd.jpg" />
 </channel> 
 <channel id="vtv5hdtn">
     <display-name lang="vi">VTV5 - Tây Nguyên</display-name> 
@@ -57,57 +57,57 @@
 <channel id="vtv5hdtnb">
     <display-name lang="vi">VTV5 - Tây Nam Bộ</display-name> 
     <display-number>12</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vtv5hdtnb.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/vtv5hdtnb.jpg" />
 </channel> 
 <channel id="vietnamtoday">
     <display-name lang="vi">VIETNAM TODAY</display-name> 
     <display-number>13</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vietnamtoday.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/vietnamtoday.jpg" />
 </channel> 
 <channel id="antvhd">
     <display-name lang="vi">ANTV HD</display-name> 
     <display-number>14</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/antv.png" />
+    <icon src="http://image4.blaosolar.vn/logo/antv.png" />
 </channel> 
 <channel id="qpvnhd">
     <display-name lang="vi">QPVN HD</display-name> 
     <display-number>15</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/qpvnhd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/qpvnhd.jpg" />
 </channel> 
 <channel id="onviegiaitri">
     <display-name lang="vi">ON Vie Giải Trí</display-name> 
     <display-number>16</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-viegiaitri.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/on-viegiaitri.jpg" />
 </channel> 
 <channel id="onphimviet">
     <display-name lang="vi">ON Phim Việt</display-name> 
     <display-number>17</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-phimviet.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/on-phimviet.jpg" />
 </channel> 
 <channel id="onsports">
     <display-name lang="vi">ON Sports HD</display-name> 
     <display-number>18</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-sports.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-sports.jpg" />
 </channel> 
 <channel id="onmovies">
     <display-name lang="vi">ON Movies</display-name> 
     <display-number>19</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/on-movies.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-movies.jpg" />
 </channel> 
 <channel id="onechannel">
     <display-name lang="vi">ON Echannel</display-name> 
     <display-number>20</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/on-echannel.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/on-echannel.jpg" />
 </channel> 
 <channel id="onsportsplus">
     <display-name lang="vi">ON Sports+</display-name> 
     <display-number>21</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-sportsplus.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-sportsplus.jpg" />
 </channel> 
 <channel id="ono2tv">
     <display-name lang="vi">ON O2TV</display-name> 
     <display-number>22</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-o2tv.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-o2tv.jpg" />
 </channel> 
 <channel id="onbibi">
     <display-name lang="vi">ON BiBi</display-name> 
@@ -122,7 +122,7 @@
 <channel id="oncine">
     <display-name lang="vi">ON Cine</display-name> 
     <display-number>25</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-cine.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/on-cine.jpg" />
 </channel> 
 <channel id="onstyle">
     <display-name lang="vi">On Style</display-name> 
@@ -137,12 +137,12 @@
 <channel id="onfootball">
     <display-name lang="vi">ON Football HD</display-name> 
     <display-number>28</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/on-football.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-football.jpg" />
 </channel> 
 <channel id="ontrending">
     <display-name lang="vi">ON Trending</display-name> 
     <display-number>29</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/on-trending.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/on-trending.jpg" />
 </channel> 
 <channel id="onsportsnews">
     <display-name lang="vi">ON Sports News</display-name> 
@@ -152,37 +152,37 @@
 <channel id="onviedramas">
     <display-name lang="vi">ON Vie DRAMAS</display-name> 
     <display-number>31</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/on-viedramas.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/on-viedramas.jpg" />
 </channel> 
 <channel id="onvfamily">
     <display-name lang="vi">ON VFamily</display-name> 
     <display-number>32</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/on-vfamily.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/on-vfamily.jpg" />
 </channel> 
 <channel id="onkids">
     <display-name lang="vi">ON Kids</display-name> 
     <display-number>33</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/on-kids.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/on-kids.jpg" />
 </channel> 
 <channel id="onlife">
     <display-name lang="vi">ON Life</display-name> 
     <display-number>34</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/on-life.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/on-life.jpg" />
 </channel> 
 <channel id="ongolf">
     <display-name lang="vi">ON Golf</display-name> 
     <display-number>35</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/on-golf.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/on-golf.jpg" />
 </channel> 
 <channel id="htv1">
     <display-name lang="vi">HTV1</display-name> 
     <display-number>36</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/htv1.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/htv1.jpg" />
 </channel> 
 <channel id="htv2hd">
     <display-name lang="vi">HTV2 HD</display-name> 
     <display-number>37</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/htv2hd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/htv2hd.jpg" />
 </channel> 
 <channel id="htv3">
     <display-name lang="vi">HTV3</display-name> 
@@ -192,42 +192,42 @@
 <channel id="htvkey">
     <display-name lang="vi">HTV Key</display-name> 
     <display-number>39</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/htvkey.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/htvkey.jpg" />
 </channel> 
 <channel id="htv5">
     <display-name lang="vi">HTV5 Bchannel</display-name> 
     <display-number>40</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/htv5.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/htv5.jpg" />
 </channel> 
 <channel id="htv7hd">
     <display-name lang="vi">HTV7 HD</display-name> 
     <display-number>41</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/htv7hd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/htv7hd.jpg" />
 </channel> 
 <channel id="htv9hd">
     <display-name lang="vi">HTV9 HD</display-name> 
     <display-number>42</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/htv9hd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/htv9hd.jpg" />
 </channel> 
 <channel id="htvthethaohd">
     <display-name lang="vi">HTV Thể Thao HD</display-name> 
     <display-number>43</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/htvthethaohd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/htvthethaohd.jpg" />
 </channel> 
 <channel id="htvcphimhd">
     <display-name lang="vi">HTVC Phim HD</display-name> 
     <display-number>44</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/htvcphimhd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/htvcphimhd.jpg" />
 </channel> 
 <channel id="htvcthuanviethd">
     <display-name lang="vi">HTVC Thuần Việt HD</display-name> 
     <display-number>45</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/htvcthuanviethd.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/htvcthuanviethd.jpg" />
 </channel> 
 <channel id="htvcgiadinhhd">
     <display-name lang="vi">HTVC Gia Đình HD</display-name> 
     <display-number>46</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/htvcphunuhd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/htvcphunuhd.jpg" />
 </channel> 
 <channel id="htvcphunuhd">
     <display-name lang="vi">HTVC Phụ Nữ HD</display-name> 
@@ -237,7 +237,7 @@
 <channel id="htvcdulichhd">
     <display-name lang="vi">HTVC Du Lịch HD</display-name> 
     <display-number>48</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/htvcdulichhd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/htvcdulichhd.jpg" />
 </channel> 
 <channel id="htvcplushd">
     <display-name lang="vi">HTVC Plus HD</display-name> 
@@ -247,7 +247,7 @@
 <channel id="sctv1hd">
     <display-name lang="vi">SCTV1 HD</display-name> 
     <display-number>50</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv1hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sctv1hd.png" />
 </channel> 
 <channel id="sctv2hd">
     <display-name lang="vi">SCTV2 HD</display-name> 
@@ -262,37 +262,37 @@
 <channel id="sctv4hd">
     <display-name lang="vi">SCTV4 HD</display-name> 
     <display-number>53</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv4hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv4hd.png" />
 </channel> 
 <channel id="sctv6hd">
     <display-name lang="vi">SCTV6 HD</display-name> 
     <display-number>54</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv6hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sctv6hd.png" />
 </channel> 
 <channel id="sctv7hd">
     <display-name lang="vi">SCTV7 HD</display-name> 
     <display-number>55</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv7hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sctv7hd.png" />
 </channel> 
 <channel id="sctv8hd">
     <display-name lang="vi">SCTV8 HD</display-name> 
     <display-number>56</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv8hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv8hd.png" />
 </channel> 
 <channel id="sctv9hd">
     <display-name lang="vi">SCTV9 HD</display-name> 
     <display-number>57</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv9hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv9hd.png" />
 </channel> 
 <channel id="sctv11hd">
     <display-name lang="vi">SCTV11 HD</display-name> 
     <display-number>58</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv11hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv11hd.png" />
 </channel> 
 <channel id="sctv12hd">
     <display-name lang="vi">SCTV12 HD</display-name> 
     <display-number>59</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv12hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv12hd.png" />
 </channel> 
 <channel id="sctv13hd">
     <display-name lang="vi">SCTV13 HD</display-name> 
@@ -302,37 +302,37 @@
 <channel id="sctv14hd">
     <display-name lang="vi">SCTV14 HD</display-name> 
     <display-number>61</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv14hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv14hd.png" />
 </channel> 
 <channel id="sctv15hd">
     <display-name lang="vi">SCTV15 HD</display-name> 
     <display-number>62</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/sctv15hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv15hd.png" />
 </channel> 
 <channel id="sctv16hd">
     <display-name lang="vi">SCTV16 HD</display-name> 
     <display-number>63</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv16hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sctv16hd.png" />
 </channel> 
 <channel id="sctv17hd">
     <display-name lang="vi">SCTV17 HD</display-name> 
     <display-number>64</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv17hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sctv17hd.png" />
 </channel> 
 <channel id="sctv18hd">
     <display-name lang="vi">SCTV18 HD</display-name> 
     <display-number>65</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv18hd.png" />
+    <icon src="http://image2.blaosolar.vn/logo/sctv18hd.png" />
 </channel> 
 <channel id="sctv19hd">
     <display-name lang="vi">SCTV19 HD</display-name> 
     <display-number>66</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/sctv19hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv19hd.png" />
 </channel> 
 <channel id="sctv20hd">
     <display-name lang="vi">SCTV20 HD</display-name> 
     <display-number>67</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv20hd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/sctv20hd.png" />
 </channel> 
 <channel id="sctv21hd">
     <display-name lang="vi">SCTV21 HD</display-name> 
@@ -342,7 +342,7 @@
 <channel id="sctv22hd">
     <display-name lang="vi">SCTV22 HD</display-name> 
     <display-number>69</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sctv22hd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/sctv22hd.png" />
 </channel> 
 <channel id="sctvhdpth">
     <display-name lang="vi">SCTV HD Phim Tổng Hợp</display-name> 
@@ -352,12 +352,12 @@
 <channel id="axnhd">
     <display-name lang="vi">AXN HD</display-name> 
     <display-number>71</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/axn.png" />
+    <icon src="http://image3.blaosolar.vn/logo/axn.png" />
 </channel> 
 <channel id="hbohd">
     <display-name lang="vi">HBO HD</display-name> 
     <display-number>72</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/hbohd.png" />
+    <icon src="http://image4.blaosolar.vn/logo/hbohd.png" />
 </channel> 
 <channel id="cinemaxhd">
     <display-name lang="vi">Cinemax HD</display-name> 
@@ -367,47 +367,47 @@
 <channel id="warnertvhd">
     <display-name lang="vi">Warner TV HD</display-name> 
     <display-number>74</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/warnertvhd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/warnertvhd.jpg" />
 </channel> 
 <channel id="cinemaworldhd">
     <display-name lang="vi">Cinema World HD</display-name> 
     <display-number>75</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/cinemaworldhd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/cinemaworldhd.jpg" />
 </channel> 
 <channel id="animalhd">
     <display-name lang="vi">Animal Planet HD</display-name> 
     <display-number>76</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/animalhd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/animalhd.jpg" />
 </channel> 
 <channel id="bbcearth">
     <display-name lang="vi">BBC Earth</display-name> 
     <display-number>77</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/bbcearth.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/bbcearth.jpg" />
 </channel> 
 <channel id="bbclifestyle">
     <display-name lang="vi">BBC Life Style</display-name> 
     <display-number>78</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/bbclifestyle.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/bbclifestyle.jpg" />
 </channel> 
 <channel id="bbcworldnews">
     <display-name lang="vi">BBC World News</display-name> 
     <display-number>79</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/bbcnews.png" />
+    <icon src="http://image4.blaosolar.vn/logo/bbcnews.png" />
 </channel> 
 <channel id="dmax">
     <display-name lang="vi">Dmax</display-name> 
     <display-number>80</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/dmax.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/dmax.jpg" />
 </channel> 
 <channel id="discoveryasiahd">
     <display-name lang="vi">Discovery Asia HD</display-name> 
     <display-number>81</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/discoveryasiahd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/discoveryasiahd.jpg" />
 </channel> 
 <channel id="discoveryhd">
     <display-name lang="vi">Discovery Channel HD</display-name> 
     <display-number>82</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/discoveryhd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/discoveryhd.jpg" />
 </channel> 
 <channel id="tlchd">
     <display-name lang="vi">Travel &amp; Living HD</display-name> 
@@ -417,12 +417,12 @@
 <channel id="cbeebies">
     <display-name lang="vi">Cbeebies</display-name> 
     <display-number>84</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/cbeebies.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/cbeebies.jpg" />
 </channel> 
 <channel id="davinci">
     <display-name lang="vi">DaVinci HD</display-name> 
     <display-number>85</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/davinci.png" />
+    <icon src="http://image3.blaosolar.vn/logo/davinci.png" />
 </channel> 
 <channel id="cartoonhd">
     <display-name lang="vi">Cartoon Network HD</display-name> 
@@ -442,17 +442,17 @@
 <channel id="afnhd">
     <display-name lang="vi">AFN HD</display-name> 
     <display-number>89</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/afnhd.png" />
+    <icon src="http://image1.blaosolar.vn/logo/afnhd.png" />
 </channel> 
 <channel id="kbsworld">
     <display-name lang="vi">KBS World</display-name> 
     <display-number>90</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/kbsworld.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/kbsworld.jpg" />
 </channel> 
 <channel id="outdoorhd">
     <display-name lang="vi">Outdoor Channel HD</display-name> 
     <display-number>91</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/outdoorhd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/outdoorhd.jpg" />
 </channel> 
 <channel id="boxmovie1">
     <display-name lang="vi">Box Movie 1</display-name> 
@@ -467,12 +467,12 @@
 <channel id="woman">
     <display-name lang="vi">Woman HD</display-name> 
     <display-number>94</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/woman.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/woman.jpg" />
 </channel> 
 <channel id="boxhits">
     <display-name lang="vi">Box Hits HD</display-name> 
     <display-number>95</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/boxhits.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/boxhits.jpg" />
 </channel> 
 <channel id="musicbox">
     <display-name lang="vi">Music Box HD</display-name> 
@@ -482,27 +482,27 @@
 <channel id="dreamworks">
     <display-name lang="vi">Dreamworks HD</display-name> 
     <display-number>97</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/dreamworks.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/dreamworks.jpg" />
 </channel> 
 <channel id="historyhd">
     <display-name lang="vi">History HD</display-name> 
     <display-number>98</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/historyhd.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/historyhd.jpg" />
 </channel> 
 <channel id="kix">
     <display-name lang="vi">Kix HD</display-name> 
     <display-number>99</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/kix.png" />
+    <icon src="http://image3.blaosolar.vn/logo/kix.png" />
 </channel> 
 <channel id="hgtv">
     <display-name lang="vi">HGTV</display-name> 
     <display-number>100</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/hgtv.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/hgtv.jpg" />
 </channel> 
 <channel id="dw">
     <display-name lang="vi">DW HD</display-name> 
     <display-number>101</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/dw.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/dw.jpg" />
 </channel> 
 <channel id="abcaustralia">
     <display-name lang="vi">ABC Australia</display-name> 
@@ -512,27 +512,27 @@
 <channel id="arirang">
     <display-name lang="vi">Arirang</display-name> 
     <display-number>103</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/arirang.png" />
+    <icon src="http://image4.blaosolar.vn/logo/arirang.png" />
 </channel> 
 <channel id="bloomberg">
     <display-name lang="vi">Bloomberg</display-name> 
     <display-number>104</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/bloomberg.png" />
+    <icon src="http://image2.blaosolar.vn/logo/bloomberg.png" />
 </channel> 
 <channel id="cnn">
     <display-name lang="vi">CNN</display-name> 
     <display-number>105</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/cnn.png" />
+    <icon src="http://image3.blaosolar.vn/logo/cnn.png" />
 </channel> 
 <channel id="cna">
     <display-name lang="vi">Channel News Asia</display-name> 
     <display-number>106</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/cna.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/cna.jpg" />
 </channel> 
 <channel id="cnbc">
     <display-name lang="vi">CNBC</display-name> 
     <display-number>107</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/cnbc.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/cnbc.jpg" />
 </channel> 
 <channel id="nhkworld">
     <display-name lang="vi">NHK World</display-name> 
@@ -547,22 +547,22 @@
 <channel id="tv5monde">
     <display-name lang="vi">TV5 Monde</display-name> 
     <display-number>110</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/tv5monde.png" />
+    <icon src="http://image1.blaosolar.vn/logo/tv5monde.png" />
 </channel> 
 <channel id="spotv1">
     <display-name lang="vi">SPOTV1 HD</display-name> 
     <display-number>111</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/spotv1.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/spotv1.jpg" />
 </channel> 
 <channel id="spotv2">
     <display-name lang="vi">SPOTV2 HD</display-name> 
     <display-number>112</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/spotv2.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/spotv2.jpg" />
 </channel> 
 <channel id="anvienhd">
     <display-name lang="vi">An Viên HD</display-name> 
     <display-number>113</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/anvien.png" />
+    <icon src="http://image1.blaosolar.vn/logo/anvien.png" />
 </channel> 
 <channel id="angiang1">
     <display-name lang="vi">An Giang 1</display-name> 
@@ -572,27 +572,27 @@
 <channel id="angiang2">
     <display-name lang="vi">An Giang 2</display-name> 
     <display-number>115</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/angiang2.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/angiang2.jpg" />
 </channel> 
 <channel id="angiang3">
     <display-name lang="vi">An Giang 3</display-name> 
     <display-number>116</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/angiang3.png" />
+    <icon src="http://image3.blaosolar.vn/logo/angiang3.png" />
 </channel> 
 <channel id="bacninh">
     <display-name lang="vi">Bắc Ninh</display-name> 
     <display-number>117</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/bacninh.png" />
+    <icon src="http://image2.blaosolar.vn/logo/bacninh.png" />
 </channel> 
 <channel id="camau">
     <display-name lang="vi">Cà Mau</display-name> 
     <display-number>118</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/camau.png" />
+    <icon src="http://image4.blaosolar.vn/logo/camau.png" />
 </channel> 
 <channel id="cantho1">
     <display-name lang="vi">Cần Thơ 1</display-name> 
     <display-number>119</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/cantho1.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/cantho1.jpg" />
 </channel> 
 <channel id="cantho2">
     <display-name lang="vi">Cần Thơ 2</display-name> 
@@ -607,22 +607,22 @@
 <channel id="caobang">
     <display-name lang="vi">Cao Bằng</display-name> 
     <display-number>122</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/caobang.png" />
+    <icon src="http://image2.blaosolar.vn/logo/caobang.png" />
 </channel> 
 <channel id="danang1">
     <display-name lang="vi">Đà Nẵng 1</display-name> 
     <display-number>123</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/danang1.png" />
+    <icon src="http://image1.blaosolar.vn/logo/danang1.png" />
 </channel> 
 <channel id="danang2">
     <display-name lang="vi">Đà Nẵng 2</display-name> 
     <display-number>124</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/danang2.png" />
+    <icon src="http://image1.blaosolar.vn/logo/danang2.png" />
 </channel> 
 <channel id="daklak">
     <display-name lang="vi">Đắk Lắk</display-name> 
     <display-number>125</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/daklak.png" />
+    <icon src="http://image1.blaosolar.vn/logo/daklak.png" />
 </channel> 
 <channel id="dienbien">
     <display-name lang="vi">Điện Biên</display-name> 
@@ -632,17 +632,17 @@
 <channel id="dongnai1">
     <display-name lang="vi">Đồng Nai 1</display-name> 
     <display-number>127</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/dongnai1.png" />
+    <icon src="http://image2.blaosolar.vn/logo/dongnai1.png" />
 </channel> 
 <channel id="dongnai2">
     <display-name lang="vi">Đồng Nai 2</display-name> 
     <display-number>128</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/dongnai2.png" />
+    <icon src="http://image1.blaosolar.vn/logo/dongnai2.png" />
 </channel> 
 <channel id="dongthap1">
     <display-name lang="vi">Đồng Tháp 1</display-name> 
     <display-number>129</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/dongthap1.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/dongthap1.jpg" />
 </channel> 
 <channel id="dongthap2">
     <display-name lang="vi">Đồng Tháp 2</display-name> 
@@ -652,47 +652,47 @@
 <channel id="gialai">
     <display-name lang="vi">Gia Lai</display-name> 
     <display-number>131</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/gialai.png" />
+    <icon src="http://image2.blaosolar.vn/logo/gialai.png" />
 </channel> 
 <channel id="hanoi1">
     <display-name lang="vi">Hà Nội 1</display-name> 
     <display-number>132</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/hanoi1.png" />
+    <icon src="http://image3.blaosolar.vn/logo/hanoi1.png" />
 </channel> 
 <channel id="hanoi2">
     <display-name lang="vi">Hà Nội 2</display-name> 
     <display-number>133</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/hanoi2.png" />
+    <icon src="http://image3.blaosolar.vn/logo/hanoi2.png" />
 </channel> 
 <channel id="hatinh">
     <display-name lang="vi">Hà Tĩnh</display-name> 
     <display-number>134</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/hatinh.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/hatinh.jpg" />
 </channel> 
 <channel id="haiphong">
     <display-name lang="vi">Hải Phòng</display-name> 
     <display-number>135</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/haiphong.png" />
+    <icon src="http://image1.blaosolar.vn/logo/haiphong.png" />
 </channel> 
 <channel id="haiphong3">
     <display-name lang="vi">Hải Phòng 3</display-name> 
     <display-number>136</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/haiphong3.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/haiphong3.jpg" />
 </channel> 
 <channel id="hue">
     <display-name lang="vi">Huế</display-name> 
     <display-number>137</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/hue.png" />
+    <icon src="http://image2.blaosolar.vn/logo/hue.png" />
 </channel> 
 <channel id="hungyen">
     <display-name lang="vi">Hưng Yên</display-name> 
     <display-number>138</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/hungyen.png" />
+    <icon src="http://image2.blaosolar.vn/logo/hungyen.png" />
 </channel> 
 <channel id="tuyenquang">
     <display-name lang="vi">Tuyên Quang</display-name> 
     <display-number>139</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/tuyenquang.png" />
+    <icon src="http://image3.blaosolar.vn/logo/tuyenquang.png" />
 </channel> 
 <channel id="khanhhoa">
     <display-name lang="vi">Khánh Hòa</display-name> 
@@ -702,47 +702,47 @@
 <channel id="khanhhoa1">
     <display-name lang="vi">Khánh Hòa 1</display-name> 
     <display-number>141</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/khanhhoa1.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/khanhhoa1.jpg" />
 </channel> 
 <channel id="laichau">
     <display-name lang="vi">Lai Châu</display-name> 
     <display-number>142</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/laichau.png" />
+    <icon src="http://image1.blaosolar.vn/logo/laichau.png" />
 </channel> 
 <channel id="laocai">
     <display-name lang="vi">Lào Cai</display-name> 
     <display-number>143</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/laocai.png" />
+    <icon src="http://image2.blaosolar.vn/logo/laocai.png" />
 </channel> 
 <channel id="lamdong1">
     <display-name lang="vi">Lâm Đồng 1</display-name> 
     <display-number>144</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/lamdong1.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/lamdong1.jpg" />
 </channel> 
 <channel id="lamdong2">
     <display-name lang="vi">Lâm Đồng 2</display-name> 
     <display-number>145</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/lamdong2.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/lamdong2.jpg" />
 </channel> 
 <channel id="langson">
     <display-name lang="vi">Lạng Sơn</display-name> 
     <display-number>146</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/langson.png" />
+    <icon src="http://image4.blaosolar.vn/logo/langson.png" />
 </channel> 
 <channel id="nghean">
     <display-name lang="vi">Nghệ An</display-name> 
     <display-number>147</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/nghean.png" />
+    <icon src="http://image4.blaosolar.vn/logo/nghean.png" />
 </channel> 
 <channel id="ninhbinh">
     <display-name lang="vi">Ninh Bình</display-name> 
     <display-number>148</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/ninhbinh.png" />
+    <icon src="http://image4.blaosolar.vn/logo/ninhbinh.png" />
 </channel> 
 <channel id="phutho">
     <display-name lang="vi">Phú Thọ</display-name> 
     <display-number>149</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/phutho.png" />
+    <icon src="http://image1.blaosolar.vn/logo/phutho.png" />
 </channel> 
 <channel id="quangngai">
     <display-name lang="vi">Quảng Ngãi</display-name> 
@@ -752,52 +752,52 @@
 <channel id="quangngai2">
     <display-name lang="vi">Quảng Ngãi 2</display-name> 
     <display-number>151</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/quangngai2.png" />
+    <icon src="http://image3.blaosolar.vn/logo/quangngai2.png" />
 </channel> 
 <channel id="quangninh1">
     <display-name lang="vi">Quảng Ninh 1</display-name> 
     <display-number>152</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/quangninh1.png" />
+    <icon src="http://image4.blaosolar.vn/logo/quangninh1.png" />
 </channel> 
 <channel id="quangninh3">
     <display-name lang="vi">Quảng Ninh 3</display-name> 
     <display-number>153</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/quangninh3.png" />
+    <icon src="http://image2.blaosolar.vn/logo/quangninh3.png" />
 </channel> 
 <channel id="quangtri">
     <display-name lang="vi">Quảng Trị</display-name> 
     <display-number>154</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/quangtri.webp" />
+    <icon src="http://image2.blaosolar.vn/logo/quangtri.webp" />
 </channel> 
 <channel id="sonla">
     <display-name lang="vi">Sơn La</display-name> 
     <display-number>155</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/sonla.png" />
+    <icon src="http://image3.blaosolar.vn/logo/sonla.png" />
 </channel> 
 <channel id="tayninh1">
     <display-name lang="vi">Tây Ninh 1</display-name> 
     <display-number>156</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/tayninh1.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/tayninh1.jpg" />
 </channel> 
 <channel id="thainguyen">
     <display-name lang="vi">Thái Nguyên</display-name> 
     <display-number>157</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/thainguyen.png" />
+    <icon src="http://image3.blaosolar.vn/logo/thainguyen.png" />
 </channel> 
 <channel id="thanhhoa">
     <display-name lang="vi">Thanh Hóa</display-name> 
     <display-number>158</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/thanhhoa.png" />
+    <icon src="http://image1.blaosolar.vn/logo/thanhhoa.png" />
 </channel> 
 <channel id="vinhlong1hd">
     <display-name lang="vi">Vĩnh Long 1 HD</display-name> 
     <display-number>159</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vinhlong1hd.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/vinhlong1hd.jpg" />
 </channel> 
 <channel id="vinhlong2hd">
     <display-name lang="vi">Vĩnh Long 2 HD</display-name> 
     <display-number>160</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vinhlong2hd.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/vinhlong2hd.jpg" />
 </channel> 
 <channel id="vinhlong3hd">
     <display-name lang="vi">Vĩnh Long 3 HD</display-name> 
@@ -807,7 +807,7 @@
 <channel id="vinhlong4hd">
     <display-name lang="vi">Vĩnh Long 4 HD</display-name> 
     <display-number>162</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vinhlong4hd.png" />
+    <icon src="http://image3.blaosolar.vn/logo/vinhlong4hd.png" />
 </channel> 
 <channel id="vinhlong5hd">
     <display-name lang="vi">Vĩnh Long 5 HD</display-name> 
@@ -817,17 +817,17 @@
 <channel id="360c1">
     <display-name lang="vi">TV360 C1 Châu Âu</display-name> 
     <display-number>164</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/360c1.jpg" />
+    <icon src="http://image1.blaosolar.vn/logo/360c1.jpg" />
 </channel> 
 <channel id="360c2">
     <display-name lang="vi">TV360 C2 Châu Âu</display-name> 
     <display-number>165</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/360c2.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360c2.jpg" />
 </channel> 
 <channel id="360c3">
     <display-name lang="vi">TV360 C3 Châu Âu</display-name> 
     <display-number>166</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/360c3.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/360c3.jpg" />
 </channel> 
 <channel id="360thethaochaua">
     <display-name lang="vi">TV360 Thể Thao Châu Á</display-name> 
@@ -837,12 +837,12 @@
 <channel id="360congthuc1">
     <display-name lang="vi">TV360 Công Thức 1</display-name> 
     <display-number>168</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/360congthuc1.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/360congthuc1.jpg" />
 </channel> 
 <channel id="360bundesliga">
     <display-name lang="vi">TV360 Bundesliga</display-name> 
     <display-number>169</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360bundesliga.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360bundesliga.jpg" />
 </channel> 
 <channel id="360golf">
     <display-name lang="vi">TV360 Golf</display-name> 
@@ -852,22 +852,22 @@
 <channel id="360tennis">
     <display-name lang="vi">TV360 Tennis</display-name> 
     <display-number>171</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360tennis.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360tennis.jpg" />
 </channel> 
 <channel id="360phimviet">
     <display-name lang="vi">TV360 Phim Việt</display-name> 
     <display-number>172</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360phimviet.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360phimviet.jpg" />
 </channel> 
 <channel id="360phimaumy">
     <display-name lang="vi">TV360 Phim Âu Mỹ</display-name> 
     <display-number>173</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360phimaumy.jpg" />
+    <icon src="http://image2.blaosolar.vn/logo/360phimaumy.jpg" />
 </channel> 
 <channel id="360hoathinh">
     <display-name lang="vi">TV360 Hoạt Hình</display-name> 
     <display-number>174</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360hoathinh.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360hoathinh.jpg" />
 </channel> 
 <channel id="360phimhoangu">
     <display-name lang="vi">TV360 Phim Hoa Ngữ</display-name> 
@@ -877,32 +877,32 @@
 <channel id="360hanhdongchaua">
     <display-name lang="vi">TV360 Hành Động Châu Á</display-name> 
     <display-number>176</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/360hanhdongchaua.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360hanhdongchaua.jpg" />
 </channel> 
 <channel id="360kdrama">
     <display-name lang="vi">TV360 K-Drama</display-name> 
     <display-number>177</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360kdrama.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360kdrama.jpg" />
 </channel> 
 <channel id="360haitinhcam">
     <display-name lang="vi">TV360 Hài - Tình Cảm</display-name> 
     <display-number>178</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/360haitinhcam.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360haitinhcam.jpg" />
 </channel> 
 <channel id="360phimkinhdien">
     <display-name lang="vi">TV360 Phim Kinh Điển</display-name> 
     <display-number>179</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360phimkinhdien.jpg" />
+    <icon src="http://image4.blaosolar.vn/logo/360phimkinhdien.jpg" />
 </channel> 
 <channel id="360anime">
     <display-name lang="vi">TV360 Anime</display-name> 
     <display-number>180</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/360anime.jpg" />
+    <icon src="http://image3.blaosolar.vn/logo/360anime.jpg" />
 </channel> 
 <channel id="vtvgovuive">
     <display-name lang="vi">VTVgo Vui Vẻ</display-name> 
     <display-number>181</display-number> 
-    <icon src="http://image1.blaosolar.vn/logo/vtvgovuive.webp" />
+    <icon src="http://image2.blaosolar.vn/logo/vtvgovuive.webp" />
 </channel> 
 <channel id="vtvgophimvfc">
     <display-name lang="vi">VTVgo Phim VFC</display-name> 
@@ -912,32 +912,32 @@
 <channel id="vtvgophimtailieu">
     <display-name lang="vi">VTVgo Phim Tài Liệu</display-name> 
     <display-number>183</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtvgophimtailieu.webp" />
+    <icon src="http://image3.blaosolar.vn/logo/vtvgophimtailieu.webp" />
 </channel> 
 <channel id="vtvgocanhac">
     <display-name lang="vi">VTVgo Ca Nhạc</display-name> 
     <display-number>184</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtvgocanhac.webp" />
+    <icon src="http://image1.blaosolar.vn/logo/vtvgocanhac.webp" />
 </channel> 
 <channel id="vtvgogameshow">
     <display-name lang="vi">VTVgo GAMESHOW</display-name> 
     <display-number>185</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vtvgogameshow.webp" />
+    <icon src="http://image4.blaosolar.vn/logo/vtvgogameshow.webp" />
 </channel> 
 <channel id="vtvgodulich">
     <display-name lang="vi">VTVgo Du Lịch</display-name> 
     <display-number>186</display-number> 
-    <icon src="http://image2.blaosolar.vn/logo/vtvgodulich.webp" />
+    <icon src="http://image4.blaosolar.vn/logo/vtvgodulich.webp" />
 </channel> 
 <channel id="vtvgosuckhoe">
     <display-name lang="vi">VTVgo Sức Khoẻ</display-name> 
     <display-number>187</display-number> 
-    <icon src="http://image3.blaosolar.vn/logo/vtvgosuckhoe.webp" />
+    <icon src="http://image4.blaosolar.vn/logo/vtvgosuckhoe.webp" />
 </channel> 
 <channel id="vtvgothieunhi">
     <display-name lang="vi">VTVgo Thiếu Nhi</display-name> 
     <display-number>188</display-number> 
-    <icon src="http://image4.blaosolar.vn/logo/vtvgothieunhi.webp" />
+    <icon src="http://image1.blaosolar.vn/logo/vtvgothieunhi.webp" />
 </channel> 
 <programme channel="vtv1hd" channel-number="1" start="20261205000059 +0700" stop="20261205002859 +0700">
     <title lang="vi">PHIM TRUYỆN: CÓ ANH, NƠI ẤY BÌNH YÊN - TẬP 21</title> 
@@ -45578,6 +45578,276 @@
     <desc lang="vi">Đầu bếp Adam Liaw mời những vị khách đặc biệt, bao gồm những người nổi tiếng và các đầu bếp đồng nghiệp, vào bếp để giúp anh nấu một số bữa ăn ngon.</desc> 
     <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
     <icon src="https://image4.blaosolar.vn/dda32bd48ef9e0d5881fc1afac61eb59/1796490864/schedule/afnhd/thecookupwithadamliaws4nauandamdaocungadamliawmua4.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207002000 +0700" stop="20261207005000 +0700">
+    <title lang="vi">THE COOK UP WITH ADAM LIAW - S4 - NẤU ĂN ĐÀM ĐẠO CÙNG ADAM LIAW (MÙA 4)</title> 
+    <desc lang="vi">Đầu bếp Adam Liaw mời những vị khách đặc biệt, bao gồm những người nổi tiếng và các đầu bếp đồng nghiệp, vào bếp để giúp anh nấu một số bữa ăn ngon.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/a918d8a5c1b6dbaab9da75184b0494aa/1796519788/schedule/afnhd/thecookupwithadamliaws4nauandamdaocungadamliawmua4.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207005000 +0700" stop="20261207011500 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/bc89b6a9d96d5697cc1c708bdd8a661b/1796519788/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207011500 +0700" stop="20261207014500 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/bc89b6a9d96d5697cc1c708bdd8a661b/1796519788/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207014500 +0700" stop="20261207021000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/8509472cc622c06f7218bf5a323bc03b/1796519788/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207021000 +0700" stop="20261207024000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/8509472cc622c06f7218bf5a323bc03b/1796519788/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207024000 +0700" stop="20261207030500 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/2004c9c6f827bf157cdc8ccc0d56566c/1796519788/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207030500 +0700" stop="20261207033500 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/2004c9c6f827bf157cdc8ccc0d56566c/1796519788/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207033500 +0700" stop="20261207040000 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/bc89b6a9d96d5697cc1c708bdd8a661b/1796519788/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207040000 +0700" stop="20261207043000 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/bc89b6a9d96d5697cc1c708bdd8a661b/1796519788/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207043000 +0700" stop="20261207050000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/8509472cc622c06f7218bf5a323bc03b/1796519788/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207050000 +0700" stop="20261207055000 +0700">
+    <title lang="vi">LOVE IN A POT - S1 - QUÂY QUẦN BÊN NỒI LẨU (MÙA 1)</title> 
+    <desc lang="vi">Lyu Linxuan mời các diễn viên Jeremy Chan và Zong Zijie tham gia thử thách ăn lẩu Trùng Khánh ở Singapore.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/6b1e7b94046b8fc96515757704682051/1796519788/schedule/afnhd/loveinapots1quayquanbennoilaumua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207055000 +0700" stop="20261207061500 +0700">
+    <title lang="vi">AXIAN'S STREET JOURNEY - S1 - HÀNH TRÌNH KHÁM PHÁ PHỐ CỔ (MÙA 1)</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207061500 +0700" stop="20261207064500 +0700">
+    <title lang="vi">AXIAN'S STREET JOURNEY - S1 - HÀNH TRÌNH KHÁM PHÁ PHỐ CỔ (MÙA 1)</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207064500 +0700" stop="20261207071000 +0700">
+    <title lang="vi">THE FRUIT NERD FIELD TO FEAST - S1 - BẬC THẦY VỀ HOA QUẢ: TỪ CÁNH ĐỒNG ĐẾN BÀN ĂN (MÙA 1)</title> 
+    <desc lang="vi">Món ăn nhẹ có múi được yêu thích của Úc này được The Fruit Nerd điều trị khi khám phá cam Navel ở Mildura.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/5bd693ff0d912dabf65dee41b2b2cb46/1796519788/schedule/afnhd/thefruitnerdfieldtofeasts1bacthayvehoaquatucanhdongdenbananmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207071000 +0700" stop="20261207074000 +0700">
+    <title lang="vi">THE FRUIT NERD FIELD TO FEAST - S1 - BẬC THẦY VỀ HOA QUẢ: TỪ CÁNH ĐỒNG ĐẾN BÀN ĂN (MÙA 1)</title> 
+    <desc lang="vi">Món ăn nhẹ có múi được yêu thích của Úc này được The Fruit Nerd điều trị khi khám phá cam Navel ở Mildura.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/5bd693ff0d912dabf65dee41b2b2cb46/1796519788/schedule/afnhd/thefruitnerdfieldtofeasts1bacthayvehoaquatucanhdongdenbananmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207074000 +0700" stop="20261207080500 +0700">
+    <title lang="vi">FOOD ENTREPRENEURS - S1 - NHÀ KHỞI NGHIỆP THỰC PHẨM TẠI SINGAPORE (MÙA 1)</title> 
+    <desc lang="vi">Bối cảnh ẩm thực của Singapore không ngừng phát triển, được thúc đẩy bởi thế hệ doanh nhân mới biến những ý tưởng táo bạo và niềm đam mê cá nhân thành những doanh nghiệp phát đạt.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/00bfcf8490c2a6ff8bcc8d447861e220/1796519788/schedule/afnhd/foodentrepreneurss1nhakhoinghiepthucphamtaisingaporemua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207080500 +0700" stop="20261207083500 +0700">
+    <title lang="vi">FOOD ENTREPRENEURS - S1 - NHÀ KHỞI NGHIỆP THỰC PHẨM TẠI SINGAPORE (MÙA 1)</title> 
+    <desc lang="vi">Bối cảnh ẩm thực của Singapore không ngừng phát triển, được thúc đẩy bởi thế hệ doanh nhân mới biến những ý tưởng táo bạo và niềm đam mê cá nhân thành những doanh nghiệp phát đạt.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/00bfcf8490c2a6ff8bcc8d447861e220/1796519788/schedule/afnhd/foodentrepreneurss1nhakhoinghiepthucphamtaisingaporemua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207083500 +0700" stop="20261207090000 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/2004c9c6f827bf157cdc8ccc0d56566c/1796519788/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207090000 +0700" stop="20261207093000 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/2004c9c6f827bf157cdc8ccc0d56566c/1796519788/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207093000 +0700" stop="20261207095500 +0700">
+    <title lang="vi">DELICIOUS JAPAN - S1 - KHÁM PHÁ MÓN NGON NHẬT BẢN (MÙA 1)</title> 
+    <desc lang="vi">Li Xinying ghé thăm Ameyoko của Ueno, nếm thử món ăn đường phố và ẩm thực kiểu phương Tây hàng trăm năm tuổi cũng như lòng hiếu khách nồng hậu trên phố mua sắm nhộn nhịp.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/2bf7516443c109b22992c00fc26e29da/1796519788/schedule/afnhd/deliciousjapans1khamphamonngonnhatbanmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207095500 +0700" stop="20261207102500 +0700">
+    <title lang="vi">DELICIOUS JAPAN - S1 - KHÁM PHÁ MÓN NGON NHẬT BẢN (MÙA 1)</title> 
+    <desc lang="vi">Li Xinying ghé thăm Ameyoko của Ueno, nếm thử món ăn đường phố và ẩm thực kiểu phương Tây hàng trăm năm tuổi cũng như lòng hiếu khách nồng hậu trên phố mua sắm nhộn nhịp.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/2bf7516443c109b22992c00fc26e29da/1796519788/schedule/afnhd/deliciousjapans1khamphamonngonnhatbanmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207102500 +0700" stop="20261207105000 +0700">
+    <title lang="vi">RACHEL KHOO'S SIMPLE PLEASURES - S1 - NIỀM VUI GIẢN DỊ CỦA RACHEL (MÙA 1)</title> 
+    <desc lang="vi">Rachel Khoo đưa ra những mẹo nấu nướng và cách chế biến những món ăn tuyệt vời tại nhà. Cô ấy chuẩn bị bánh pudding sô cô la đen, gà nướng và salad mùa xuân.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/0976d846365e9aa7d7ce08b50977f305/1796519788/schedule/afnhd/rachelkhoossimplepleasuress1niemvuigiandicuarachelmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207105000 +0700" stop="20261207112000 +0700">
+    <title lang="vi">RACHEL KHOO'S SIMPLE PLEASURES - S1 - NIỀM VUI GIẢN DỊ CỦA RACHEL (MÙA 1)</title> 
+    <desc lang="vi">Rachel Khoo đưa ra những mẹo nấu nướng và cách chế biến những món ăn tuyệt vời tại nhà. Cô ấy chuẩn bị bánh pudding sô cô la đen, gà nướng và salad mùa xuân.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/0976d846365e9aa7d7ce08b50977f305/1796519788/schedule/afnhd/rachelkhoossimplepleasuress1niemvuigiandicuarachelmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207112000 +0700" stop="20261207114500 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/bc89b6a9d96d5697cc1c708bdd8a661b/1796519788/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207114500 +0700" stop="20261207121500 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/bc89b6a9d96d5697cc1c708bdd8a661b/1796519788/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207121500 +0700" stop="20261207124000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/8509472cc622c06f7218bf5a323bc03b/1796519788/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207124000 +0700" stop="20261207131000 +0700">
+    <title lang="vi">EAT WITH DAVID - S1 - KHÁM PHÁ ẨM THỰC CÙNG DAVID (MÙA 1)</title> 
+    <desc lang="vi">David khám phá một tiệm mì 70 năm tuổi và nếm thử món ăn kèm đặc trưng do người chủ 95 tuổi chế biến -- một câu chuyện về thời gian, truyền thống và sự khéo léo.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/8509472cc622c06f7218bf5a323bc03b/1796519788/schedule/afnhd/eatwithdavids1khamphaamthuccungdavidmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207131000 +0700" stop="20261207133500 +0700">
+    <title lang="vi">READY JET COOK - S3 - SẴN SÀNG VÀO BẾP CÙNG JET (MÙA 3)</title> 
+    <desc lang="vi">Đầu bếp Jet Tila tái hiện hai món ăn mang đi được yêu thích của Trung Quốc cho các món ăn chủ yếu trong tuần tại nhà: cơm chiên yang chow và gà kung pao.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/62f06ea9003a0b16aac46a59be1c04a9/1796519788/schedule/afnhd/readyjetcooks3sansangvaobepcungjetmua3.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207133500 +0700" stop="20261207140500 +0700">
+    <title lang="vi">READY JET COOK - S3 - SẴN SÀNG VÀO BẾP CÙNG JET (MÙA 3)</title> 
+    <desc lang="vi">Đầu bếp Jet Tila tái hiện hai món ăn mang đi được yêu thích của Trung Quốc cho các món ăn chủ yếu trong tuần tại nhà: cơm chiên yang chow và gà kung pao.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/62f06ea9003a0b16aac46a59be1c04a9/1796519788/schedule/afnhd/readyjetcooks3sansangvaobepcungjetmua3.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207140500 +0700" stop="20261207143000 +0700">
+    <title lang="vi">FOOD ENTREPRENEURS - S1 - NHÀ KHỞI NGHIỆP THỰC PHẨM TẠI SINGAPORE (MÙA 1)</title> 
+    <desc lang="vi">Bối cảnh ẩm thực của Singapore không ngừng phát triển, được thúc đẩy bởi thế hệ doanh nhân mới biến những ý tưởng táo bạo và niềm đam mê cá nhân thành những doanh nghiệp phát đạt.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/00bfcf8490c2a6ff8bcc8d447861e220/1796519788/schedule/afnhd/foodentrepreneurss1nhakhoinghiepthucphamtaisingaporemua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207143000 +0700" stop="20261207150000 +0700">
+    <title lang="vi">FOOD ENTREPRENEURS - S1 - NHÀ KHỞI NGHIỆP THỰC PHẨM TẠI SINGAPORE (MÙA 1)</title> 
+    <desc lang="vi">Bối cảnh ẩm thực của Singapore không ngừng phát triển, được thúc đẩy bởi thế hệ doanh nhân mới biến những ý tưởng táo bạo và niềm đam mê cá nhân thành những doanh nghiệp phát đạt.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/00bfcf8490c2a6ff8bcc8d447861e220/1796519788/schedule/afnhd/foodentrepreneurss1nhakhoinghiepthucphamtaisingaporemua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207150000 +0700" stop="20261207160000 +0700">
+    <title lang="vi">LOVE IN A POT - S1 - QUÂY QUẦN BÊN NỒI LẨU (MÙA 1)</title> 
+    <desc lang="vi">Lyu Linxuan mời các diễn viên Jeremy Chan và Zong Zijie tham gia thử thách ăn lẩu Trùng Khánh ở Singapore.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/6b1e7b94046b8fc96515757704682051/1796519788/schedule/afnhd/loveinapots1quayquanbennoilaumua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207160000 +0700" stop="20261207163000 +0700">
+    <title lang="vi">AXIAN'S STREET JOURNEY - S1 - HÀNH TRÌNH KHÁM PHÁ PHỐ CỔ (MÙA 1)</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207163000 +0700" stop="20261207170000 +0700">
+    <title lang="vi">AXIAN'S STREET JOURNEY - S1 - HÀNH TRÌNH KHÁM PHÁ PHỐ CỔ (MÙA 1)</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207170000 +0700" stop="20261207173000 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/2004c9c6f827bf157cdc8ccc0d56566c/1796519788/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207173000 +0700" stop="20261207180000 +0700">
+    <title lang="vi">FROM THE SOURCE - S1 - KHƠI NGUỒN ẨM THỰC (MÙA 1)</title> 
+    <desc lang="vi">Katie đến thăm vườn táo hàng thế kỷ để nếm thử, thử nghiệm và thu hoạch nhiều loại táo gia truyền và táo hoang.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/2004c9c6f827bf157cdc8ccc0d56566c/1796519788/schedule/afnhd/fromthesources1khoinguonamthucmua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207180000 +0700" stop="20261207190000 +0700">
+    <title lang="vi">TRAVEL WITH PARENTS - S1 - DU LỊCH CÙNG BỐ MẸ (MÙA 1)</title> 
+    <desc lang="vi">Hai bà mẹ có tổ tiên Phúc Châu bắt đầu cuộc hành trình đầy cảm động qua Little Fuzhou ở Tây Malaysia.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/299df701eda40e6b45e1e9454dabd93b/1796519788/schedule/afnhd/travelwithparentss1dulichcungbomemua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207190000 +0700" stop="20261207193000 +0700">
+    <title lang="vi">FOODPRINTS - S2 - DẤU ẤN ẨM THỰC (MÙA 2)</title> 
+    <desc lang="vi">Đầu bếp Sandy Daza tiếp tục hành trình ẩm thực của mình, nêu bật những sự thật và câu đố thú vị về con người, địa điểm và tất nhiên là ẩm thực và nhiều món ăn khác!</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/62bf298da041ddbdbaed635566b85b7d/1796519788/schedule/afnhd/foodprintss2dauanamthucmua2.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207193000 +0700" stop="20261207200000 +0700">
+    <title lang="vi">FOODPRINTS - S2 - DẤU ẤN ẨM THỰC (MÙA 2)</title> 
+    <desc lang="vi">Đầu bếp Sandy Daza tiếp tục hành trình ẩm thực của mình, nêu bật những sự thật và câu đố thú vị về con người, địa điểm và tất nhiên là ẩm thực và nhiều món ăn khác!</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image1.blaosolar.vn/62bf298da041ddbdbaed635566b85b7d/1796519788/schedule/afnhd/foodprintss2dauanamthucmua2.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207200000 +0700" stop="20261207203000 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/bc89b6a9d96d5697cc1c708bdd8a661b/1796519788/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207203000 +0700" stop="20261207210000 +0700">
+    <title lang="vi">OUTSIDE THE SQUARE - S1 - NẤU ĂN NGOÀI KHUÔN KHỔ (MÙA 1)</title> 
+    <desc lang="vi">Trong loạt phim truyền hình này, Adam truyền cảm hứng cho các đầu bếp Ý khám phá những lãnh thổ chưa được khám phá, thúc giục họ chế biến những món spaghetti sáng tạo bằng cách sử dụng những nguyên liệu lạ.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/bc89b6a9d96d5697cc1c708bdd8a661b/1796519788/schedule/afnhd/outsidethesquares1nauanngoaikhuonkhomua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207210000 +0700" stop="20261207213000 +0700">
+    <title lang="vi">FOOD ENTREPRENEURS - S1 - NHÀ KHỞI NGHIỆP THỰC PHẨM TẠI SINGAPORE (MÙA 1)</title> 
+    <desc lang="vi">Bối cảnh ẩm thực của Singapore không ngừng phát triển, được thúc đẩy bởi thế hệ doanh nhân mới biến những ý tưởng táo bạo và niềm đam mê cá nhân thành những doanh nghiệp phát đạt.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/00bfcf8490c2a6ff8bcc8d447861e220/1796519788/schedule/afnhd/foodentrepreneurss1nhakhoinghiepthucphamtaisingaporemua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207213000 +0700" stop="20261207220000 +0700">
+    <title lang="vi">FOOD ENTREPRENEURS - S1 - NHÀ KHỞI NGHIỆP THỰC PHẨM TẠI SINGAPORE (MÙA 1)</title> 
+    <desc lang="vi">Bối cảnh ẩm thực của Singapore không ngừng phát triển, được thúc đẩy bởi thế hệ doanh nhân mới biến những ý tưởng táo bạo và niềm đam mê cá nhân thành những doanh nghiệp phát đạt.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image2.blaosolar.vn/00bfcf8490c2a6ff8bcc8d447861e220/1796519788/schedule/afnhd/foodentrepreneurss1nhakhoinghiepthucphamtaisingaporemua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207220000 +0700" stop="20261207230000 +0700">
+    <title lang="vi">TRAVEL WITH PARENTS - S1 - DU LỊCH CÙNG BỐ MẸ (MÙA 1)</title> 
+    <desc lang="vi">Hai bà mẹ có tổ tiên Phúc Châu bắt đầu cuộc hành trình đầy cảm động qua Little Fuzhou ở Tây Malaysia.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image3.blaosolar.vn/299df701eda40e6b45e1e9454dabd93b/1796519788/schedule/afnhd/travelwithparentss1dulichcungbomemua1.webp" />
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207230000 +0700" stop="20261207232500 +0700">
+    <title lang="vi">AXIAN'S STREET JOURNEY - S1 - HÀNH TRÌNH KHÁM PHÁ PHỐ CỔ (MÙA 1)</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 25 phút.</desc> 
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207232500 +0700" stop="20261207235500 +0700">
+    <title lang="vi">AXIAN'S STREET JOURNEY - S1 - HÀNH TRÌNH KHÁM PHÁ PHỐ CỔ (MÙA 1)</title> 
+    <desc lang="vi">Chương trình này có thời lượng là 30 phút.</desc> 
+</programme> 
+<programme channel="afnhd" channel-number="89" start="20261207235500 +0700" stop="20261208000000 +0700">
+    <title lang="vi">READY JET COOK - S3 - SẴN SÀNG VÀO BẾP CÙNG JET (MÙA 3)</title> 
+    <desc lang="vi">Đầu bếp Jet Tila tái hiện hai món ăn mang đi được yêu thích của Trung Quốc cho các món ăn chủ yếu trong tuần tại nhà: cơm chiên yang chow và gà kung pao.</desc> 
+    <category lang="vi">Lối sống, Giải trí, Sở thích: Ẩm thực</category> 
+    <icon src="https://image4.blaosolar.vn/62f06ea9003a0b16aac46a59be1c04a9/1796519788/schedule/afnhd/readyjetcooks3sansangvaobepcungjetmua3.webp" />
 </programme> 
 <programme channel="kbsworld" channel-number="90" start="20261205000000 +0700" stop="20261205011000 +0700">
     <title lang="vi">THE MAN IN THE MASK</title> 
